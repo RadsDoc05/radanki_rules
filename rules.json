@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.11.19-1",
+  "version": "2026.11.22-1",
   "minExtensionVersion": "4.0.0",
   "_about": "RadAnki rules: data only (no code). The built-in copy ships with the extension; a newer copy is read once a day from the radanki_rules GitHub repo. Lists here ADD to the rules built into the code.",
   "features": {
@@ -103,15 +103,33 @@
         "gastric emptying",
         "thyroid uptake",
         "ioflupane",
-        "datscan"
+        "datscan",
+        "gastric retention",
+        "regadenoson",
+        "dipyridamole"
       ]
     },
-    "physicsOverrides": [],
+    "physicsOverrides": [
+      "skin dose"
+    ],
     "excludeFromPhysics": []
   },
   "related": {
     "_comment": "genericWords: answers / topics too generic to search for related deck cards.",
-    "genericWords": [],
+    "genericWords": [
+      "tc-99m",
+      "technetium-99m",
+      "technetium",
+      "sinus",
+      "high energy",
+      "low energy",
+      "medium energy",
+      "semi-annually",
+      "semiannually",
+      "every 6 months",
+      "lesion",
+      "lesions"
+    ],
     "maxPerMiss": 6,
     "bringBackPerMiss": 4
   },
