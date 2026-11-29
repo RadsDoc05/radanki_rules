@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.11.27-1",
+  "version": "2026.11.28-1",
   "minExtensionVersion": "4.0.0",
   "_about": "RadAnki rules: data only (no code). The built-in copy ships with the extension; a newer copy is read once a day from the radanki_rules GitHub repo. Lists here ADD to the rules built into the code.",
   "features": {
@@ -132,7 +132,9 @@
       "complication",
       "complications",
       "acquisition",
-      "below"
+      "below",
+      "catheter",
+      "catheters"
     ],
     "maxPerMiss": 6,
     "bringBackPerMiss": 4
