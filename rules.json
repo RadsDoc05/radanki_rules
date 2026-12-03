@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.11.28-1",
+  "version": "2026.12.03-1",
   "minExtensionVersion": "4.0.0",
   "_about": "RadAnki rules: data only (no code). The built-in copy ships with the extension; a newer copy is read once a day from the radanki_rules GitHub repo. Lists here ADD to the rules built into the code.",
   "features": {
@@ -12,12 +12,50 @@
     "autoTracks": true,
     "sustainability": true,
     "retentionCheck": true,
-    "physicsPace": true
+    "physicsPace": true,
+    "deckChanges": true,
+    "drill": true,
+    "tidy": true,
+    "completionTuning": true,
+    "smartRelated": true,
+    "caseInPoint": true,
+    "syncControl": true,
+    "examAware": true,
+    "oralCards": true,
+    "quietSync": true,
+    "ankiReadyCheck": true,
+    "studyTermRefine": true,
+    "noMainComputer": true,
+    "reuseCheck": true,
+    "syncFullState": true,
+    "cipBgSearch": true,
+    "cipBgTab": true,
+    "cardOptimize": true,
+    "chromeAiCards": true,
+    "geminiCards": true,
+    "quickPearl": true,
+    "spotDxCards": true,
+    "oralRetroConvert": true,
+    "cardRetroOptimize": true,
+    "webCaseClipper": true,
+    "planParity": true,
+    "aiWeakTopics": true,
+    "rcpStacks": true,
+    "inlineChoiceHighlight": true,
+    "frontContextGuard": true,
+    "parallelCapture": true,
+    "freshMissBoost": true,
+    "dedupDailyPlan": true,
+    "confusableContrast": true,
+    "weeklyDebrief": true,
+    "cardSelfCheck": true
   },
   "scheduler": {
     "newShare": 0.18,
     "newCardCost": 2.5,
     "learningCardCost": 0.6,
+    "freshMissDays": 3,
+    "dedupSim": 0.88,
     "slices": {
       "weak": 0.6,
       "retention": 0.25,
@@ -64,12 +102,57 @@
     "physicsPace": {
       "minPerDay": 2,
       "maxPerDay": 15
+    },
+    "dormant": {
+      "relearnShare": 0.15,
+      "relearnCost": 1.5,
+      "days": 60,
+      "overdueDays": 30,
+      "maxRecall": 0.6,
+      "examPace": true,
+      "maxShare": 0.3,
+      "finishDaysBefore": 60
+    },
+    "examPhases": {
+      "dedicatedDefaultDays": 41,
+      "finalDays": 14,
+      "integrateDays": 28,
+      "taperStartDays": 28,
+      "integrateNew": 0.55,
+      "dedicatedNew": 0.28,
+      "newCutoffDays": 21,
+      "relearnStopDays": 14,
+      "lightDays": 3,
+      "lightMinutes": 0.7,
+      "dedicatedSlices": {
+        "weak": 0.65,
+        "retention": 0.3,
+        "longestWaiting": 0.05
+      },
+      "finalSlices": {
+        "weak": 0.45,
+        "retention": 0.5,
+        "longestWaiting": 0.05
+      }
     }
   },
   "sections": {
     "_comment": "keywords: extra words per section (lowercase, whole words or phrases). strong: a phrase that decides the section by itself. physicsOverrides: phrases that make a question Physics. excludeFromPhysics: phrases ignored when deciding Physics (radiation as a cause of disease).",
     "keywords": {},
     "strong": {
+      "Breast": [],
+      "Cardiac": [],
+      "Chest": [],
+      "GI": [],
+      "GU": [],
+      "OB_Gyn": [],
+      "IR_Vascular": [
+        "arteriogram",
+        "embolization",
+        "percutaneous needle biopsy"
+      ],
+      "MSK": [],
+      "Neuro": [],
       "Nucs": [
         "scintigraphy",
         "scintigraphic",
@@ -107,6 +190,12 @@
         "gastric retention",
         "regadenoson",
         "dipyridamole"
+      ],
+      "Peds": [],
+      "Physics": [],
+      "NIS": [
+        "allergic-like",
+        "contrast reaction"
       ]
     },
     "physicsOverrides": [
@@ -134,10 +223,14 @@
       "acquisition",
       "below",
       "catheter",
-      "catheters"
+      "catheters",
+      "normalization",
+      "dysplasia",
+      "trauma"
     ],
     "maxPerMiss": 6,
-    "bringBackPerMiss": 4
+    "bringBackPerMiss": 4,
+    "topicRepeat": true
   },
   "choicesOnFront": {
     "_comment": "extraTriggers: phrases in the question sentence that put the answer options on the card front.",
@@ -153,6 +246,7 @@
     "_comment": "A qbank's own section codes -> Core section, per site (lowercase site name), e.g. \"radcoreprep\": { \"XY\": \"GI\" }. Adds to the built-in codes.",
     "radcoreprep": {}
   },
+  "siteSelectors": {},
   "support": {
     "reportUrl": "https://docs.google.com/forms/d/e/1FAIpQLScz94SE4Nec_oWisVQ6aY3IQdiaUPf3bmgBmA1fTZjhcw1ohg/viewform",
     "helpUrl": "",
@@ -166,5 +260,88 @@
     "_comment": "4.2.2 deck check: extra section names for deck tag hierarchies (plain substrings) and tag roots to ignore",
     "sectionKeywords": {},
     "skipRoots": []
+  },
+  "exams": {
+    "_comment": "4.2.4: ABR exam dates by graduation year (YYYY-MM-DD). Core moved to the fall of R4 for classes graduating 2029 on (ABR, Dec 2025). Exact fall dates: update here when the ABR posts them.",
+    "coreByGrad": {
+      "2027": "2026-06-08",
+      "2028": "2027-06-08",
+      "2029": "2028-10-01",
+      "2030": "2029-10-01",
+      "2031": "2030-10-01"
+    },
+    "oralByGrad": {
+      "2027": "2028-02-01",
+      "2028": "2028-06-15",
+      "2029": "2029-06-15",
+      "2030": "2030-06-15",
+      "2031": "2031-06-15"
+    }
+  },
+  "notice": {},
+  "ai": {
+    "_comment": "On-device matching for related cards (4.2.7). models: Hugging Face model ids by hardware tier; large '' = everyone uses base. host '' = huggingface.co.",
+    "models": {
+      "base": "Xenova/all-MiniLM-L6-v2",
+      "large": "Xenova/bge-base-en-v1.5"
+    },
+    "dtype": {
+      "base": "q8",
+      "large": "fp32"
+    },
+    "host": "",
+    "syncMinutes": 30,
+    "readyShare": 0.9,
+    "match": {
+      "base": {
+        "dropBelow": 0.25,
+        "dropUnder": 0.4,
+        "dropGap": 0.15,
+        "addAbove": 0.6,
+        "anySectionAbove": 0.75,
+        "addWhenFewer": 2,
+        "maxAdd": 3,
+        "weight": 6
+      },
+      "large": {
+        "dropBelow": 0.55,
+        "dropUnder": 0.7,
+        "dropGap": 0.08,
+        "addAbove": 0.8,
+        "anySectionAbove": 0.86,
+        "addWhenFewer": 2,
+        "maxAdd": 3,
+        "weight": 6
+      }
+    },
+    "drill": {
+      "minSim": 0.4,
+      "max": 80,
+      "minFocus": 3,
+      "labelShare": 0.5
+    },
+    "prefix": {
+      "large": {
+        "query": "Represent this sentence for searching relevant passages: ",
+        "doc": ""
+      }
+    },
+    "linkTerm": false
+  },
+  "oral": {
+    "_about": "4.3 preview oral-board card style. Extra critical-finding terms and extra management-question phrases, added to the built-in lists.",
+    "criticalExtra": [],
+    "managementExtra": []
+  },
+  "cardOptimize": {
+    "_comment": "4.3.7 card compactness & AI synthesis (Layers 1-3). Front/back word thresholds, CiP deduplication, Chrome Built-in AI and optional BYOK Gemini.",
+    "frontMaxWords": 65,
+    "historyFrontMaxChars": 240,
+    "backCollapseWords": 95,
+    "takeawayMaxSentences": 2,
+    "cipSkipRedundantUnknown": true,
+    "aiTimeoutMs": 12000,
+    "geminiModel": "gemini-3.5-flash-lite",
+    "geminiThinkingLevel": "minimal"
   }
 }
