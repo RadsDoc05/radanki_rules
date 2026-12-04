@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.12.03-1",
+  "version": "2026.12.04-1",
   "minExtensionVersion": "4.0.0",
   "_about": "RadAnki rules: data only (no code). The built-in copy ships with the extension; a newer copy is read once a day from the radanki_rules GitHub repo. Lists here ADD to the rules built into the code.",
   "features": {
@@ -341,7 +341,7 @@
     "takeawayMaxSentences": 2,
     "cipSkipRedundantUnknown": true,
     "aiTimeoutMs": 12000,
-    "geminiModel": "gemini-3.5-flash-lite",
-    "geminiThinkingLevel": "minimal"
+    "geminiModel": "gemini-4-hydrogen",
+    "geminiThinkingLevel": "low"
   }
 }
