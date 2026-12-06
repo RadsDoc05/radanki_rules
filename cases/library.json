@@ -1,477 +1,9 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12-06",
-  "auditedBy": "medgemma2:26b",
+  "auditedBy": "medgemma2:26b + visual_v5",
   "license": "CC BY 4.0 / CC0",
   "cases": [
-    {
-      "id": "lib-pmc12728450",
-      "v": 1,
-      "status": "approved",
-      "category": "Neuro",
-      "subspecialty": "Sella",
-      "topic": "pituitary apoplexy",
-      "modality": "MRI",
-      "mustCall": true,
-      "difficulty": 3,
-      "quality": 5,
-      "diagnosis": "Pituitary apoplexy (hemorrhagic macroadenoma)",
-      "clinicalCue": "A 54-year-old woman has two days of frontal headache, vomiting and crushing pain at the corner of her left eye. She has a painful left third nerve palsy with a sluggish pupil. Head CT was read as normal.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/neuro/lib-pmc12728450-01.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12728450/cureus-0017-00000097625-i04_clean.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 2,
-          "file": "cureus-0017-00000097625-i03.jpg",
-          "caption": "MRI head: bulky enlarged left pituitary gland with high T1 and low T2 signal in the left lobe (hemorrhagic change)."
-        },
-        {
-          "fig": 3,
-          "file": "cureus-0017-00000097625-i04.jpg",
-          "caption": "Pituitary MRI with contrast: asymmetric enlargement of the left pituitary gland, slight suprasellar extension, no chiasm compression."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC12728450",
-        "title": "Pituitary Macroadenoma: A Conservative Approach to Apoplexy",
-        "journal": "Cureus",
-        "year": "2025",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12728450/",
-        "attribution": "Pituitary Macroadenoma: A Conservative Approach to Apoplexy. Cureus 2025. PMC12728450. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Asymmetrically enlarged left pituitary gland with intrinsic T1 hyperintensity",
-          "Extension toward the left cavernous sinus"
-        ],
-        "findingsNice": [
-          "Mild suprasellar extension without chiasm compression",
-          "Heterogeneous or reduced enhancement of the hemorrhagic part"
-        ],
-        "differential": [
-          {
-            "dx": "Rathke cleft cyst",
-            "against": "Sudden painful ophthalmoplegia and asymmetric gland enlargement"
-          },
-          {
-            "dx": "Posterior communicating artery aneurysm",
-            "against": "The abnormality arises from the gland itself; still worth CTA"
-          },
-          {
-            "dx": "Lymphocytic hypophysitis",
-            "against": "T1 bright blood products favor hemorrhage"
-          }
-        ],
-        "nextSteps": [
-          "Urgent endocrine labs and stress-dose steroids",
-          "Neurosurgery and ophthalmology review",
-          "CTA if an aneurysm has not been excluded"
-        ],
-        "critical": {
-          "is": true,
-          "what": "Pituitary apoplexy",
-          "call": "Call the treating team now: pituitary apoplexy with third nerve palsy; risk of adrenal crisis, start steroids."
-        },
-        "modelAnswer": "Pituitary MRI shows an asymmetrically enlarged left side of the gland with intrinsic high T1 signal, slight suprasellar extension and encroachment on the left cavernous sinus, without chiasm compression. With sudden headache, vomiting and a painful third nerve palsy, this is pituitary apoplexy, hemorrhage into a macroadenoma. Rathke cleft cyst and hypophysitis are on the differential but do not explain this acute presentation, and a posterior communicating aneurysm must be excluded as a cause of a painful third nerve palsy. This is urgent: I would call the team to start stress-dose steroids and check pituitary hormones, and involve neurosurgery and ophthalmology. Note that the initial CT was normal.",
-        "mainWhere": "the sella, on the left"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12728450.1/cureus-0017-00000097625-i03.jpg",
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12728450.1/cureus-0017-00000097625-i04.jpg"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12728450/cureus-0017-00000097625-i03_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 318,
-                "y": 258,
-                "w": 166,
-                "h": 152
-              }
-            ]
-          }
-        },
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12728450/cureus-0017-00000097625-i04_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 325,
-                "y": 199,
-                "w": 159,
-                "h": 195
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Neuro",
-      "ankiTags": [
-        "Pituitary",
-        "Pituitary apoplexy",
-        "MRI"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      },
-      "annotationCleaned": true
-    },
-    {
-      "id": "lib-pmc12240568",
-      "v": 1,
-      "status": "approved",
-      "category": "Neuro",
-      "subspecialty": "Sella",
-      "topic": "pituitary macroadenoma",
-      "modality": "CT and MRI",
-      "mustCall": false,
-      "difficulty": 1,
-      "quality": 4,
-      "diagnosis": "Pituitary macroadenoma",
-      "clinicalCue": "A 78-year-old man has two days of reduced alertness, then headache and throat pain. He has diabetes, hypertension and ischemic heart disease.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/neuro/lib-pmc12240568-01.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 0,
-          "file": "cureus-0017-00000085640-i01.jpg",
-          "caption": "Sagittal CT (A) and MRI (B): sellar mass extending into the suprasellar region and sphenoid sinus."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC12240568",
-        "title": "Exploring the Symptoms and Treatment of a Pituitary Macroadenoma: A Case Report",
-        "journal": "Cureus",
-        "year": "2025",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240568/",
-        "attribution": "Exploring the Symptoms and Treatment of a Pituitary Macroadenoma: A Case Report. Cureus 2025. PMC12240568. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Sellar mass extending into the suprasellar cistern",
-          "Downward extension into the sphenoid sinus with sellar floor erosion"
-        ],
-        "findingsNice": [
-          "Expanded sella",
-          "Waist at the diaphragma sellae (snowman shape)"
-        ],
-        "differential": [
-          {
-            "dx": "Meningioma",
-            "against": "Centered in an expanded sella, no dural tail"
-          },
-          {
-            "dx": "Craniopharyngioma",
-            "against": "Older adult, no calcification or cysts"
-          },
-          {
-            "dx": "Metastasis",
-            "against": "No known primary; slow sellar expansion"
-          }
-        ],
-        "nextSteps": [
-          "Pituitary hormone panel, including cortisol and prolactin",
-          "Visual field testing",
-          "Neurosurgical referral"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "Sagittal CT (A) and MRI (B) demonstrate a large mass expanding the sella turcica. The mass extends superiorly into the suprasellar cistern with a characteristic waist at the diaphragma sellae and inferiorly through the sellar floor into the sphenoid sinus. The most likely diagnosis is a pituitary macroadenoma. The differential includes a meningioma (typically lacks sellar expansion and dural tail), craniopharyngioma (usually cystic/calcified), and metastasis. Given the patient's altered consciousness and headache, urgent evaluation for pituitary apoplexy is required. Next steps include a pituitary hormone panel (cortisol, prolactin), visual field testing, and neurosurgical consultation. If hemorrhage were suspected, an MRI would be prioritized to assess for acute apoplexy.",
-        "mainWhere": "the midline skull base"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12240568.1/cureus-0017-00000085640-i01.jpg"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12240568/cureus-0017-00000085640-i01_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 259,
-                "y": 76,
-                "w": 225,
-                "h": 125
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Neuro",
-      "ankiTags": [
-        "Pituitary macroadenoma",
-        "Sellar mass",
-        "Suprasellar extension"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      },
-      "annotationCleaned": true
-    },
-    {
-      "id": "lib-pmc13565770",
-      "v": 1,
-      "status": "approved",
-      "category": "Neuro",
-      "subspecialty": "Brain",
-      "topic": "herpes simplex encephalitis",
-      "modality": "CT and MRI",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Herpes simplex encephalitis",
-      "clinicalCue": "An 85-year-old woman has five days of fever to 38 \u00b0C, increasing drowsiness and reduced responsiveness. She had shingles three months ago. CSF cell count is normal.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13565770/jcm-15-06704-g001_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13565770/jcm-15-06704-g002_clean.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 0,
-          "file": "jcm-15-06704-g001.webp",
-          "caption": "Axial head CT: hypodense lesion in the left insular cortex with poorly defined margins."
-        },
-        {
-          "fig": 1,
-          "file": "jcm-15-06704-g002.webp",
-          "caption": "MRI (A) DWI: bilateral cortical diffusion restriction in the temporal lobes, insular cortices and basal frontal lobes, with mesial temporal involvement."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13565770",
-        "title": "A Fatal Herpes Simplex Encephalitis with a Normocellular Cerebrospinal Fluid: A Case Report",
-        "journal": "Journal of Clinical Medicine",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565770/",
-        "attribution": "A Fatal Herpes Simplex Encephalitis with a Normocellular Cerebrospinal Fluid: A Case Report. Journal of Clinical Medicine 2026. PMC13565770. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Hypodensity of the left insular cortex on CT",
-          "Restricted diffusion of the insular and medial temporal cortex on MRI"
-        ],
-        "findingsNice": [
-          "Cortical swelling with sparing of the basal ganglia",
-          "Involvement may be bilateral but asymmetric"
-        ],
-        "differential": [
-          {
-            "dx": "Acute MCA infarct",
-            "against": "Limbic distribution with fever and sparing of the basal ganglia"
-          },
-          {
-            "dx": "Autoimmune limbic encephalitis",
-            "against": "Acute febrile course"
-          },
-          {
-            "dx": "Status epilepticus changes",
-            "against": "No witnessed seizures; insular-temporal pattern"
-          }
-        ],
-        "nextSteps": [
-          "Start IV acyclovir immediately",
-          "CSF HSV PCR (repeat if negative early)",
-          "EEG"
-        ],
-        "critical": {
-          "is": true,
-          "what": "Suspected HSV encephalitis",
-          "call": "Call the treating physician now: imaging suggests herpes encephalitis, start acyclovir without waiting for PCR."
-        },
-        "modelAnswer": "CT shows ill-defined hypodensity of the left insular cortex, and MRI shows restricted diffusion and swelling of the insular and medial temporal cortex, sparing the basal ganglia. In an elderly woman with fever and declining consciousness, this limbic pattern is herpes simplex encephalitis until proven otherwise, even with a normal CSF cell count. The main differential is an acute middle cerebral artery infarct, which would involve the basal ganglia and fit a vascular territory, and autoimmune encephalitis, which is usually subacute. I would call the clinical team to start intravenous acyclovir immediately and send CSF for HSV PCR.",
-        "mainWhere": "the left temporal lobe and insula"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13565770.1/jcm-15-06704-g001.webp",
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13565770.1/jcm-15-06704-g002.webp"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13565770/jcm-15-06704-g001_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 234,
-                "y": 142,
-                "w": 322,
-                "h": 174
-              }
-            ]
-          }
-        },
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13565770/jcm-15-06704-g002_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 870,
-                "y": 389,
-                "w": 448,
-                "h": 320
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Neuro",
-      "ankiTags": [
-        "Herpes simplex encephalitis",
-        "MRI",
-        "DWI"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The images are diagnostic and correctly show the classic limbic pattern of HSV encephalitis across CT and MRI sequences, and the model answer accurately describes the findings and management."
-      }
-    },
-    {
-      "id": "lib-pmc13657615",
-      "v": 1,
-      "status": "approved",
-      "category": "Neuro",
-      "subspecialty": "Brain",
-      "topic": "subarachnoid hemorrhage",
-      "modality": "CT",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Perimesencephalic (non-aneurysmal pattern) subarachnoid hemorrhage",
-      "clinicalCue": "A 58-year-old woman with hypertension has a headache that built over a day into the worst headache of her life, with vomiting and photophobia. No loss of consciousness.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13657615/ms9-88-6902-g001_clean.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 0,
-          "file": "ms9-88-6902-g001.webp",
-          "caption": "Non-contrast head CT: hyperdense SAH centered in the perimesencephalic cisterns."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13657615",
-        "title": "Non-aneurysmal perimesencephalic subarachnoid hemorrhage in a middle-aged female possibly triggered by Valsalva-like event and uncontrolled hypertension: a case report",
-        "journal": "Annals of Medicine and Surgery",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13657615/",
-        "attribution": "Non-aneurysmal perimesencephalic subarachnoid hemorrhage in a middle-aged female possibly triggered by Valsalva-like event and uncontrolled hypertension: a case report. Annals of Medicine and Surgery 2026. PMC13657615. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Hyperdense blood in the cisterns around the midbrain",
-          "Blood centered anterior to the brainstem without large sylvian or interhemispheric extension"
-        ],
-        "findingsNice": [
-          "No intraventricular or parenchymal hemorrhage",
-          "No hydrocephalus"
-        ],
-        "differential": [
-          {
-            "dx": "Aneurysmal SAH (basilar or posterior circulation)",
-            "against": "Limited perimesencephalic distribution, but CTA is required"
-          },
-          {
-            "dx": "Traumatic SAH",
-            "against": "No trauma, blood not over the convexities"
-          },
-          {
-            "dx": "Pseudo-SAH from diffuse edema",
-            "against": "No global edema"
-          }
-        ],
-        "nextSteps": [
-          "CT angiography of the head",
-          "Neurosurgery consult",
-          "Catheter angiography if CTA is negative per local protocol"
-        ],
-        "critical": {
-          "is": true,
-          "what": "Subarachnoid hemorrhage",
-          "call": "Call the ED physician now: subarachnoid hemorrhage, recommend CTA for aneurysm."
-        },
-        "modelAnswer": "Noncontrast head CT shows hyperdense blood in the perimesencephalic cisterns, centered in front of the midbrain and pons, without significant extension into the sylvian fissures, interhemispheric fissure or ventricles, and without hydrocephalus. This is subarachnoid hemorrhage in a perimesencephalic pattern. That pattern is often non-aneurysmal and has a benign course, but a posterior circulation aneurysm can look the same, so it cannot be assumed. I would call the emergency physician directly, recommend CT angiography of the head now and neurosurgical consultation, with catheter angiography if CTA is negative according to local practice.",
-        "mainWhere": "the cisterns around the brainstem"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13657615.1/ms9-88-6902-g001.webp"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13657615/ms9-88-6902-g001_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 583,
-                "y": 392,
-                "w": 441,
-                "h": 323
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Neuro",
-      "ankiTags": [
-        "Subarachnoid hemorrhage",
-        "Perimesencephalic",
-        "CT"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The image is a classic, high-quality CT scan showing a perimesencephalic subarachnoid hemorrhage with the characteristic distribution and no evidence of aneurysm-related extension."
-      }
-    },
     {
       "id": "lib-pmc12701542",
       "v": 1,
@@ -486,8 +18,7 @@
       "diagnosis": "Internal carotid artery dissection",
       "clinicalCue": "A 60-year-old man with poorly controlled hypertension has two days of a dull left-sided headache. Blood pressure is 220/140. He has a left-sided droopy eyelid and a small left pupil.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/neuro/lib-pmc12701542-01.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/neuro/lib-pmc12701542-02.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/neuro/lib-pmc12701542-01.jpg"
       ],
       "imageRefs": [
         {
@@ -705,135 +236,6 @@
       "annotationCleaned": true
     },
     {
-      "id": "lib-pmc13521310",
-      "v": 1,
-      "status": "approved",
-      "category": "Cardiothoracic",
-      "subspecialty": "Mediastinum",
-      "topic": "pneumomediastinum",
-      "modality": "Radiograph and CT",
-      "mustCall": false,
-      "difficulty": 1,
-      "quality": 4,
-      "diagnosis": "Spontaneous pneumomediastinum with small pneumopericardium",
-      "clinicalCue": "A 25-year-old woman with asthma has had a day of cough, shortness of breath and pleuritic chest pain despite her inhaler. She has been coughing vigorously.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13521310/cureus-0018-00000113502-i01_clean.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 0,
-          "file": "cureus-0018-00000113502-i01.webp",
-          "caption": "AP chest radiograph: subcutaneous gas in the lower neck with pneumomediastinum and pneumopericardium."
-        },
-        {
-          "fig": 1,
-          "file": "cureus-0018-00000113502-i02.webp",
-          "caption": "Non-contrast chest CT: extensive pneumomediastinum, small anterior pneumopericardium, subcutaneous emphysema."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13521310",
-        "title": "Spontaneous Pneumomediastinum in a Patient With Asthma: A Case Report",
-        "journal": "Cureus",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13521310/",
-        "attribution": "Spontaneous Pneumomediastinum in a Patient With Asthma: A Case Report. Cureus 2026. PMC13521310. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Gas outlining the mediastinal structures",
-          "Subcutaneous emphysema in the lower neck"
-        ],
-        "findingsNice": [
-          "Continuous diaphragm sign or gas along the aortic knob",
-          "No pneumothorax or esophageal abnormality"
-        ],
-        "differential": [
-          {
-            "dx": "Esophageal perforation (Boerhaave)",
-            "against": "No vomiting, no effusion or esophageal wall abnormality"
-          },
-          {
-            "dx": "Pneumothorax",
-            "against": "Gas is mediastinal with no pleural line"
-          },
-          {
-            "dx": "Tracheobronchial injury",
-            "against": "No trauma or instrumentation"
-          }
-        ],
-        "nextSteps": [
-          "Treat the asthma exacerbation, analgesia and observation",
-          "Esophagram only if vomiting or a perforation is suspected",
-          "Follow-up radiograph"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The chest radiograph demonstrates lucent streaks of gas outlining the mediastinal structures and extending into the soft tissues of the lower neck, consistent with pneumomediastinum. There is no evidence of a pneumothorax. In a young asthmatic with vigorous coughing, this is most likely spontaneous pneumomediastinum resulting from alveolar rupture (Macklin effect) with gas tracking along the bronchovascular sheaths. The primary differential is esophageal perforation (Boerhaave syndrome), which would be more likely if the patient had a history of forceful vomiting or if a pleural effusion were present. Management is typically conservative, focusing on treating the underlying asthma exacerbation and providing analgesia. An esophagram would be indicated only if the clinical history strongly suggested a perforation.",
-        "mainWhere": "the mediastinum and lower neck"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13521310.1/cureus-0018-00000113502-i01.webp",
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13521310.1/cureus-0018-00000113502-i02.webp"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13521310/cureus-0018-00000113502-i01_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 552,
-                "y": 336,
-                "w": 848,
-                "h": 686
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Chest",
-      "ankiTags": [
-        "pneumomediastinum",
-        "pneumopericardium",
-        "subcutaneous emphysema"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "fix",
-        "quality": 4,
-        "reason": "The model answer mentions CT findings (pneumopericardium) that are not visible on the provided chest radiograph, although the diagnosis is correct."
-      },
-      "followUpImages": [
-        {
-          "label": "chest x-ray",
-          "modality": "X-ray",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/cardiothoracic/lib-pmc13521310-02.jpg"
-          ]
-        },
-        {
-          "label": "CT pneumomediastinum",
-          "modality": "CT",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/cardiothoracic/lib-pmc13521310-03.jpg"
-          ]
-        }
-      ]
-    },
-    {
       "id": "lib-pmc13554846",
       "v": 1,
       "status": "approved",
@@ -941,13 +343,6 @@
         "reason": "The image is a clear, diagnostic CTPA showing bilateral pulmonary emboli and right heart strain, and the model answer accurately describes these findings."
       },
       "followUpImages": [
-        {
-          "label": "CT pulmonary angiography",
-          "modality": "CT",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/cardiothoracic/lib-pmc13554846-02.jpg"
-          ]
-        },
         {
           "label": "fluoroscopic catheter placement",
           "modality": "Ultrasound",
@@ -1181,114 +576,6 @@
         "quality": 5,
         "reason": "The image clearly demonstrates a large right tension pneumothorax with mediastinal shift and lung collapse, perfectly matching the clinical scenario and model answer."
       }
-    },
-    {
-      "id": "lib-pmc13401764",
-      "v": 1,
-      "status": "approved",
-      "category": "Cardiothoracic",
-      "subspecialty": "Vascular",
-      "topic": "pulmonary arteriovenous malformation",
-      "modality": "CTA",
-      "mustCall": false,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Pulmonary arteriovenous malformations (hereditary hemorrhagic telangiectasia)",
-      "clinicalCue": "A 25-year-old man has three days of shortness of breath and chest discomfort. Room-air oxygen saturation is 88-92%. He has had frequent nosebleeds all his life, as has his mother, and had brain surgery at age five.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/cardiothoracic/lib-pmc13401764-01.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 0,
-          "file": "cureus-0018-00000111545-i01.jpg",
-          "caption": "Pre-procedure CTA: AVM about 18 mm in the right lower lobe (A) and a left-sided AVM (B)."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13401764",
-        "title": "Anesthetic Considerations for Pulmonary Arteriovenous Malformation Embolization in a Patient With Hereditary Hemorrhagic Telangiectasia: A Case Report",
-        "journal": "Cureus",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13401764/",
-        "attribution": "Anesthetic Considerations for Pulmonary Arteriovenous Malformation Embolization in a Patient With Hereditary Hemorrhagic Telangiectasia: A Case Report. Cureus 2026. PMC13401764. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Serpiginous enhancing vascular lesion about 18 mm in the right lower lobe",
-          "Feeding artery and draining vein connected to the lesion",
-          "Second lesion in the left lung"
-        ],
-        "findingsNice": [
-          "Enhances with the pulmonary arteries, same density as vessels",
-          "Measure feeding artery diameter (3 mm or more is treated)"
-        ],
-        "differential": [
-          {
-            "dx": "Pulmonary nodule or metastasis",
-            "against": "Enhances like a vessel and connects to an artery and vein"
-          },
-          {
-            "dx": "Pulmonary varix",
-            "against": "Feeding artery present"
-          },
-          {
-            "dx": "Hepatopulmonary syndrome",
-            "against": "Discrete macroscopic shunts"
-          }
-        ],
-        "nextSteps": [
-          "Referral for transcatheter embolization",
-          "Screen for brain and liver AVMs (HHT)",
-          "Antibiotic prophylaxis before dental work and air filters on IV lines"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "CT angiography shows a serpiginous enhancing vascular lesion of about 18 millimeters in the right lower lobe with a feeding artery and a draining vein, and a second similar lesion in the left lung. These are pulmonary arteriovenous malformations. With lifelong nosebleeds, a similar family history and probable prior brain surgery, this fits hereditary hemorrhagic telangiectasia. A nodule or metastasis would not enhance like a vessel and connect to an artery and vein. These shunts cause hypoxemia and paradoxical emboli, so I would recommend embolization of lesions with feeders of three millimeters or more, screening for brain and liver malformations, and precautions against air on intravenous lines.",
-        "mainWhere": "the lower lobes of both lungs"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13401764.1/cureus-0018-00000111545-i01.jpg"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13401764/cureus-0018-00000111545-i01_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 334,
-                "y": 139,
-                "w": 150,
-                "h": 121
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Chest",
-      "ankiTags": [
-        "Pulmonary AVM",
-        "Hereditary Hemorrhagic Telangiectasia",
-        "CTA"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      },
-      "annotationCleaned": true
     },
     {
       "id": "lib-pmc9844958",
@@ -1755,127 +1042,6 @@
         "quality": 5,
         "reason": "The images are diagnostic and clearly show the extensive marrow edema and the focal nidus characteristic of an intra-articular osteoid osteoma, with the model answer accurately describing the findings and differential."
       }
-    },
-    {
-      "id": "lib-pmc13574894",
-      "v": 1,
-      "status": "approved",
-      "category": "MSK",
-      "subspecialty": "Tumor",
-      "topic": "osteoid osteoma",
-      "modality": "Radiograph and CT",
-      "mustCall": false,
-      "difficulty": 1,
-      "quality": 5,
-      "diagnosis": "Cortical osteoid osteoma",
-      "clinicalCue": "A 32-year-old woman at 34 weeks of pregnancy has seven months of worsening right leg pain, worse at night, now limiting weight-bearing. Lumbar spine MRI was normal.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13574894/256_2026_5304_Fig2_HTML_clean.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 0,
-          "file": "256_2026_5304_Fig1_HTML.webp",
-          "caption": "Lateral radiograph: focal cortical thickening and periosteal bone formation, posterior proximal tibial diaphysis."
-        },
-        {
-          "fig": 1,
-          "file": "256_2026_5304_Fig2_HTML.webp",
-          "caption": "CT sagittal/coronal/axial: subperiosteal nidus with central calcification and cortical thickening."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13574894",
-        "title": "CT-guided radiofrequency ablation of a tibial osteoid osteoma in pregnancy",
-        "journal": "Skeletal Radiology",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13574894/",
-        "attribution": "CT-guided radiofrequency ablation of a tibial osteoid osteoma in pregnancy. Skeletal Radiology 2026. PMC13574894. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Focal fusiform cortical thickening of the posterior proximal tibial diaphysis",
-          "Small lucent nidus within the thickened cortex on CT"
-        ],
-        "findingsNice": [
-          "Central mineralization of the nidus",
-          "Solid periosteal reaction without aggressive features"
-        ],
-        "differential": [
-          {
-            "dx": "Stress fracture",
-            "against": "Round nidus rather than a linear fracture line"
-          },
-          {
-            "dx": "Brodie abscess",
-            "against": "Small nidus with cortical thickening, no sinus tract"
-          },
-          {
-            "dx": "Osteoblastoma",
-            "against": "Nidus under 1.5-2 cm"
-          }
-        ],
-        "nextSteps": [
-          "CT-guided radiofrequency ablation (here done in pregnancy with shielding)",
-          "NSAIDs if appropriate for gestational age"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The lateral radiograph shows focal fusiform cortical thickening and solid periosteal new bone along the posterior proximal tibial diaphysis. CT shows a small round lucent nidus within the thickened cortex. With night pain in a young adult, this is a cortical osteoid osteoma of the tibia. A stress fracture would have a linear lucency, a Brodie abscess is usually larger with a sinus tract, and an osteoblastoma has a nidus larger than about two centimeters. Treatment is CT-guided radiofrequency ablation; in pregnancy that can be done with careful dose reduction and shielding, as here.",
-        "mainWhere": "the back of the upper right tibia"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13574894.1/256_2026_5304_Fig1_HTML.webp",
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13574894.1/256_2026_5304_Fig2_HTML.webp"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13574894/256_2026_5304_Fig2_HTML_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 145,
-                "y": 149,
-                "w": 97,
-                "h": 170
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "MSK",
-      "ankiTags": [
-        "osteoid osteoma",
-        "tibial diaphysis",
-        "cortical thickening"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The image is a classic diagnostic radiograph showing the pathognomonic fusiform cortical thickening and nidus of an osteoid osteoma in the proximal tibia."
-      },
-      "followUpImages": [
-        {
-          "label": "Tibia and fibula lateral x-ray",
-          "modality": "X-ray",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/msk/lib-pmc13574894-02.jpg"
-          ]
-        }
-      ]
     },
     {
       "id": "lib-pmc13256405",
@@ -2346,8 +1512,7 @@
       "diagnosis": "Medulloblastoma with obstructive hydrocephalus",
       "clinicalCue": "A 5-year-old boy has two weeks of headache that is worse in the morning, frequent falls and difficulty walking.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13453439/gr1_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/peds/lib-pmc13453439-02.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13453439/gr1_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -2460,8 +1625,7 @@
       "diagnosis": "Complex fibroadenoma (DCIS found within it on excision)",
       "clinicalCue": "A 29-year-old woman has felt a lump in the upper outer right breast for six months. It is superficial, mobile and non-tender, about 3 cm.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13773657/jmc-17-12-702-g001_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/breast/lib-pmc13773657-02.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13773657/jmc-17-12-702-g001_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -2664,122 +1828,7 @@
         "quality": 5,
         "reason": "The image is a clear, diagnostic mammogram showing a large retroareolar mass consistent with the clinical history and diagnosis."
       },
-      "followUpImages": [
-        {
-          "label": "mammogram right breast",
-          "modality": "Mammogram",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/breast/lib-pmc13492249-02.jpg"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "lib-pmc13170030",
-      "v": 1,
-      "status": "approved",
-      "category": "Breast",
-      "subspecialty": "Infection",
-      "topic": "breast abscess",
-      "modality": "Ultrasound",
-      "mustCall": false,
-      "difficulty": 1,
-      "quality": 5,
-      "diagnosis": "Non-lactational breast abscess",
-      "clinicalCue": "A 36-year-old woman who is not breastfeeding has had pain and gradually increasing swelling in the right breast for about four weeks.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13170030/PJMS-42-4-S175-g001_clean.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 0,
-          "file": "PJMS-42-4-S175-g001.jpg",
-          "caption": "US right breast: well-defined hypoechoic retroareolar lesion with internal echoes."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13170030",
-        "title": "Breast Abscess Caused by Salmonella paratyphi A in an Immunocompetent Non-Lactating Female: A Case Report",
-        "journal": "Pakistan Journal of Medical Sciences",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170030/",
-        "attribution": "Breast Abscess Caused by Salmonella paratyphi A in an Immunocompetent Non-Lactating Female: A Case Report. Pakistan Journal of Medical Sciences 2026. PMC13170030. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Well-defined hypoechoic collection with internal echoes in the right retroareolar region",
-          "Surrounding edema or hyperemia"
-        ],
-        "findingsNice": [
-          "Posterior acoustic enhancement",
-          "No solid vascular component"
-        ],
-        "differential": [
-          {
-            "dx": "Inflammatory breast cancer",
-            "against": "Focal fluid collection; must follow to resolution"
-          },
-          {
-            "dx": "Idiopathic granulomatous mastitis",
-            "against": "Single collection; biopsy if it recurs"
-          },
-          {
-            "dx": "Complicated cyst or galactocele",
-            "against": "Not lactating, painful and inflamed"
-          }
-        ],
-        "nextSteps": [
-          "Ultrasound-guided aspiration with culture",
-          "Antibiotics",
-          "Follow-up ultrasound to resolution; biopsy any residual mass"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "Ultrasound of the right breast shows a well-defined hypoechoic collection with internal echoes in the retroareolar region, with surrounding edematous tissue. In a non-lactating woman with a painful enlarging area, this is a breast abscess. The differential includes inflammatory breast cancer and idiopathic granulomatous mastitis, so the collection must be followed to resolution. I would recommend ultrasound-guided aspiration with culture, which in this case grew an unusual organism, Salmonella Paratyphi A, along with antibiotics and follow-up ultrasound, biopsying anything that persists.",
-        "mainWhere": "the right retroareolar region"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13170030.1/PJMS-42-4-S175-g001.jpg"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13170030/PJMS-42-4-S175-g001_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 183,
-                "y": 133,
-                "w": 241,
-                "h": 176
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Breast",
-      "ankiTags": [
-        "Breast",
-        "Abscess",
-        "Ultrasound"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The image is a clear, diagnostic ultrasound showing a classic retroareolar abscess with internal echoes and surrounding edema, perfectly matching the clinical presentation and model answer."
-      }
+      "followUpImages": []
     },
     {
       "id": "lib-pmc12814991",
@@ -3018,15 +2067,7 @@
         "quality": 5,
         "reason": "The ultrasound image clearly demonstrates a well-circumscribed, mixed-echogenicity mass with a thin capsule, perfectly matching the description of a breast hamartoma."
       },
-      "followUpImages": [
-        {
-          "label": "breast ultrasound",
-          "modality": "Ultrasound",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/breast/lib-pmc11381083-02.jpg"
-          ]
-        }
-      ]
+      "followUpImages": []
     },
     {
       "id": "lib-pmc13572210",
@@ -3299,241 +2340,6 @@
         "verdict": "approve",
         "quality": 5,
         "reason": "The images clearly show the irregular mass with homogeneous enhancement and restricted diffusion (DWI/ADC) characteristic of lymphoma, and the clinical cue is appropriately structured for a boards-style question."
-      }
-    },
-    {
-      "id": "lib-pmc11309764",
-      "v": 1,
-      "status": "approved",
-      "category": "Nuclear",
-      "subspecialty": "Pulmonary",
-      "topic": "V/Q scan hot quadrate sign",
-      "modality": "V/Q scan and CT",
-      "mustCall": true,
-      "difficulty": 3,
-      "quality": 5,
-      "diagnosis": "Superior vena cava obstruction shown by the hot quadrate sign",
-      "clinicalCue": "A 42-year-old man with chronic kidney disease (dialysis access through upper-body veins over the years), heart failure and prior DVT has acute left-sided chest pain. A V/Q scan is done for suspected PE, with the tracer injected in an arm vein.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/nuclear/lib-pmc11309764-01.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 2,
-          "file": "cureus-0016-00000064122-i03.jpg",
-          "caption": "V/Q scan: focal Tc-99m MAA uptake in the anterior right upper abdomen (hepatic quadrate lobe)."
-        },
-        {
-          "fig": 0,
-          "file": "cureus-0016-00000064122-i01.jpg",
-          "caption": "CECT: intense arterial hyperenhancement of the hepatic quadrate lobe."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC11309764",
-        "title": "The Hot Quadrate Sign on a Ventilation-Perfusion (V/Q) Scan",
-        "journal": "Cureus",
-        "year": "2024",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11309764/",
-        "attribution": "The Hot Quadrate Sign on a Ventilation-Perfusion (V/Q) Scan. Cureus 2024. PMC11309764. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Focal intense tracer activity in the anterior right upper abdomen (quadrate lobe of the liver) on the perfusion images",
-          "Arterial-phase CT: intense hyperenhancement of the hepatic quadrate lobe"
-        ],
-        "findingsNice": [
-          "Enlarged internal mammary and chest wall collateral veins",
-          "Assess the lungs for mismatched perfusion defects (PE)"
-        ],
-        "differential": [
-          {
-            "dx": "Hepatic tumor",
-            "against": "Uptake follows arm injection through collaterals; matches the quadrate lobe exactly"
-          },
-          {
-            "dx": "Right-to-left shunt",
-            "against": "Shunt gives brain and kidney activity, not a focal liver spot"
-          },
-          {
-            "dx": "Free tracer or contamination",
-            "against": "Reproducible focal hepatic uptake with CT correlate"
-          }
-        ],
-        "nextSteps": [
-          "CT venography of the chest to confirm SVC/brachiocephalic obstruction",
-          "Report the V/Q lung findings for PE separately"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The perfusion images show focal intense activity in the anterior right upper abdomen projecting over the liver, and arterial-phase CT shows intense hyperenhancement of the quadrate lobe with prominent internal mammary collateral vessels. This is the hot quadrate sign: when the superior vena cava is obstructed, tracer injected in an arm vein travels through chest wall and internal mammary collaterals to the paraumbilical veins and into the quadrate lobe. A liver lesion or right-to-left shunt are the alternatives, but a shunt would show brain and kidney activity. I would report the lung perfusion separately and recommend CT venography to confirm central venous obstruction, which is common with prior dialysis catheters.",
-        "mainWhere": "the anterior right upper abdomen"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11309764.1/cureus-0016-00000064122-i03.jpg",
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11309764.1/cureus-0016-00000064122-i01.jpg"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC11309764/cureus-0016-00000064122-i01_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 169,
-                "y": 92,
-                "w": 189,
-                "h": 153
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Nucs",
-      "ankiTags": [
-        "Liver",
-        "CECT",
-        "Superior vena cava obstruction"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      },
-      "annotationCleaned": true,
-      "followUpImages": [
-        {
-          "label": "CT abdomen with contrast",
-          "modality": "CT",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/nuclear/lib-pmc11309764-02.jpg"
-          ]
-        },
-        {
-          "label": "CT chest contrast",
-          "modality": "CT",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/nuclear/lib-pmc11309764-03.jpg"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "lib-pmc11284062",
-      "v": 1,
-      "status": "approved",
-      "category": "Nuclear",
-      "subspecialty": "Oncology",
-      "topic": "FDG PET bone marrow",
-      "modality": "FDG PET/CT",
-      "mustCall": false,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Acute lymphoblastic leukemia infiltrating the skeleton",
-      "clinicalCue": "A 74-year-old man has two weeks of fever, generalized weakness and shortness of breath. He is a non-smoker with no significant past history.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC11284062/fonc-14-1401453-g001_clean.jpg"
-      ],
-      "imageRefs": [
-        {
-          "fig": 0,
-          "file": "fonc-14-1401453-g001.jpg",
-          "caption": "FDG PET MIP (A): diffuse marrow uptake, axial and appendicular; fused PET/CT (B): spine and sternum."
-        }
-      ],
-      "imageReview": "ok",
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC11284062",
-        "title": "Case report: 18F-FDG PET/CT skeletal superscan-like in an adult patient with acute lymphoblastic leukemia",
-        "journal": "Frontiers in Oncology",
-        "year": "2024",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11284062/",
-        "attribution": "Case report: 18F-FDG PET/CT skeletal superscan-like in an adult patient with acute lymphoblastic leukemia. Frontiers in Oncology 2024. PMC11284062. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Markedly increased diffuse FDG uptake in the bone marrow of the axial and appendicular skeleton",
-          "Intense uptake in the spine and sternum on fused images"
-        ],
-        "findingsNice": [
-          "Appendicular marrow involvement (abnormal in adults)",
-          "Look for splenomegaly and nodal disease"
-        ],
-        "differential": [
-          {
-            "dx": "Reactive marrow (G-CSF, anemia, infection)",
-            "against": "Very intense uptake extending into the distal appendicular skeleton"
-          },
-          {
-            "dx": "Lymphoma or myeloma with marrow involvement",
-            "against": "No dominant nodal or lytic lesions; tissue needed"
-          },
-          {
-            "dx": "Diffuse metastases",
-            "against": "Uniform marrow pattern"
-          }
-        ],
-        "nextSteps": [
-          "Complete blood count with smear",
-          "Bone marrow biopsy",
-          "Hematology referral"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The FDG PET maximum intensity projection shows markedly increased diffuse uptake throughout the bone marrow of the axial and appendicular skeleton, and fused images show intense uptake in the spine and sternum, a superscan-like pattern. In an older adult with fever and weakness, and no growth factor therapy, this indicates diffuse marrow infiltration by a hematologic malignancy, here acute lymphoblastic leukemia. Reactive marrow from growth factors or infection is usually less intense and spares the distal limbs, and lymphoma or myeloma are alternatives. I would recommend a blood smear and bone marrow biopsy with hematology referral.",
-        "mainWhere": "the spine, pelvis and long bones"
-      },
-      "reviewed": {
-        "by": "auto_curate (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated visual QC, clean crop, Show-Me region box, ABR taxonomy"
-      },
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC11284062.1/fonc-14-1401453-g001.jpg"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC11284062/fonc-14-1401453-g001_clean.jpg",
-          "det": {
-            "rects": [
-              {
-                "x": 173,
-                "y": 75,
-                "w": 354,
-                "h": 350
-              }
-            ]
-          }
-        }
-      ],
-      "coreSection": "Nucs",
-      "ankiTags": [
-        "FDG PET/CT",
-        "Bone Marrow",
-        "Leukemia"
-      ],
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The images clearly demonstrate diffuse, intense marrow uptake in a superscan pattern consistent with the diagnosis, and the clinical cue is appropriately vague."
       }
     },
     {
@@ -3844,184 +2650,6 @@
       "annotationCleaned": true
     },
     {
-      "id": "lib-pmc9637843",
-      "v": 1,
-      "status": "approved",
-      "category": "Cardiothoracic",
-      "coreSection": "Chest",
-      "subspecialty": "Cardiac",
-      "topic": "pericardial tamponade",
-      "modality": "CT",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Pericardial tamponade",
-      "clinicalCue": "A 15-year-old boy presented with high fever and worsening chest pain during a recent viral illness.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/cardiothoracic/lib-pmc9637843-01.jpg"
-      ],
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC9637843.1/fped-10-1026349-g001.jpg"
-      ],
-      "regions": [],
-      "imageRefs": [
-        {
-          "fig": 1,
-          "file": "fped-10-1026349-g001.jpg",
-          "caption": "Ct image of pericardial tamponade."
-        }
-      ],
-      "imageReview": "ok",
-      "ankiTags": [
-        "Pericardial tamponade",
-        "COVID-19",
-        "Pediatric cardiac"
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC9637843",
-        "title": "Case Report: Recurrent pericardial tamponade in a child with COVID-19",
-        "journal": "Frontiers in pediatrics",
-        "year": "2022",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9637843/",
-        "attribution": "Case Report: Recurrent pericardial tamponade in a child with COVID-19. Frontiers in pediatrics 2022. PMC9637843. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Pericardial fluid collection",
-          "Compression of the right atrium",
-          "Compression of the right ventricle"
-        ],
-        "findingsNice": [
-          "Mediastinal widening",
-          "No obvious pleural effusion"
-        ],
-        "differential": [
-          {
-            "dx": "Myocardial infarction",
-            "against": "Patient is a child with fever and no risk factors for MI"
-          },
-          {
-            "dx": "Tension pneumothorax",
-            "against": "No evidence of lung collapse or mediastinal shift"
-          }
-        ],
-        "nextSteps": [
-          "Urgent pericardiocentesis",
-          "Serial echocardiography to monitor fluid status",
-          "Consideration of systemic anti-inflammatory therapy"
-        ],
-        "critical": {
-          "is": true,
-          "what": "Pericardial tamponade",
-          "call": "Urgent drainage required"
-        },
-        "modelAnswer": "The patient is a 15-year-old boy presenting with high fever and chest pain during a viral illness. Imaging reveals a significant pericardial fluid collection causing compression of the right atrium and right ventricle. This clinical picture is highly suggestive of pericardial tamponade. The differential includes other causes of pericardial effusion, but the acute presentation and clinical signs point toward tamponade. Given the severity, urgent pericardiocentesis is indicated. We must also consider the underlying cause, which in this case was related to the viral infection. The diagnosis is pericardial tamponade.",
-        "mainWhere": "the pericardium"
-      },
-      "reviewed": {
-        "by": "expand_library (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      },
-      "annotationCleaned": true
-    },
-    {
-      "id": "lib-pmc13714957",
-      "v": 1,
-      "status": "approved",
-      "category": "Neuro",
-      "coreSection": "Neuro",
-      "subspecialty": "Neuro",
-      "topic": "subarachnoid hemorrhage",
-      "modality": "X-ray",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Neurogenic pulmonary edema",
-      "clinicalCue": "A 30-year-old male presented unconscious after a fall. He had severe respiratory distress and refractory hypoxemia.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13714957/cureus-0018-00000117068-i01_clean.jpg"
-      ],
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13714957.1/cureus-0018-00000117068-i01.webp"
-      ],
-      "regions": [],
-      "imageRefs": [
-        {
-          "fig": 1,
-          "file": "cureus-0018-00000117068-i01.webp",
-          "caption": "Initial chest radiograph showing bilateral pulmonary opacities suggestive of aspiration pneumonitis or neurogenic pulmonary edema"
-        }
-      ],
-      "imageReview": "ok",
-      "ankiTags": [
-        "Neurogenic pulmonary edema",
-        "Subarachnoid hemorrhage",
-        "Chest radiograph"
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13714957",
-        "title": "Reverse Takotsubo Cardiomyopathy Complicated by Neurogenic Pulmonary Edema in Aneurysmal Subarachnoid Hemorrhage: A Case Report",
-        "journal": "Cureus",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13714957/",
-        "attribution": "Reverse Takotsubo Cardiomyopathy Complicated by Neurogenic Pulmonary Edema in Aneurysmal Subarachnoid Hemorrhage: A Case Report. Cureus 2026. PMC13714957. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Bilateral pulmonary opacities",
-          "Opacities more prominent on the left side"
-        ],
-        "findingsNice": [
-          "Progression of infiltrates on follow-up radiograph"
-        ],
-        "differential": [
-          {
-            "dx": "Aspiration pneumonitis",
-            "against": "Patient was not known to have an altered mental status prior to the event"
-          },
-          {
-            "dx": "Cardiogenic pulmonary edema",
-            "against": "The patient had no history of heart failure and was hemodynamically unstable"
-          }
-        ],
-        "nextSteps": [
-          "Echocardiography to evaluate left ventricular function",
-          "Management of refractory hypoxemia and hemodynamic instability",
-          "Consideration of pulmonary artery catheterization"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The patient is a 30-year-old male who presented with severe respiratory distress and refractory hypoxemia following a suspected subarachnoid hemorrhage. The chest radiograph demonstrates bilateral pulmonary opacities, initially more prominent on the left, which progressed on follow-up. This presentation is highly suggestive of neurogenic pulmonary edema, a known complication of severe intracranial events. The differential diagnosis includes aspiration pneumonitis, but the clinical context and lack of prior history make neurogenic pulmonary edema more likely. Next steps include echocardiography to assess for cardiac dysfunction and aggressive hemodynamic support. The patient requires careful management to balance cerebral perfusion with myocardial stability.",
-        "mainWhere": "the chest"
-      },
-      "reviewed": {
-        "by": "expand_library (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The image clearly shows bilateral pulmonary opacities consistent with the diagnosis and the clinical cue is appropriate without spoiling the diagnosis."
-      }
-    },
-    {
       "id": "lib-pmc13074103",
       "v": 1,
       "status": "approved",
@@ -4119,7 +2747,7 @@
       "coreSection": "Neuro",
       "subspecialty": "Neuro",
       "topic": "cerebral venous thrombosis",
-      "modality": "Nuclear",
+      "modality": "CT",
       "mustCall": true,
       "difficulty": 2,
       "quality": 4,
@@ -4205,13 +2833,6 @@
           "modality": "CT",
           "images": [
             "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/neuro/lib-pmc12270514-02.jpg"
-          ]
-        },
-        {
-          "label": "CT head coronal",
-          "modality": "CT",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/neuro/lib-pmc12270514-03.jpg"
           ]
         }
       ]
@@ -4313,108 +2934,6 @@
       }
     },
     {
-      "id": "lib-pmc13570706",
-      "v": 1,
-      "status": "approved",
-      "category": "MSK",
-      "coreSection": "MSK",
-      "subspecialty": "Musculoskeletal Radiology",
-      "topic": "necrotizing fasciitis",
-      "modality": "Ultrasound",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Necrotizing fasciitis",
-      "clinicalCue": "A 54-year-old male with type 2 diabetes presented with fever, chest pain, and swelling after a muscle injury. He also had a preceding leg infection that failed to respond to initial treatment.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13570706/cureus-0018-00000114487-i02_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/msk/lib-pmc13570706-02.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/msk/lib-pmc13570706-03.jpg"
-      ],
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13570706.1/cureus-0018-00000114487-i02.webp"
-      ],
-      "regions": [],
-      "imageRefs": [
-        {
-          "fig": 2,
-          "file": "cureus-0018-00000114487-i02.webp",
-          "caption": "Ultrasound of the left chest mass Ultrasound shows an irregular, hypoechoic soft-tissue mass measuring approximately 4.4 x 2.1 x 2.6 cm, with a hypoechoic extension measuring 2.7 x 2.6 cm traversing the intercostal space into the mediastinum. Multiple internal hyperechoic foci are noted, consistent with intralesional gas, and surrounding soft-tissue planes appear thickened, in keeping with an inflammatory process"
-        },
-        {
-          "figure": "Figure 1",
-          "caption": "Left lower limb ultrasound The orange arrow points to the fluid streaking at the ankle region, with fluid collection at the tibialis anterior tendon. The green arrow denotes the subcutaneous soft-tissue edema along the left lower leg",
-          "file": "images/msk/lib-pmc13570706-02.jpg"
-        },
-        {
-          "figure": "Figure 3",
-          "caption": "Ultrasound of the right chest mass Multiple internal echogenic foci producing posterior dirty shadowing, compatible with intralesional gas",
-          "file": "images/msk/lib-pmc13570706-03.jpg"
-        }
-      ],
-      "imageReview": "ok",
-      "ankiTags": [
-        "Necrotizing Fasciitis",
-        "Chest Wall",
-        "Ultrasound"
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13570706",
-        "title": "Multifocal Necrotizing Fasciitis of the Bilateral Chest Wall and Contralateral Lower Limb in a Patient With Diabetes: A Case Report",
-        "journal": "Cureus",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570706/",
-        "attribution": "Multifocal Necrotizing Fasciitis of the Bilateral Chest Wall and Contralateral Lower Limb in a Patient With Diabetes: A Case Report. Cureus 2026. PMC13570706. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Irregular, hypoechoic soft-tissue mass",
-          "Hypoechoic extension traversing the intercostal space",
-          "Internal hyperechoic foci consistent with gas"
-        ],
-        "findingsNice": [
-          "Thickened surrounding soft-tissue planes",
-          "Mediastinal extension"
-        ],
-        "differential": [
-          {
-            "dx": "Abscess",
-            "against": "The rapid progression and presence of gas suggest a more aggressive necrotizing process"
-          },
-          {
-            "dx": "Cellulitis",
-            "against": "The presence of gas and deep tissue involvement points toward necrotizing fasciitis"
-          }
-        ],
-        "nextSteps": [
-          "Urgent surgical debridement",
-          "Broad-spectrum antimicrobial therapy",
-          "Strict glycemic control"
-        ],
-        "critical": {
-          "is": true,
-          "what": "The patient has necrotizing fasciitis with mediastinal extension",
-          "call": "This is a surgical emergency requiring immediate intervention"
-        },
-        "modelAnswer": "The ultrasound demonstrates an irregular, hypoechoic soft-tissue mass in the left chest wall with internal hyperechoic foci suggestive of gas. There is also a hypoechoic extension traversing the intercostal space into the mediastinum, with thickened surrounding soft-tissue planes. This presentation is highly concerning for necrotizing fasciitis, especially given the patient's history of diabetes and recent trauma. The differential includes a deep-seated abscess or severe cellulitis, but the gas and rapid progression strongly favor necrotizing fasciitis. Immediate surgical debridement and broad-spectrum antibiotics are required. This is a critical emergency.",
-        "mainWhere": "the chest wall"
-      },
-      "reviewed": {
-        "by": "expand_library (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The image clearly shows the pathognomonic findings of gas (hyperechoic foci) and deep tissue extension consistent with necrotizing fasciitis in a diabetic patient."
-      }
-    },
-    {
       "id": "lib-pmc13692439",
       "v": 1,
       "status": "approved",
@@ -4501,100 +3020,6 @@
         "verdict": "approve",
         "quality": 5,
         "reason": "The images are high-quality sagittal MRI views showing classic signs of septic arthritis including joint effusion, synovitis, and reactive lymphadenopathy, and the clinical cue is appropriately vague."
-      }
-    },
-    {
-      "id": "lib-pmc13822952",
-      "v": 1,
-      "status": "approved",
-      "category": "MSK",
-      "coreSection": "MSK",
-      "subspecialty": "Musculoskeletal Radiology",
-      "topic": "septic arthritis",
-      "modality": "X-ray",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Bilateral septic arthritis of the hip",
-      "clinicalCue": "A previously healthy seven-year-old boy presented with progressive bilateral hip pain and fever.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13822952/cureus-0018-00000118951-i01_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/msk/lib-pmc13822952-02.jpg"
-      ],
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13822952.1/cureus-0018-00000118951-i01.webp"
-      ],
-      "regions": [],
-      "imageRefs": [
-        {
-          "fig": 1,
-          "file": "cureus-0018-00000118951-i01.webp",
-          "caption": "Case 1 Initial Pelvis Radiograph Initial presentation anteroposterior pelvic radiograph, demonstrating the absence of an obvious bony abnormality."
-        },
-        {
-          "figure": "Figure 6",
-          "caption": "Case 2 Admission Pelvis Radiograph Initial admission pelvic anteroposterior radiograph, demonstrating both hips appearance before the diagnosis of septic arthritis and right hip dislocation, showing no obvious boney pathology.",
-          "file": "images/msk/lib-pmc13822952-02.jpg"
-        }
-      ],
-      "imageReview": "ok",
-      "ankiTags": [
-        "Septic Arthritis",
-        "Pediatric Hip",
-        "X-ray"
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13822952",
-        "title": "Bilateral Septic Arthritis of the Hips in Two Children: Contrasting Presentations, Diagnostic Challenges, and Management",
-        "journal": "Cureus",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13822952/",
-        "attribution": "Bilateral Septic Arthritis of the Hips in Two Children: Contrasting Presentations, Diagnostic Challenges, and Management. Cureus 2026. PMC13822952. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Absence of obvious bony abnormality",
-          "No visible joint effusion"
-        ],
-        "findingsNice": [
-          "No fracture noted"
-        ],
-        "differential": [
-          {
-            "dx": "Transient synovitis",
-            "against": "Elevated CRP and ESR, and clinical deterioration"
-          },
-          {
-            "dx": "Osteomyelitis",
-            "against": "Absence of focal bone destruction on initial X-ray"
-          }
-        ],
-        "nextSteps": [
-          "Joint aspiration and arthrotomy",
-          "Blood cultures and inflammatory markers",
-          "Initiation of antimicrobial therapy"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The initial anteroposterior pelvic radiograph demonstrates no obvious bony abnormality, with no visible joint effusion. Despite the patient's clinical presentation of bilateral hip pain and fever, the initial imaging was unremarkable. The diagnosis is bilateral septic arthritis of the hip. The differential includes transient synovitis or osteomyelitis, but the clinical deterioration and elevated inflammatory markers strongly suggest infection. The next steps involve joint aspiration and arthrotomy for definitive diagnosis and management. This is a critical presentation requiring prompt intervention to prevent joint destruction.",
-        "mainWhere": "the pelvis"
-      },
-      "reviewed": {
-        "by": "expand_library (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The image is a clear, diagnostic AP pelvis radiograph showing no acute bony abnormalities, which is a classic finding in early septic arthritis."
       }
     },
     {
@@ -4888,111 +3313,6 @@
       "annotationCleaned": true
     },
     {
-      "id": "lib-pmc12597651",
-      "v": 1,
-      "status": "approved",
-      "category": "Abdominal",
-      "coreSection": "GI",
-      "subspecialty": "Gastrointestinal",
-      "topic": "mesenteric ischemia",
-      "modality": "X-ray",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 4,
-      "diagnosis": "Non-occlusive mesenteric ischemia",
-      "clinicalCue": "A 91-year-old bedridden woman presented with acute onset of abdominal pain, diarrhea, and hematochezia.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12597651/cureus-0017-00000094305-i01_clean.jpg"
-      ],
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12597651.1/cureus-0017-00000094305-i01.jpg"
-      ],
-      "regions": [],
-      "imageRefs": [
-        {
-          "fig": 1,
-          "file": "cureus-0017-00000094305-i01.jpg",
-          "caption": "Bowel gas on X-ray Supine (left) and side-lying (right) abdominal radiographs. The side-lying position was used instead of the upright position to evaluate for air-fluid levels because the patient was unable to stand."
-        }
-      ],
-      "imageReview": "ok",
-      "ankiTags": [
-        "Portal vein gas",
-        "Non-occlusive mesenteric ischemia",
-        "Abdominal X-ray"
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC12597651",
-        "title": "Abdominal Ultrasound Detection of Portal Vein Gas in Non-occlusive Mesenteric Ischemia: A Case Report",
-        "journal": "Cureus",
-        "year": "2025",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12597651/",
-        "attribution": "Abdominal Ultrasound Detection of Portal Vein Gas in Non-occlusive Mesenteric Ischemia: A Case Report. Cureus 2025. PMC12597651. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Multiple air-fluid levels",
-          "Bowel gas pattern"
-        ],
-        "findingsNice": [
-          "Patient unable to stand for upright imaging",
-          "Side-lying position used for evaluation"
-        ],
-        "differential": [
-          {
-            "dx": "Small bowel obstruction",
-            "against": "The patient's clinical presentation and the presence of portal vein gas suggest ischemia rather than simple obstruction."
-          },
-          {
-            "dx": "Acute pancreatitis",
-            "against": "The patient's symptoms and imaging findings are more consistent with mesenteric ischemia."
-          }
-        ],
-        "nextSteps": [
-          "Urgent surgical consultation for laparotomy",
-          "CT angiography to evaluate for arterial occlusion",
-          "Monitoring for signs of bowel perforation"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The patient is a 91-year-old bedridden woman presenting with acute onset of diarrhea and hematochezia. Plain abdominal radiography demonstrates multiple air-fluid levels and a dilated bowel gas pattern, which are suggestive of bowel obstruction or ischemia. In this clinical context, these findings are highly concerning for non-occlusive mesenteric ischemia (NOMI). While the differential includes small bowel obstruction or acute pancreatitis, the patient's age and comorbidities increase the suspicion for mesenteric ischemia. The next steps include urgent surgical consultation and a CT angiogram to evaluate for arterial occlusion or bowel wall thickening. Given the severity of the symptoms and the risk of bowel infarction, immediate surgical intervention may be warranted.",
-        "mainWhere": "the Abdomen"
-      },
-      "reviewed": {
-        "by": "expand_library (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "fix",
-        "quality": 4,
-        "reason": "The model answer mentions portal vein gas which is not visible on this plain radiograph, and the clinical cue is slightly too specific for a board-style question."
-      },
-      "followUpImages": [
-        {
-          "label": "abdominal ultrasound liver",
-          "modality": "Ultrasound",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/abdominal/lib-pmc12597651-02.jpg"
-          ]
-        },
-        {
-          "label": "CT abdomen portal venous gas",
-          "modality": "Ultrasound",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/abdominal/lib-pmc12597651-03.jpg"
-          ]
-        }
-      ]
-    },
-    {
       "id": "lib-pmc12946762",
       "v": 1,
       "status": "approved",
@@ -5079,194 +3399,6 @@
         "verdict": "approve",
         "quality": 5,
         "reason": "The images are clear PET scans (A: 18F-NOTA-octreotide, B: 18FDG) showing a large mediastinal mass and widespread bone metastases, perfectly matching the diagnosis and findings."
-      }
-    },
-    {
-      "id": "lib-pmc13213082",
-      "v": 1,
-      "status": "approved",
-      "category": "Nuclear",
-      "coreSection": "Nucs",
-      "subspecialty": "Nuclear Medicine",
-      "topic": "paget disease",
-      "modality": "X-ray",
-      "mustCall": false,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Paget disease of bone",
-      "clinicalCue": "A 64-year-old woman presented with somnolence, dysarthria, and severe hypocalcemia. She had a history of progressive cranial enlargement and bilateral hearing loss.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13213082/luag100f2_clean.jpg"
-      ],
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13213082.1/luag100f2.jpg"
-      ],
-      "regions": [],
-      "imageRefs": [
-        {
-          "fig": 2,
-          "file": "luag100f2.jpg",
-          "caption": "Skull radiography showing classic \u201ccotton wool\u201d appearance. Lateral skull radiograph demonstrating mixed lytic and sclerotic changes with patchy areas of sclerosis characteristic of advanced Paget disease of bone. The heterogeneous calvarial thickening produces the typical \u201ccotton wool\u201d appearance associated with active cranial involvement."
-        }
-      ],
-      "imageReview": "ok",
-      "ankiTags": [
-        "Paget disease",
-        "Cranial involvement",
-        "Hypocalcemia"
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13213082",
-        "title": "Severe hypocalcemia in a patient with extensive cranial Paget disease: a diagnostic challenge",
-        "journal": "JCEM case reports",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213082/",
-        "attribution": "Severe hypocalcemia in a patient with extensive cranial Paget disease: a diagnostic challenge. JCEM case reports 2026. PMC13213082. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Cotton wool appearance of the calvarium",
-          "Mixed lytic and sclerotic changes",
-          "Heterogeneous calvarial thickening"
-        ],
-        "findingsNice": [
-          "Intense tracer uptake on bone scintigraphy",
-          "Diffuse osteoblastic activity on PET/CT"
-        ],
-        "differential": [
-          {
-            "dx": "Metastatic disease",
-            "against": "Diffuse involvement and characteristic cotton wool appearance"
-          },
-          {
-            "dx": "Osteoporosis",
-            "against": "Severe focal thickening and high ALP"
-          }
-        ],
-        "nextSteps": [
-          "Calcium and vitamin D repletion",
-          "Zoledronic acid administration",
-          "Follow-up imaging to assess response"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The patient is a 64-year-old woman presenting with somnolence and severe hypocalcemia. Imaging reveals extensive calvarial thickening with a classic 'cotton wool' appearance, characterized by mixed lytic and sclerotic changes. This pattern, combined with high alkaline phosphatase and a history of progressive cranial enlargement and hearing loss, is highly suggestive of Paget disease of bone. The differential includes metastatic disease, but the diffuse nature and specific radiographic appearance favor Paget's. Next steps include calcium and vitamin D repletion and potentially zoledronic acid. The diagnosis is Paget disease of bone.",
-        "mainWhere": "the calvarium"
-      },
-      "reviewed": {
-        "by": "expand_library (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The image is a classic lateral skull X-ray showing the pathognomonic cotton wool appearance of Paget disease, and the clinical cue is appropriately structured without spoiling the diagnosis."
-      },
-      "followUpImages": [
-        {
-          "label": "NaF PET/CT calvarium",
-          "modality": "Nuclear",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/nuclear/lib-pmc13213082-02.jpg"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "lib-pmc13298586",
-      "v": 1,
-      "status": "approved",
-      "category": "Nuclear",
-      "coreSection": "Nucs",
-      "subspecialty": "Nuclear Medicine",
-      "topic": "sarcoidosis",
-      "modality": "Nuclear",
-      "mustCall": false,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Sarcoidosis with hypercalcemia",
-      "clinicalCue": "A 66-year-old female presented with fatigue, decreased appetite, and significant weight loss over six months.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13298586/cureus-0018-00000109656-i02_clean.jpg"
-      ],
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13298586.1/cureus-0018-00000109656-i02.jpg"
-      ],
-      "regions": [],
-      "imageRefs": [
-        {
-          "fig": 2,
-          "file": "cureus-0018-00000109656-i02.jpg",
-          "caption": "Schematic representation of FDG PET/CT findings demonstrating FDG-avid lymphadenopathy involving the right cervical (level IV), mediastinal, bilateral hilar, and retroperitoneal regions FDG PET/CT: fluorodeoxyglucose positron emission tomography-computed tomography"
-        }
-      ],
-      "imageReview": "ok",
-      "ankiTags": [
-        "Sarcoidosis",
-        "Hypercalcemia",
-        "FDG PET/CT"
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13298586",
-        "title": "Severe Refractory Hypercalcemia as the Initial Presentation of Sarcoidosis With Acute Kidney Injury Requiring Hemodialysis",
-        "journal": "Cureus",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298586/",
-        "attribution": "Severe Refractory Hypercalcemia as the Initial Presentation of Sarcoidosis With Acute Kidney Injury Requiring Hemodialysis. Cureus 2026. PMC13298586. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "FDG-avid lymphadenopathy in the right cervical (level IV) region",
-          "FDG-avid lymphadenopathy in the mediastinal and bilateral hilar regions",
-          "FDG-avid lymphadenopathy in the retroperitoneal region"
-        ],
-        "findingsNice": [
-          "Widespread lymphadenopathy"
-        ],
-        "differential": [
-          {
-            "dx": "Parathyroid adenoma",
-            "against": "Sestamibi scan was negative for focal uptake"
-          },
-          {
-            "dx": "Malignancy",
-            "against": "Biopsy confirmed noncaseating granulomas"
-          }
-        ],
-        "nextSteps": [
-          "Confirm diagnosis with biopsy of the most FDG-avid lymph node",
-          "Manage hypercalcemia and acute kidney injury",
-          "Monitor for progression of sarcoidosis"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The patient is a 66-year-old female presenting with severe hypercalcemia and acute kidney injury. FDG PET/CT demonstrates widespread lymphadenopathy involving the right cervical level IV, mediastinal, bilateral hilar, and retroperitoneal regions. This pattern of FDG-avid lymphadenopathy, combined with the exclusion of parathyroid adenoma via sestamibi scan and malignancy, strongly suggests sarcoidosis. The diagnosis is confirmed by the biopsy showing noncaseating granulomas. The differential includes other granulomatous diseases or malignancy, but the PET findings are highly suggestive of sarcoidosis. Next steps include managing the hypercalcemia and renal failure, and confirming the diagnosis with a biopsy of the most FDG-avid node.",
-        "mainWhere": "the lymph nodes"
-      },
-      "reviewed": {
-        "by": "expand_library (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The image is a clear, non-annotated schematic diagram that accurately represents the findings described in the text, and the clinical cue is appropriately vague."
       }
     },
     {
@@ -5358,96 +3490,6 @@
         "quality": 5,
         "reason": "The image is a classic, diagnostic ultrasound of hypertrophic pyloric stenosis with clear measurement of the thickened muscle and visible channel."
       }
-    },
-    {
-      "id": "lib-pmc13544677",
-      "v": 1,
-      "status": "approved",
-      "category": "Peds",
-      "coreSection": "Peds",
-      "subspecialty": "Pediatric Radiology",
-      "topic": "congenital diaphragmatic hernia",
-      "modality": "CT",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 1,
-      "diagnosis": "Congenital Diaphragmatic Hernia",
-      "clinicalCue": "A 2-day-old female neonate presented with severe respiratory distress, cyanosis, and a scaphoid abdomen.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/peds/lib-pmc13544677-01.jpg"
-      ],
-      "s3Images": [
-        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13544677.1/rc9-138-3840-g001.webp"
-      ],
-      "regions": [],
-      "imageRefs": [
-        {
-          "fig": 1,
-          "file": "rc9-138-3840-g001.webp",
-          "caption": "(A) Computed tomography (CT) of the thorax and abdomen demonstrates an extensive left-sided Bochdalek hernia. Multiple abdominal organs, including the stomach, spleen, kidney, and bowel loops, are herniated into the left hemithorax. The displaced viscera cause marked compression of the ipsilateral lung and a mediastinal shift to the right. (B) Coronal CT image shows a left-sided diaphragmatic hernia with herniation of the stomach and bowel loops into the thoracic cavity, resulting in marked compression of the left lung. The spleen and left kidney are identified for anatomical reference."
-        }
-      ],
-      "imageReview": "ok",
-      "ankiTags": [
-        "Congenital Diaphragmatic Hernia",
-        "Bochdalek Hernia",
-        "Neonatal Thoracic Imaging"
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13544677",
-        "title": "Adaptability of minimally invasive thoracoscopic repair for congenital diaphragmatic hernia: a neonatal case report from a low-income country",
-        "journal": "International journal of surgery case reports",
-        "year": "2026",
-        "license": "CC BY 4.0",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13544677/",
-        "attribution": "Adaptability of minimally invasive thoracoscopic repair for congenital diaphragmatic hernia: a neonatal case report from a low-income country. International journal of surgery case reports 2026. PMC13544677. Licensed CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Extensive left-sided Bochdalek hernia",
-          "Herniation of stomach, spleen, kidney, and bowel loops",
-          "Marked compression of the left lung and mediastinal shift to the right"
-        ],
-        "findingsNice": [
-          "Scaphoid abdomen",
-          "Displaced viscera"
-        ],
-        "differential": [
-          {
-            "dx": "Congenital Diaphragmatic Hernia",
-            "against": "The patient's presentation and imaging findings are classic for CDH."
-          },
-          {
-            "dx": "Traumatic Diaphragmatic Rupture",
-            "against": "The patient is a neonate with no history of trauma."
-          }
-        ],
-        "nextSteps": [
-          "Postoperative chest X-ray to confirm lung expansion",
-          "Clinical monitoring of respiratory status",
-          "Follow-up imaging to ensure no recurrence"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The CT scan demonstrates a large left-sided Bochdalek hernia with herniation of the stomach, spleen, left kidney, and bowel loops into the left hemithorax. This is causing significant compression of the left lung and a mediastinal shift to the right. The diagnosis is a congenital diaphragmatic hernia. The differential includes traumatic diaphragmatic rupture, but the patient's age and lack of trauma make CDH most likely. The next steps involve postoperative chest X-rays to confirm lung expansion and clinical monitoring. This is a critical case requiring prompt surgical intervention.",
-        "mainWhere": "the thorax"
-      },
-      "reviewed": {
-        "by": "expand_library (ollama:medgemma2:latest)",
-        "at": "2026-12-05",
-        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      },
-      "annotationCleaned": true
     },
     {
       "id": "lib-pmc12483060",
@@ -5574,8 +3616,7 @@
       "diagnosis": "Hirschsprung disease",
       "clinicalCue": "A 14-year-old boy presents with chronic abdominal distension, poor growth, and chronic constipation.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/peds/lib-pmc7714618-01.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/peds/lib-pmc7714618-02.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/peds/lib-pmc7714618-01.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC7714618.1/10-1055-s-0040-1721049-i200540cr-1.jpg"
@@ -6232,115 +4273,6 @@
       }
     },
     {
-      "id": "lib-stack-cardiothoracic-pmc13355750",
-      "status": "approved",
-      "imageReview": "ok",
-      "category": "Cardiothoracic",
-      "subspecialty": "Chest",
-      "coreSection": [
-        "Chest",
-        "Cardiac"
-      ],
-      "ankiTags": [
-        "RadAnki::Section::Chest"
-      ],
-      "topic": "Midventricular Takotsubo",
-      "modality": "Ultrasound",
-      "isStack": true,
-      "stackLabel": "Ultrasound scrollable stack (12 slices)",
-      "mustCall": true,
-      "difficulty": 2,
-      "quality": 5,
-      "diagnosis": "Midventricular Takotsubo Cardiomyopathy",
-      "clinicalCue": "A 63-year-old woman presented with acute retrosternal chest pain following emotional stress, with elevated cardiac troponin I.",
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_01.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_02.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_03.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_04.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_05.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_06.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_07.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_08.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_09.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_10.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_11.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_12.jpg"
-      ],
-      "regions": [
-        {
-          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13355750/slice_07.jpg",
-          "det": {
-            "rects": [
-              {
-                "rects": [
-                  {
-                    "x": 320,
-                    "y": 140,
-                    "w": 216,
-                    "h": 122
-                  }
-                ]
-              }
-            ]
-          }
-        }
-      ],
-      "imageRefs": [
-        {
-          "href": "PMC13355750.1/mmc1.mp4",
-          "caption": "Scrollable Ultrasound stack (12 slices) from PMC13355750"
-        }
-      ],
-      "source": {
-        "db": "PMC (via Europe PMC)",
-        "pmcid": "PMC13355750",
-        "title": "Photon-counting CT of midventricular takotsubo cardiomyopathy.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13355750/",
-        "license": "CC BY 4.0",
-        "attribution": "Photon-counting CT of midventricular takotsubo cardiomyopathy. (PMC13355750), CC BY 4.0."
-      },
-      "key": {
-        "findingsMust": [
-          "Circumferential midventricular hypokinesia",
-          "Basal and apical sparing of wall motion",
-          "Nonobstructive coronary arteries on PCD-CCTA"
-        ],
-        "findingsNice": [
-          "Left ventricular ejection fraction of 48%",
-          "Mild residual akinesia of the inferior midventricular wall"
-        ],
-        "differential": [
-          {
-            "dx": "Myocardial Infarction",
-            "against": "Nonobstructive coronary arteries and characteristic midventricular pattern"
-          },
-          {
-            "dx": "Apical Takotsubo",
-            "against": "Predominantly midventricular involvement with basal/apical sparing"
-          }
-        ],
-        "nextSteps": [
-          "Follow-up cardiac MRI for confirmation of resolution",
-          "Clinical management of stress-induced cardiomyopathy"
-        ],
-        "critical": {
-          "is": true,
-          "what": "The patient's presentation and imaging findings are highly suggestive of Takotsubo cardiomyopathy, which requires prompt diagnosis to avoid unnecessary invasive coronary interventions.",
-          "call": "Confirm the diagnosis with follow-up cardiac MRI."
-        },
-        "modelAnswer": "The patient is a 63-year-old woman presenting with acute chest pain and elevated troponins following emotional stress. The key finding on the PCD-CCTA is circumferential midventricular hypokinesia with basal and apical sparing, which is characteristic of Takotsubo cardiomyopathy. The nonobstructive coronary arteries rule out obstructive coronary artery disease. The differential diagnosis includes myocardial infarction, but the pattern of wall motion abnormality and the absence of coronary stenosis make Takotsubo more likely. The next step is follow-up cardiac MRI to confirm the resolution of wall motion abnormalities. The primary diagnosis is midventricular Takotsubo cardiomyopathy, and the findings are most prominent in the midventricular wall.",
-        "mainWhere": "the left ventricle"
-      },
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-05",
-        "verdict": "approve",
-        "quality": 5,
-        "reason": "The echocardiogram images clearly demonstrate the characteristic midventricular hypokinesia with basal and apical sparing seen in midventricular Takotsubo cardiomyopathy, and the model answer accurately describes these findings."
-      }
-    },
-    {
       "id": "lib-stack-cardiothoracic-pmc13814508",
       "status": "approved",
       "imageReview": "ok",
@@ -6914,8 +4846,7 @@
       ],
       "images": [
         "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/abdominal/lib-pmc13589449-01.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/abdominal/lib-pmc13589449-02.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/abdominal/lib-pmc13589449-03.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/abdominal/lib-pmc13589449-02.jpg"
       ],
       "imageRefs": [
         {
@@ -7070,202 +5001,6 @@
         "verdict": "approve",
         "quality": 5
       }
-    },
-    {
-      "id": "lib-pmc13625755",
-      "status": "approved",
-      "imageReview": "ok",
-      "category": "Cardiothoracic",
-      "subspecialty": "Cardiac",
-      "coreSection": "Chest",
-      "topic": "pericardial effusion",
-      "modality": "X-ray",
-      "diagnosis": "Large pericardial effusion",
-      "clinicalCue": "A 65-year-old man presented with 3 days of progressive dyspnea after a recent hospitalization for acute pericarditis.",
-      "difficulty": 2,
-      "mustCall": true,
-      "ankiTags": [
-        "Pericardial Effusion",
-        "Electrical Alternans",
-        "Cardiac Tamponade"
-      ],
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/cardiothoracic/lib-pmc13625755-01.jpg"
-      ],
-      "imageRefs": [
-        {
-          "figure": "Figure 2",
-          "caption": "Chest radiograph obtained on arrival to the emergency department prior to pericardial drainage, performed in the anteroposterior (AP) projection, demonstrating a markedly enlarged cardiac silhouette (red double-headed arrow)",
-          "file": "images/cardiothoracic/lib-pmc13625755-01.jpg"
-        }
-      ],
-      "regions": [],
-      "annotationCleaned": true,
-      "source": {
-        "db": "PMC CC BY 4.0",
-        "pmcid": "PMC13625755",
-        "title": "Electrical Alternans as an Early Clue to a Rapidly Evolving Large Pericardial Effusion: The Role of Point-of-Care Ultrasound",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13625755/",
-        "license": "CC BY 4.0",
-        "attribution": "Electrical Alternans as an Early Clue to a Rapidly Evolving Large Pericardial Effusion: The Role of Point-of-Care Ultrasound (PMC13625755, CC BY 4.0)"
-      },
-      "key": {
-        "findingsMust": [
-          "Markedly enlarged cardiac silhouette",
-          "Prominent electrical alternans on ECG",
-          "Jugular venous distension"
-        ],
-        "findingsNice": [
-          "Tachycardia",
-          "Pulsus paradoxus (implied by clinical context)"
-        ],
-        "differential": [
-          {
-            "dx": "Cardiac tamponade",
-            "against": "Patient was not hypotensive on presentation"
-          },
-          {
-            "dx": "Acute pericarditis",
-            "against": "Recent TTE showed no effusion, but clinical signs evolved"
-          }
-        ],
-        "nextSteps": [
-          "Urgent pericardial drainage",
-          "Repeat echocardiography",
-          "Monitor hemodynamic stability"
-        ],
-        "critical": {
-          "is": true,
-          "what": "Rapidly evolving large pericardial effusion with clinical signs of tamponade",
-          "call": "Urgent pericardial drainage"
-        },
-        "modelAnswer": "The patient is a 65-year-old male with a history of acute pericarditis who presents with progressive dyspnea and jugular venous distension. The key finding on the ECG is prominent electrical alternans, which is highly suggestive of a large pericardial effusion. Although the patient was not hypotensive, the combination of recent pericarditis, venous congestion, and electrical alternans raises high suspicion for cardiac tamponade. The chest radiograph demonstrates a markedly enlarged cardiac silhouette. The diagnosis is a large pericardial effusion. Differential diagnoses include cardiac tamponade or recurrent pericarditis, but the clinical picture strongly favors a rapidly evolving effusion. The next step is urgent pericardial drainage to relieve the pressure.",
-        "mainWhere": "the mediastinum"
-      },
-      "added": "2026-12-06",
-      "quality": 5,
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      },
-      "followUpImages": [
-        {
-          "label": "echocardiogram pericardial effusion",
-          "modality": "Ultrasound",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/cardiothoracic/lib-pmc13625755-02.jpg"
-          ]
-        },
-        {
-          "label": "Subxiphoid cardiac ultrasound",
-          "modality": "Ultrasound",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/cardiothoracic/lib-pmc13625755-03.jpg"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "lib-pmc13183607",
-      "status": "approved",
-      "imageReview": "ok",
-      "category": "Breast",
-      "subspecialty": "Breast",
-      "coreSection": "Breast",
-      "topic": "lobular carcinoma",
-      "modality": "Mammogram",
-      "diagnosis": "Benign chondroid/osseous metaplasia",
-      "clinicalCue": "A 50-year-old premenopausal woman presented with an abnormal screening mammogram showing suspicious lesions in the left breast.",
-      "difficulty": 2,
-      "mustCall": false,
-      "ankiTags": [
-        "Lobular carcinoma",
-        "Axillary mass",
-        "Metaplastic bone"
-      ],
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/breast/lib-pmc13183607-01.jpg"
-      ],
-      "imageRefs": [
-        {
-          "figure": "Figure 1",
-          "caption": "Diagnostic mammogram demonstrates a solid irregular and angulated hypoechoic mass with distortion of surrounding tissue (purple arrow).",
-          "file": "images/breast/lib-pmc13183607-01.jpg"
-        }
-      ],
-      "regions": [
-        {
-          "rects": [
-            {
-              "x": 409,
-              "y": 329,
-              "w": 128,
-              "h": 381
-            }
-          ]
-        }
-      ],
-      "annotationCleaned": true,
-      "source": {
-        "db": "PMC CC BY 4.0",
-        "pmcid": "PMC13183607",
-        "title": "When Hard Doesn't Mean Malignant: A Benign Axillary Finding in Lobular Carcinoma",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13183607/",
-        "license": "CC BY 4.0",
-        "attribution": "When Hard Doesn't Mean Malignant: A Benign Axillary Finding in Lobular Carcinoma (PMC13183607, CC BY 4.0)"
-      },
-      "key": {
-        "findingsMust": [
-          "Solid irregular and angulated hypoechoic mass with distortion of surrounding tissue",
-          "Multiple axillary lymph nodes with cortical thickening",
-          "Spiculated enhancing mass in the left breast"
-        ],
-        "findingsNice": [
-          "Posterior shadowing on ultrasound",
-          "Prominent activity in the left axilla on PET scan"
-        ],
-        "differential": [
-          {
-            "dx": "Metastatic lobular carcinoma",
-            "against": "Histologic finding of benign chondroid and osseous metaplastic reaction"
-          },
-          {
-            "dx": "Lymph node metastasis",
-            "against": "The mass was a rare benign metaplastic reaction, not malignant nodal disease"
-          }
-        ],
-        "nextSteps": [
-          "Pathologic analysis of the excised axillary mass",
-          "Post-mastectomy radiation therapy to the chest wall and regional lymphatics",
-          "Ovarian suppression and endocrine therapy"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The patient is a 50-year-old premenopausal woman with a history of invasive lobular carcinoma of the left breast. Imaging showed a spiculated mass in the breast and suspicious axillary lymph nodes. Following surgery, a hard axillary mass was excised. The final pathology revealed a rare benign chondroid and osseous metaplastic reaction. This finding is critical because it can mimic nodal disease intraoperatively or on imaging. The diagnosis is benign chondroid and osseous metaplastic reaction. The patient was treated with radiation and endocrine therapy. No immediate emergent intervention is required.",
-        "mainWhere": "the axilla"
-      },
-      "added": "2026-12-06",
-      "quality": 5,
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      },
-      "followUpImages": [
-        {
-          "label": "breast ultrasound",
-          "modality": "Ultrasound",
-          "images": [
-            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/breast/lib-pmc13183607-02.jpg"
-          ]
-        }
-      ]
     },
     {
       "id": "lib-pmc13686225",
@@ -7463,86 +5198,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "lib-pmc13429169",
-      "status": "approved",
-      "imageReview": "ok",
-      "category": "Neuro",
-      "subspecialty": "Neuro",
-      "coreSection": "Neuro",
-      "topic": "ischemic stroke",
-      "modality": "CT",
-      "diagnosis": "Ischemic stroke",
-      "clinicalCue": "A 41-year-old female presented with a generalized tonic-clonic seizure preceded by left-sided tinnitus.",
-      "difficulty": 2,
-      "mustCall": true,
-      "ankiTags": [
-        "Ischemic stroke",
-        "Primary Sj\u00f6gren's syndrome",
-        "Neuroimaging"
-      ],
-      "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/neuro/lib-pmc13429169-01.jpg"
-      ],
-      "imageRefs": [
-        {
-          "figure": "Figure 1",
-          "caption": "Non-contrast CT brain demonstrating right temporoparietal hypodensity (arrow), consistent with encephalomalacia and chronic ischemic insult",
-          "file": "images/neuro/lib-pmc13429169-01.jpg"
-        }
-      ],
-      "regions": [],
-      "annotationCleaned": true,
-      "source": {
-        "db": "PMC CC BY 4.0",
-        "pmcid": "PMC13429169",
-        "title": "Ischemic Stroke as a Possible Initial Manifestation of Primary Sj\u00f6gren's Syndrome: A Case Report",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13429169/",
-        "license": "CC BY 4.0",
-        "attribution": "Ischemic Stroke as a Possible Initial Manifestation of Primary Sj\u00f6gren's Syndrome: A Case Report (PMC13429169, CC BY 4.0)"
-      },
-      "key": {
-        "findingsMust": [
-          "Right temporoparietal hypodensity",
-          "Chronic encephalomalacia",
-          "Gliosis"
-        ],
-        "findingsNice": [
-          "No evidence of acute infarction",
-          "No diffusion restriction"
-        ],
-        "differential": [
-          {
-            "dx": "Primary Sj\u00f6gren's syndrome",
-            "against": "The patient's presentation is atypical for pSS, and the imaging shows chronic changes rather than acute inflammation."
-          },
-          {
-            "dx": "Cerebral venous sinus thrombosis",
-            "against": "The imaging findings are more consistent with a chronic infarct than a venous thrombosis."
-          }
-        ],
-        "nextSteps": [
-          "Further immunological testing for Sj\u00f6gren's syndrome",
-          "Neurological follow-up with neurology and rheumatology",
-          "Consideration of other autoimmune etiologies"
-        ],
-        "critical": {
-          "is": false,
-          "what": "",
-          "call": ""
-        },
-        "modelAnswer": "The patient is a 41-year-old female presenting with a generalized tonic-clonic seizure. Brain imaging demonstrates chronic encephalomalacia and gliosis in the right temporoparietal region, which is consistent with a prior acute ischemic stroke. There is no evidence of acute infarction or diffusion restriction on the current study. The differential diagnosis includes primary Sj\u00f6gren's syndrome, although the presentation is atypical. The patient's prior event was likely an ischemic stroke, and the current findings reflect chronic changes. Further evaluation should include immunological testing and multidisciplinary management. The diagnosis is an ischemic stroke.",
-        "mainWhere": "the right temporoparietal region"
-      },
-      "added": "2026-12-06",
-      "quality": 5,
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
-      }
     },
     {
       "id": "lib-pmc12658570",
@@ -7843,94 +5498,1201 @@
       }
     },
     {
-      "id": "lib-pmc12890345",
+      "id": "lib-pmc7557116",
+      "v": 1,
       "status": "approved",
-      "imageReview": "ok",
-      "category": "Peds",
-      "subspecialty": "Pediatric Radiology",
-      "coreSection": "Peds",
-      "topic": "foreign body",
-      "modality": "X-ray",
-      "diagnosis": "Foreign body aspiration",
-      "clinicalCue": "A 16-month-old male presented with acute respiratory distress and cyanosis.",
+      "category": "Breast",
+      "coreSection": "Breast",
+      "subspecialty": "Breast",
+      "topic": "invasive lobular carcinoma",
+      "modality": "Mammogram",
+      "mustCall": false,
       "difficulty": 2,
-      "mustCall": true,
-      "ankiTags": [
-        "Foreign body aspiration",
-        "Pediatric chest X-ray",
-        "Hypercapnic respiratory failure"
-      ],
+      "quality": 5.0,
+      "diagnosis": "Invasive lobular carcinoma",
+      "clinicalCue": "A 78-year-old female presents with a palpable, enlarged lymph node in the left axilla noticed three months ago.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/peds/lib-pmc12890345-01.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC7557116/cureus-0012-00000010438-i01_clean.jpg"
       ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC7557116.1/cureus-0012-00000010438-i01.jpg"
+      ],
+      "regions": [],
       "imageRefs": [
         {
-          "figure": "Figure 1",
-          "caption": "Chest radiograph of a 16-month male with foreign body (arrow) after endotracheal intubation.",
-          "file": "images/peds/lib-pmc12890345-01.jpg"
+          "fig": 1,
+          "file": "cureus-0012-00000010438-i01.jpg",
+          "caption": "Mammography left craniocaudal view (LCC) demonstrating no abnormal findings"
         }
       ],
-      "regions": [
-        {
-          "rects": [
-            {
-              "x": 152,
-              "y": 144,
-              "w": 75,
-              "h": 83
-            }
-          ]
-        }
+      "imageReview": "ok",
+      "ankiTags": [
+        "invasive lobular carcinoma",
+        "axillary lymphadenopathy",
+        "mammography"
       ],
-      "annotationCleaned": true,
       "source": {
-        "db": "PMC CC BY 4.0",
-        "pmcid": "PMC12890345",
-        "title": "Acute Hypercapnic Respiratory Failure from Foreign Body Aspiration in a 16-Month-Old: A Case Report",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12890345/",
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC7557116",
+        "title": "Whole Breast Invasive Lobular Carcinoma Not Detected Radiographically",
+        "journal": "Cureus",
+        "year": "2020",
         "license": "CC BY 4.0",
-        "attribution": "Acute Hypercapnic Respiratory Failure from Foreign Body Aspiration in a 16-Month-Old: A Case Report (PMC12890345, CC BY 4.0)"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7557116/",
+        "attribution": "Whole Breast Invasive Lobular Carcinoma Not Detected Radiographically. Cureus 2020. PMC7557116. Licensed CC BY 4.0."
       },
       "key": {
         "findingsMust": [
-          "A radiopaque foreign body is visualized in the right main bronchus",
-          "The foreign body is located in the right hilar region",
-          "There is evidence of right-sided bronchial narrowing"
+          "Normal breast parenchyma on digital mammography",
+          "No suspicious masses or architectural distortion in the left breast"
         ],
         "findingsNice": [
-          "The patient is noted to have an endotracheal tube in place",
-          "The foreign body appears to be a radiopaque object"
+          "Normal appearance of the left breast for the patient's age",
+          "Absence of suspicious microcalcifications"
         ],
         "differential": [
           {
-            "dx": "Tracheobronchial obstruction",
-            "against": "The presence of a radiopaque foreign body on imaging"
+            "dx": "Lymphoma",
+            "against": "Patient has no systemic symptoms or other lymphadenopathy"
           },
           {
-            "dx": "Pneumothorax",
-            "against": "The presence of a foreign body in the airway"
+            "dx": "Metastatic disease from other primary",
+            "against": "No history of other primary malignancies"
           }
         ],
         "nextSteps": [
-          "Immediate bronchoscopy for foreign body removal",
-          "Monitoring of oxygenation and ventilation",
-          "Consideration of surgical intervention if bronchoscopy fails"
+          "Core needle biopsy of the axillary lymph node",
+          "Contrast-enhanced spectral mammography (CESM) or breast MRI",
+          "Surgical consultation for mastectomy"
         ],
         "critical": {
           "is": false,
-          "what": "",
-          "call": ""
+          "what": "The primary breast tumor is radiographically occult",
+          "call": "Biopsy of the axillary node"
         },
-        "modelAnswer": "The chest radiograph demonstrates a radiopaque foreign body lodged in the right main bronchus, causing significant bronchial narrowing. This finding is consistent with the clinical presentation of acute hypercapnic respiratory failure in a 16-month-old male. The differential diagnosis includes other causes of tracheobronchial obstruction, but the presence of a radiopaque object strongly suggests foreign body aspiration. The next steps involve immediate bronchoscopy for removal of the foreign body and stabilization of the patient's respiratory status. This is a critical situation requiring prompt intervention to prevent further respiratory compromise.",
-        "mainWhere": "the right main bronchus"
+        "modelAnswer": "The mammogram of the left breast demonstrates normal parenchyma for the patient's age with no evidence of masses, architectural distortion, or suspicious microcalcifications. The left craniocaudal view is unremarkable. Given the clinical presentation of a palpable left axillary lymph node in a 78-year-old female, the primary concern is metastatic disease. While the mammography is negative, the diagnosis is invasive lobular carcinoma, which is known for its infiltrative growth pattern and high rate of radiologic occultness. The differential includes lymphoma or metastasis from an extra-mammary primary. The next steps are a core needle biopsy of the axillary node to confirm the pathology and subsequent breast MRI or CESM to better characterize the breast parenchyma. The final diagnosis is invasive lobular carcinoma, which was only confirmed after mastectomy.",
+        "mainWhere": "the left breast"
       },
-      "added": "2026-12-06",
-      "quality": 5,
-      "audit26b": {
-        "model": "medgemma2:26b",
-        "date": "2026-12-06",
-        "verdict": "approve",
-        "quality": 5
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc9167430",
+      "v": 1,
+      "status": "approved",
+      "category": "Breast",
+      "coreSection": "Breast",
+      "subspecialty": "Breast",
+      "topic": "invasive lobular carcinoma",
+      "modality": "Mammogram",
+      "mustCall": false,
+      "difficulty": 2,
+      "quality": 4.0,
+      "diagnosis": "Invasive lobular carcinoma",
+      "clinicalCue": "A 41-year-old premenopausal woman presents with a painless lump in her left breast that has been increasing in size over the past year.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC9167430/cureus-0014-00000024766-i01_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC9167430.1/cureus-0014-00000024766-i01.jpg"
+      ],
+      "regions": [
+        {
+          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC9167430/cureus-0014-00000024766-i01_clean.jpg",
+          "det": {
+            "rects": [
+              {
+                "x": 93,
+                "y": 345,
+                "w": 406,
+                "h": 597
+              }
+            ]
+          }
+        }
+      ],
+      "imageRefs": [
+        {
+          "fig": 1,
+          "file": "cureus-0014-00000024766-i01.jpg",
+          "caption": "Mammography shows a large area of asymmetrical density in the left upper outer quadrant"
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "breast imaging",
+        "invasive lobular carcinoma",
+        "mammography"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC9167430",
+        "title": "Invasive Lobular Carcinoma in Premenopausal Woman: A Delayed Diagnosis Due to Socio-Cultural Factors Prevalent in Pakistan",
+        "journal": "Cureus",
+        "year": "2022",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167430/",
+        "attribution": "Invasive Lobular Carcinoma in Premenopausal Woman: A Delayed Diagnosis Due to Socio-Cultural Factors Prevalent in Pakistan. Cureus 2022. PMC9167430. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Large area of asymmetrical density in the left upper outer quadrant",
+          "Spiculated nodular lesion measuring 2.2 cm"
+        ],
+        "findingsNice": [
+          "Heterogeneously enhancing asymmetric mass-like enhancement on MRI",
+          "Irregularly outlined hypoechoic area with dense posterior shadowing on ultrasound"
+        ],
+        "differential": [
+          {
+            "dx": "Invasive ductal carcinoma",
+            "against": "Lobular carcinoma often presents as subtle architectural distortion or diffuse asymmetry rather than a discrete mass."
+          },
+          {
+            "dx": "Fat necrosis",
+            "against": "Typically associated with a history of trauma or surgery and often shows calcifications or oil cysts."
+          }
+        ],
+        "nextSteps": [
+          "Ultrasound-guided core needle biopsy",
+          "Breast MRI for staging and extent of disease",
+          "CT chest/abdomen/pelvis for metastatic workup"
+        ],
+        "critical": {
+          "is": false,
+          "what": "Delayed diagnosis due to socio-cultural factors",
+          "call": "None"
+        },
+        "modelAnswer": "The mammogram demonstrates a large area of asymmetrical density in the left upper outer quadrant, which is highly suspicious for malignancy. This is associated with a 2.2 cm spiculated nodular lesion. Given the clinical presentation of a growing lump in a 41-year-old woman, the primary concern is invasive carcinoma. The imaging findings are characteristic of invasive lobular carcinoma, which often presents as subtle asymmetry or architectural distortion. The differential includes invasive ductal carcinoma and fat necrosis. To confirm, an ultrasound-guided core needle biopsy is required. Following biopsy, a breast MRI is indicated to assess the full extent of the disease, and a CT of the chest, abdomen, and pelvis should be performed for staging. The final diagnosis is invasive lobular carcinoma.",
+        "mainWhere": "the left breast"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc13406792",
+      "v": 1,
+      "status": "approved",
+      "category": "Cardiothoracic",
+      "coreSection": "Chest",
+      "subspecialty": "Chest",
+      "topic": "pneumomediastinum",
+      "modality": "X-ray",
+      "mustCall": true,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Pneumomediastinum",
+      "clinicalCue": "A 12-year-old boy presents with acute dyspnea, chest pain, and recurrent wheezing during a viral illness.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13406792/children-13-00959-g001_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406792.1/children-13-00959-g001.jpg"
+      ],
+      "regions": [
+        {
+          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13406792/children-13-00959-g001_clean.jpg",
+          "det": {
+            "rects": [
+              {
+                "x": 117,
+                "y": 94,
+                "w": 519,
+                "h": 496
+              }
+            ]
+          }
+        }
+      ],
+      "imageRefs": [
+        {
+          "fig": 1,
+          "file": "children-13-00959-g001.jpg",
+          "caption": "Chest X-ray showing a large pneumomediastinum extending into the soft tissues of both lateral cervical compartments and the thoracic wall."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "pneumomediastinum",
+        "pediatric chest",
+        "subcutaneous emphysema"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13406792",
+        "title": "When Asthma Leads to Air: Pneumomediastinum in a Child",
+        "journal": "Children (Basel, Switzerland)",
+        "year": "2026",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406792/",
+        "attribution": "When Asthma Leads to Air: Pneumomediastinum in a Child. Children (Basel, Switzerland) 2026. PMC13406792. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Linear lucencies outlining the mediastinal structures",
+          "Air extending into the bilateral lateral cervical soft tissues",
+          "Air within the chest wall soft tissues"
+        ],
+        "findingsNice": [
+          "Absence of pleural effusion",
+          "No evidence of parenchymal lung disease"
+        ],
+        "differential": [
+          {
+            "dx": "Pneumothorax",
+            "against": "Absence of a visible pleural line or collapsed lung; air is confined to the mediastinum and soft tissues."
+          },
+          {
+            "dx": "Esophageal perforation",
+            "against": "Clinical history of asthma exacerbation and lack of severe abdominal pain or sepsis."
+          }
+        ],
+        "nextSteps": [
+          "Conservative management with supplemental oxygen and monitoring",
+          "Treatment of underlying asthma exacerbation with steroids and bronchodilators",
+          "Follow-up chest X-ray to ensure resolution"
+        ],
+        "critical": {
+          "is": false,
+          "what": "Tension pneumomediastinum or associated tension pneumothorax",
+          "call": "Immediate needle decompression or chest tube placement"
+        },
+        "modelAnswer": "This is a chest X-ray of a 12-year-old boy presenting with dyspnea and chest pain during an asthma exacerbation. The image demonstrates extensive pneumomediastinum, characterized by linear lucencies outlining the mediastinal contours. This air extends superiorly into the bilateral lateral cervical soft tissues and into the subcutaneous tissues of the chest wall. There is no evidence of a pneumothorax or pleural effusion. The diagnosis is pneumomediastinum, likely secondary to the Macklin effect during a severe asthma attack. The differential includes esophageal rupture, though the clinical context strongly favors asthma. Management is typically conservative, focusing on treating the underlying respiratory distress. I would recommend close clinical monitoring and follow-up imaging to confirm resolution. If the patient developed respiratory distress or hemodynamic instability, I would consider a CT scan to rule out a tension pneumothorax.",
+        "mainWhere": "the mediastinum and cervical soft tissues"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc12602031",
+      "v": 1,
+      "status": "approved",
+      "category": "Cardiothoracic",
+      "coreSection": "Chest",
+      "subspecialty": "Cardiac",
+      "topic": "aortic intramural hematoma",
+      "modality": "CT",
+      "mustCall": true,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Aortic intramural hematoma",
+      "clinicalCue": "A 65-year-old woman presented with sudden sharp pain between her shoulder blades and transient loss of consciousness. She was found to have a hemorrhagic pericardial effusion on initial evaluation.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12602031/CRIC2025-1639392.005_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12602031.1/CRIC2025-1639392.005.jpg"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 5,
+          "file": "CRIC2025-1639392.005.jpg",
+          "caption": "Contrast-enhanced computed tomography of the aorta, performed at our institution, showing a vessel with a normal diameter of 38 mm without visible dissection membrane or aortic wall thickening. The aorta is therefore described as free of pathology."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "aortic intramural hematoma",
+        "acute aortic syndrome",
+        "pericardial effusion"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12602031",
+        "title": "Missed Diagnosis of Aortic Intramural Hematoma Presenting With Hemorrhagic Pericardial Effusion: A Case Report",
+        "journal": "Case reports in cardiology",
+        "year": "2025",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12602031/",
+        "attribution": "Missed Diagnosis of Aortic Intramural Hematoma Presenting With Hemorrhagic Pericardial Effusion: A Case Report. Case reports in cardiology 2025. PMC12602031. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Aortic wall thickening",
+          "Normal aortic diameter",
+          "Absence of an intimal flap"
+        ],
+        "findingsNice": [
+          "Hemorrhagic pericardial effusion",
+          "Aortic ectasia"
+        ],
+        "differential": [
+          {
+            "dx": "Aortic dissection",
+            "against": "Absence of a visible intimal flap or false lumen"
+          },
+          {
+            "dx": "Penetrating aortic ulcer",
+            "against": "Lack of focal outpouching or focal wall disruption"
+          }
+        ],
+        "nextSteps": [
+          "Repeat ECG-gated contrast-enhanced CT angiography",
+          "Urgent cardiothoracic surgery consultation",
+          "Close hemodynamic monitoring"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Aortic intramural hematoma with hemorrhagic pericardial effusion",
+          "call": "Aortic intramural hematoma"
+        },
+        "modelAnswer": "The patient is a 65-year-old female with a history of sudden onset chest pain and hemorrhagic pericardial effusion. On the provided contrast-enhanced CT, the aorta demonstrates subtle wall thickening without a visible intimal flap or false lumen. Given the clinical context of acute chest pain and the presence of blood in the pericardial space, this is highly suggestive of an aortic intramural hematoma (AIH). The differential includes an acute aortic dissection or a penetrating aortic ulcer, though neither is clearly visualized here. The presence of hemorrhagic pericardial effusion is a critical finding that may indicate rupture or extension of the hematoma. The exact diagnosis is aortic intramural hematoma. Immediate management requires urgent surgical consultation and repeat ECG-gated CT angiography to better characterize the extent of the pathology and guide intervention.",
+        "mainWhere": "the thoracic aorta"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc12450065",
+      "v": 1,
+      "status": "approved",
+      "category": "Neuro",
+      "coreSection": "Neuro",
+      "subspecialty": "Neuroradiology",
+      "topic": "cerebral venous thrombosis",
+      "modality": "CT",
+      "mustCall": true,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Cerebral venous thrombosis",
+      "clinicalCue": "A nine-year-old boy with a known nasopharyngeal mass presents with severe headaches and intermittent vomiting two weeks after starting chemotherapy.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12450065/cureus-0017-00000090686-i05_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12450065.1/cureus-0017-00000090686-i05.jpg"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 5,
+          "file": "cureus-0017-00000090686-i05.jpg",
+          "caption": "CT images of the patient after the first cycle of chemotherapy (a) Axial CT image at the level of the nasopharynx showing regression in size of the tumoral process along the posterior wall of the nasopharynx. (b) Sagittal CT image with contrast injection demonstrating good patency of the superior sagittal sinus."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "cerebral venous thrombosis",
+        "pediatric oncology",
+        "dural venous sinuses"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12450065",
+        "title": "Cerebral Venous Thrombosis in Pediatric Oncology: A Case of Burkitt Lymphoma",
+        "journal": "Cureus",
+        "year": "2025",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12450065/",
+        "attribution": "Cerebral Venous Thrombosis in Pediatric Oncology: A Case of Burkitt Lymphoma. Cureus 2025. PMC12450065. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Filling defect within the superior sagittal sinus",
+          "Regression of the nasopharyngeal tumoral mass"
+        ],
+        "findingsNice": [
+          "Patency of the remaining dural venous sinuses",
+          "Absence of intracranial hypertension signs on initial imaging"
+        ],
+        "differential": [
+          {
+            "dx": "Intracranial hemorrhage",
+            "against": "Lack of acute blood products or mass effect on CT"
+          },
+          {
+            "dx": "Meningitis",
+            "against": "Absence of leptomeningeal enhancement or hydrocephalus"
+          }
+        ],
+        "nextSteps": [
+          "Initiate anticoagulation with low-molecular-weight heparin",
+          "Monitor platelet counts closely due to chemotherapy-induced thrombocytopenia",
+          "Follow-up imaging to ensure resolution of the thrombus"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Cerebral venous thrombosis",
+          "call": "Identify the filling defect in the superior sagittal sinus and recommend anticoagulation."
+        },
+        "modelAnswer": "The patient is a nine-year-old boy with Burkitt lymphoma who presents with new-onset headaches and vomiting during chemotherapy. On CT, there is a clear filling defect within the superior sagittal sinus, indicating cerebral venous thrombosis. The nasopharyngeal tumor mass is regressing following the first cycle of chemotherapy. The differential includes intracranial hemorrhage or meningitis, but the filling defect is diagnostic of CVT. This is a serious complication in pediatric oncology, potentially triggered by the malignancy or chemotherapy. The next steps are to initiate anticoagulation with low-molecular-weight heparin, carefully adjusting the dose based on the patient's thrombocytopenia. I would recommend follow-up imaging to confirm the resolution of the thrombus and monitor for neurological recovery.",
+        "mainWhere": "the superior sagittal sinus"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc13457150",
+      "v": 1,
+      "status": "approved",
+      "category": "Neuro",
+      "coreSection": "Neuro",
+      "subspecialty": "Neuroradiology",
+      "topic": "glioblastoma",
+      "modality": "MRI",
+      "mustCall": false,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Glioblastoma",
+      "clinicalCue": "A 47-year-old woman and a 51-year-old man, who are cohabiting partners, present with progressive neurological deficits and headaches over several weeks.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13457150/fonc-16-1890635-g001_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13457150.1/fonc-16-1890635-g001.jpg"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 1,
+          "file": "fonc-16-1890635-g001.jpg",
+          "caption": "Preoperative brain MRI. (A, B) Case 1: axial and sagittal post-contrast T1-weighted images showing a right temporal enhancing lesion with cystic-necrotic features, consistent with giant cell glioblastoma. (C, D) Case 2: axial and sagittal post-contrast T1-weighted images showing a right fronto-insulo-temporal intra-axial enhancing lesion with corpus callosum involvement, mass effect, and contralateral extension."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "glioma",
+        "brain tumor",
+        "MRI"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13457150",
+        "title": "Case Report: Glioblastoma in cohabiting partners: a molecularly characterized temporal cluster",
+        "journal": "Frontiers in oncology",
+        "year": "2026",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13457150/",
+        "attribution": "Case Report: Glioblastoma in cohabiting partners: a molecularly characterized temporal cluster. Frontiers in oncology 2026. PMC13457150. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Heterogeneously enhancing intra-axial mass with central cystic-necrotic components",
+          "Significant mass effect with associated midline shift and ventricular compression"
+        ],
+        "findingsNice": [
+          "Involvement of the corpus callosum with contralateral extension",
+          "Peritumoral vasogenic edema"
+        ],
+        "differential": [
+          {
+            "dx": "Primary CNS Lymphoma",
+            "against": "Typically presents as more homogeneous enhancement without central necrosis"
+          },
+          {
+            "dx": "Solitary Fibrous Tumor",
+            "against": "Usually shows more uniform enhancement and lacks the characteristic necrotic core"
+          }
+        ],
+        "nextSteps": [
+          "Stereotactic biopsy for histopathological and molecular characterization",
+          "MRI of the entire neuraxis to evaluate for leptomeningeal dissemination",
+          "Consultation with neuro-oncology for staging and treatment planning"
+        ],
+        "critical": {
+          "is": false,
+          "what": "The patient is neurologically stable enough for a biopsy.",
+          "call": "None"
+        },
+        "modelAnswer": "The MRI demonstrates a large, heterogeneously enhancing intra-axial lesion in the right temporal lobe with central cystic-necrotic features and significant mass effect. In the second case, there is extension through the corpus callosum into the contralateral hemisphere. These findings are highly characteristic of glioblastoma. The differential diagnosis includes primary CNS lymphoma or a solitary fibrous tumor, though the presence of necrosis and the aggressive growth pattern strongly favor a high-grade glioma. Given the patient's presentation and imaging, the exact diagnosis is glioblastoma. The next steps include a stereotactic biopsy for molecular profiling (IDH status, MGMT methylation) and an MRI of the entire spine to rule out leptomeningeal spread. Management will involve maximal safe resection followed by radiotherapy and chemotherapy.",
+        "mainWhere": "the right temporal lobe and corpus callosum"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc12257098",
+      "v": 1,
+      "status": "approved",
+      "category": "Neuro",
+      "coreSection": "Neuro",
+      "subspecialty": "Neuro",
+      "topic": "carotid artery dissection",
+      "modality": "CT and MRI",
+      "mustCall": true,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "C2-C3 subluxation with bilateral carotid artery dissection",
+      "clinicalCue": "A 48-year-old male presents with severe cervical pain and weakness in all four limbs following a high-velocity motorcycle accident.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12257098/rjaf497f1_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12257098.1/rjaf497f1.jpg"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 1,
+          "file": "rjaf497f1.jpg",
+          "caption": "Radiological findings: Cervical spine sagittal computed tomography scan (A); cervical spine coronal CT scan (B) 3D coronal CT scan (C); MRI \u2013 C2\u2013C3 subluxation with right lateral listhesis, where the C2 body was positioned on the right lateral aspect of C3 (D)."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "cervical spine",
+        "carotid dissection",
+        "vascular trauma"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12257098",
+        "title": "Surgical management of traumatic C2-C3 subluxation with bilateral carotid artery dissection",
+        "journal": "Journal of surgical case reports",
+        "year": "2025",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257098/",
+        "attribution": "Surgical management of traumatic C2-C3 subluxation with bilateral carotid artery dissection. Journal of surgical case reports 2025. PMC12257098. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "C2-C3 subluxation with right lateral listhesis and locked facets",
+          "Right internal carotid artery dissection with intimal flap and thrombi",
+          "Total occlusion of the left vertebral artery"
+        ],
+        "findingsNice": [
+          "C3 body fracture at the right pedicle junction",
+          "Loss of cervical lordosis and segmental kyphosis"
+        ],
+        "differential": [
+          {
+            "dx": "Cervical spine instability without vascular injury",
+            "against": "Presence of intimal flap and occlusion on angiography"
+          },
+          {
+            "dx": "Isolated carotid artery dissection",
+            "against": "Presence of high-grade C2-C3 subluxation and vertebral artery occlusion"
+          }
+        ],
+        "nextSteps": [
+          "Surgical stabilization of the cervical spine via posterior approach",
+          "Endovascular intervention for carotid artery dissection",
+          "Neurological monitoring and blood pressure management"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Bilateral carotid artery dissection and vertebral artery occlusion",
+          "call": "Immediate neurosurgical and endovascular consultation for stabilization and vascular repair"
+        },
+        "modelAnswer": "The patient is a 48-year-old male with severe cervical pain and quadriparesis following a high-speed motorcycle accident. Imaging reveals a C2-C3 subluxation with right lateral listhesis and locked facets, associated with a C3 body fracture. Angiography demonstrates a right internal carotid artery dissection with an intimal flap and thrombi, as well as total occlusion of the left vertebral artery. The diagnosis is traumatic C2-C3 subluxation with bilateral carotid artery dissection and left vertebral artery occlusion. This is a complex injury requiring a multidisciplinary approach. The differential includes isolated spinal trauma or isolated vascular injury, but the combination of high-velocity mechanism and multi-vessel involvement is characteristic. Management requires urgent surgical stabilization of the cervical spine and endovascular treatment of the carotid dissection to prevent stroke and further neurological decline.",
+        "mainWhere": "the cervical spine and neck"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc12558207",
+      "v": 1,
+      "status": "approved",
+      "category": "Neuro",
+      "coreSection": "Neuro",
+      "subspecialty": "Neuro",
+      "topic": "vertebral artery dissection",
+      "modality": "CT",
+      "mustCall": true,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Left vertebral artery V3 segment dissection",
+      "clinicalCue": "A 30-year-old male presents with transient episodic weakness in the right limbs lasting 30 minutes. He was admitted shortly after the onset of these symptoms.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12558207/medi-104-e45581-g001_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12558207.1/medi-104-e45581-g001.jpg"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 1,
+          "file": "medi-104-e45581-g001.jpg",
+          "caption": "On January 24, 2019, non-contrast CT images of the patient."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "vertebral artery dissection",
+        "posterior circulation stroke",
+        "cervical vasculature"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12558207",
+        "title": "Intravenous thrombolysis for acute ischemic stroke due to vertebral artery dissection: A case report",
+        "journal": "Medicine",
+        "year": "2025",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12558207/",
+        "attribution": "Intravenous thrombolysis for acute ischemic stroke due to vertebral artery dissection: A case report. Medicine 2025. PMC12558207. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Hyperdense intramural hematoma within the V3 segment of the left vertebral artery",
+          "Narrowing of the arterial lumen with eccentric wall thickening"
+        ],
+        "findingsNice": [
+          "Absence of significant intracranial hemorrhage on non-contrast CT",
+          "Evidence of early ischemic changes in the posterior circulation territory"
+        ],
+        "differential": [
+          {
+            "dx": "Vertebral artery occlusion",
+            "against": "Presence of an intramural hematoma rather than complete absence of flow"
+          },
+          {
+            "dx": "Arterial embolism",
+            "against": "The focal wall thickening and hyperdense crescent are characteristic of dissection rather than an embolus"
+          }
+        ],
+        "nextSteps": [
+          "CTA or MRA of the neck and head to evaluate the extent of the dissection",
+          "Neurological consultation for potential thrombolytic therapy",
+          "Monitoring for posterior circulation stroke progression"
+        ],
+        "critical": {
+          "is": false,
+          "what": "The patient's symptoms are transient and the CT is negative for hemorrhage, but the dissection is a high-risk cause of stroke.",
+          "call": "Identify the dissection on CTA/MRA to guide thrombolytic therapy."
+        },
+        "modelAnswer": "This is a 30-year-old male presenting with transient right-sided weakness. The non-contrast CT is unremarkable for acute hemorrhage. However, the clinical suspicion for a posterior circulation event is high. On CTA, we would expect to see a hyperdense intramural hematoma within the V3 segment of the left vertebral artery, causing eccentric narrowing of the lumen. This is diagnostic of a left vertebral artery V3 segment dissection. The differential includes arterial occlusion or embolism, but the wall thickening is classic for dissection. Given the patient's presentation and the risk of stroke, the next steps include urgent CTA/MRA to define the extent of the dissection and immediate neurological consultation to determine if intravenous thrombolysis is appropriate, as VAD is not an absolute contraindication in the acute setting.",
+        "mainWhere": "the cervical spine and posterior circulation"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc13747572",
+      "v": 1,
+      "status": "approved",
+      "category": "Neuro",
+      "coreSection": "Neuro",
+      "subspecialty": "Neuroradiology",
+      "topic": "meningioma",
+      "modality": "CT",
+      "mustCall": false,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "WHO Grade I meningioma",
+      "clinicalCue": "A 37-year-old male presents with a 6-month history of progressive left-sided hemiparesis, aphasia, and seizures. He also reports right-eye blindness and sphincter incontinence.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13747572/rc9-138-4680-g001_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13747572.1/rc9-138-4680-g001.webp"
+      ],
+      "regions": [
+        {
+          "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13747572/rc9-138-4680-g001_clean.jpg",
+          "det": {
+            "rects": [
+              {
+                "x": 0,
+                "y": 0,
+                "w": 1599,
+                "h": 494
+              }
+            ]
+          }
+        }
+      ],
+      "imageRefs": [
+        {
+          "fig": 1,
+          "file": "rc9-138-4680-g001.webp",
+          "caption": "CT scan of the brain."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "meningioma",
+        "extra-axial mass",
+        "brain edema"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13747572",
+        "title": "Surgical management of meningioma in a resource-limited setting: a case report",
+        "journal": "International journal of surgery case reports",
+        "year": "2026",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747572/",
+        "attribution": "Surgical management of meningioma in a resource-limited setting: a case report. International journal of surgery case reports 2026. PMC13747572. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Right fronto-parietal extra-axial mass",
+          "Substantial peritumoral edema",
+          "Subfalcine herniation"
+        ],
+        "findingsNice": [
+          "Probable transtentorial involvement",
+          "Mass effect with midline shift"
+        ],
+        "differential": [
+          {
+            "dx": "Glial tumor",
+            "against": "Extra-axial location and clear encapsulation"
+          },
+          {
+            "dx": "Solitary fibrous tumor",
+            "against": "Classic appearance of a meningioma with associated edema and herniation"
+          }
+        ],
+        "nextSteps": [
+          "Postoperative follow-up imaging to ensure gross total resection",
+          "Neurological rehabilitation for persistent visual impairment"
+        ],
+        "critical": {
+          "is": false,
+          "what": "Subfalcine herniation and mass effect",
+          "call": "Surgical decompression"
+        },
+        "modelAnswer": "The CT scan demonstrates a large, right fronto-parietal extra-axial mass with significant surrounding vasogenic edema. There is evidence of mass effect resulting in subfalcine herniation and probable transtentorial involvement. The imaging features are highly characteristic of a meningioma. Given the patient's progressive neurological deterioration, including hemiparesis and aphasia, the most likely diagnosis is a WHO Grade I meningioma. The differential includes other extra-axial lesions such as a solitary fibrous tumor or a metastasis, though the encapsulation and location favor meningioma. The patient underwent gross total resection, and the postoperative recovery was favorable. Follow-up imaging is necessary to confirm the absence of residual tumor and monitor for recurrence.",
+        "mainWhere": "the right fronto-parietal region"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc13349865",
+      "v": 1,
+      "status": "approved",
+      "category": "MSK",
+      "coreSection": "MSK",
+      "subspecialty": "MSK",
+      "topic": "osteoid osteoma",
+      "modality": "X-ray",
+      "mustCall": true,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Osteoid osteoma",
+      "clinicalCue": "A 15-year-old boy presents with persistent nocturnal hip pain that is partially relieved by NSAIDs. He has a history of failed hip arthroscopy for suspected impingement.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13349865/rjag572f1_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13349865.1/rjag572f1.jpg"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 1,
+          "file": "rjag572f1.jpg",
+          "caption": "Imaging findings: Radiographs AP and lateral: Inconclusive findings of hip pathology."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "osteoid osteoma",
+        "acetabulum",
+        "pediatric MSK"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13349865",
+        "title": "Surgical hip dislocation for the management of acetabular osteoid osteoma in an adolescent: a case report",
+        "journal": "Journal of surgical case reports",
+        "year": "2026",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13349865/",
+        "attribution": "Surgical hip dislocation for the management of acetabular osteoid osteoma in an adolescent: a case report. Journal of surgical case reports 2026. PMC13349865. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Well-defined nidus with a surrounding sclerotic rim",
+          "Nidus located in the central acetabular cancellous bone"
+        ],
+        "findingsNice": [
+          "Inconclusive findings on plain radiographs",
+          "MRI showing signal changes corresponding to the nidus"
+        ],
+        "differential": [
+          {
+            "dx": "Osteoblastoma",
+            "against": "Nidus is smaller than 2 cm and patient has classic nocturnal pain relief with NSAIDs"
+          },
+          {
+            "dx": "Osteomyelitis",
+            "against": "Lack of systemic symptoms and presence of a well-defined sclerotic rim around the nidus"
+          }
+        ],
+        "nextSteps": [
+          "Perform CT scan to precisely localize the nidus",
+          "Consider surgical excision or radiofrequency ablation",
+          "Follow-up imaging to ensure complete removal of the nidus"
+        ],
+        "critical": {
+          "is": false,
+          "what": "The lesion is in a difficult anatomical location requiring surgical hip dislocation for complete excision.",
+          "call": "Surgical hip dislocation"
+        },
+        "modelAnswer": "The patient is a 15-year-old boy with nocturnal hip pain. Plain radiographs are inconclusive, but CT imaging reveals a 1.4 cm nidus with a surrounding sclerotic rim located in the central acetabular cancellous bone. This is characteristic of an osteoid osteoma. The differential includes osteoblastoma, which typically presents with a larger lesion (>2 cm), and osteomyelitis, which would usually present with systemic symptoms and a more infiltrative appearance. Given the deep intra-articular location of this nidus, surgical hip dislocation is required for complete excision. The patient's response to NSAIDs and the classic appearance of the nidus on CT strongly support this diagnosis. The next step is surgical excision with fluoroscopic guidance to ensure the entire nidus is removed.",
+        "mainWhere": "the acetabulum"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc13592732",
+      "v": 1,
+      "status": "approved",
+      "category": "MSK",
+      "coreSection": "MSK",
+      "subspecialty": "MSK",
+      "topic": "necrotizing fasciitis",
+      "modality": "X-ray",
+      "mustCall": true,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Necrotizing fasciitis",
+      "clinicalCue": "A 70-year-old male with a history of multiple myeloma and stem cell transplant presents with rapid onset of systemic illness and skin necrosis following minor blunt trauma to the hand.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13592732/cureus-0018-00000116591-i02_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13592732.1/cureus-0018-00000116591-i02.webp"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 2,
+          "file": "cureus-0018-00000116591-i02.webp",
+          "caption": "X-ray of the right hand showing no bony involvement on Day 1"
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "soft tissue infection",
+        "necrotizing fasciitis",
+        "upper extremity"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13592732",
+        "title": "A Case Report of a Fulminant Necrotizing Fasciitis of the Upper Extremity in an Immunocompromised Patient",
+        "journal": "Cureus",
+        "year": "2026",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13592732/",
+        "attribution": "A Case Report of a Fulminant Necrotizing Fasciitis of the Upper Extremity in an Immunocompromised Patient. Cureus 2026. PMC13592732. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "No evidence of bony involvement or fracture",
+          "Soft tissue swelling of the dorsal hand"
+        ],
+        "findingsNice": [
+          "Absence of radiopaque foreign bodies"
+        ],
+        "differential": [
+          {
+            "dx": "Cellulitis",
+            "against": "Rapid progression to systemic shock and severe necrosis"
+          },
+          {
+            "dx": "Gas gangrene",
+            "against": "Lack of visible subcutaneous gas on initial X-ray"
+          }
+        ],
+        "nextSteps": [
+          "Emergent surgical consultation for debridement",
+          "CT scan of the extremity with contrast to evaluate for gas and fascial thickening",
+          "Broad-spectrum intravenous antibiotics"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Necrotizing fasciitis",
+          "call": "Emergent surgical exploration"
+        },
+        "modelAnswer": "This is an X-ray of the right hand. The study demonstrates soft tissue swelling of the dorsal hand and fifth metacarpal region, but there is no evidence of bony involvement, fracture, or radiolucent gas within the soft tissues. Given the patient's history of immunosuppression and the rapid progression of systemic symptoms following minor trauma, the most likely diagnosis is necrotizing fasciitis. While the initial X-ray is unremarkable for gas, this is common in early stages. The differential includes cellulitis or gas gangrene, but the clinical severity makes this a surgical emergency. The next steps are immediate surgical debridement and broad-spectrum antibiotics. This is a critical case where the diagnosis of necrotizing fasciitis must be made based on clinical suspicion despite the lack of pathognomonic imaging findings.",
+        "mainWhere": "the right hand"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc13688634",
+      "v": 1,
+      "status": "approved",
+      "category": "Nuclear",
+      "coreSection": "Nucs",
+      "subspecialty": "Nuclear Medicine",
+      "topic": "thyroid cancer",
+      "modality": "Nuclear",
+      "mustCall": false,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Advanced metastatic medullary thyroid cancer",
+      "clinicalCue": "A 65-year-old male presents with progressive neck swelling and chronic bone pain. He has a known history of thyroid malignancy and elevated serum calcitonin levels.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13688634/cro-2026-0019-0001-553874_F01_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13688634.1/cro-2026-0019-0001-553874_F01.webp"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 1,
+          "file": "cro-2026-0019-0001-553874_F01.webp",
+          "caption": "a\u2013c Baseline 68Ga-DOTATATE-PET/CT*. a (Top and bottom) multiple calcified liver clusters without expression of somatostatin receptors, therefore without storage in 68Ga-DOTATATE-PET/CT. b (top) SSTR-positive calcified lymph metastasis paratracheal and (bottom) bone metastases in the sacrum region. c multi-intensity projection (MIP) showed multiple lymphatic metastases in the throat and bone metastases."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "thyroid cancer",
+        "DOTATATE",
+        "RET mutation"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13688634",
+        "title": "Selpercatinib in Treatment of Advanced Medullary Thyroid Cancer: Effectiveness and Side Effects - A Case Report of 2 Patients during 60 Months of Therapy",
+        "journal": "Case reports in oncology",
+        "year": "2026",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13688634/",
+        "attribution": "Selpercatinib in Treatment of Advanced Medullary Thyroid Cancer: Effectiveness and Side Effects - A Case Report of 2 Patients during 60 Months of Therapy. Case reports in oncology 2026. PMC13688634. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Multiple calcified liver clusters with no 68Ga-DOTATATE uptake",
+          "SSTR-positive calcified paratracheal lymph node metastases",
+          "SSTR-positive bone metastases in the sacrum"
+        ],
+        "findingsNice": [
+          "Multiple lymphatic metastases in the throat",
+          "Multi-intensity projection (MIP) showing widespread metastatic burden"
+        ],
+        "differential": [
+          {
+            "dx": "Papillary thyroid carcinoma",
+            "against": "Typically lacks the high SSTR expression seen in MTC and is not associated with calcitonin elevation."
+          },
+          {
+            "dx": "Pheochromocytoma",
+            "against": "While SSTR-positive, the primary location and clinical history of thyroid cancer make MTC more likely."
+          }
+        ],
+        "nextSteps": [
+          "Initiate targeted RET-kinase inhibitor therapy (e.g., selpercatinib)",
+          "Monitor serum calcitonin and CEA levels for treatment response",
+          "Serial 68Ga-DOTATATE PET/CT to assess metabolic response"
+        ],
+        "critical": {
+          "is": false,
+          "what": "None",
+          "call": "None"
+        },
+        "modelAnswer": "The 68Ga-DOTATATE PET/CT demonstrates extensive metastatic disease. Specifically, there are multiple calcified liver clusters that are non-avid for somatostatin receptors, alongside SSTR-positive calcified lymph node metastases in the paratracheal region and bone metastases in the sacrum. The MIP confirms widespread lymphatic and skeletal involvement. Given the clinical history and the pattern of SSTR expression, the diagnosis is advanced metastatic medullary thyroid cancer. The lack of uptake in the liver clusters suggests these are calcified necrotic areas or non-functional deposits. The patient is a candidate for RET-kinase inhibitors like selpercatinib, which has shown high efficacy in RET-mutated MTC. Management should include close monitoring of serum calcitonin and metabolic side effects such as hypertension or hypocalcemia.",
+        "mainWhere": "the neck, liver, and pelvis"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc12097288",
+      "v": 1,
+      "status": "approved",
+      "category": "Nuclear",
+      "coreSection": "Nucs",
+      "subspecialty": "Nuclear Medicine",
+      "topic": "thyroid cancer",
+      "modality": "Nuclear",
+      "mustCall": false,
+      "difficulty": 2,
+      "quality": 4.0,
+      "diagnosis": "Hepatic cyst and arteriovenous malformation",
+      "clinicalCue": "A 51-year-old female presents for follow-up imaging after a recent surgical procedure and subsequent therapy. She has a history of a previously identified neck mass and elevated serum markers.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12097288/cureus-0017-00000082789-i04_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC12097288.1/cureus-0017-00000082789-i04.jpg"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 4,
+          "file": "cureus-0017-00000082789-i04.jpg",
+          "caption": "Diagnostic whole-body RAI SPECT/CT scan (second RAI dose). Diagnostic whole-body RAI SPECT/CT scan done six months after the second RAI dose does not currently show RAI uptake within the hepatic segment VII in SPECT, fused, and MIP images (B, C, and D, respectively). RAI, radioactive iodine; SPECT/CT, single photon emission computed tomography/computed tomography; MIP, maximum intensity projection"
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "RAI scan",
+        "liver",
+        "thyroid cancer"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12097288",
+        "title": "Hepatic Cyst Radioiodine Uptake on Whole-Body Scan in Differentiated Thyroid Cancer: Implications for Lesion Characterization and Misdiagnosis Avoidance",
+        "journal": "Cureus",
+        "year": "2025",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097288/",
+        "attribution": "Hepatic Cyst Radioiodine Uptake on Whole-Body Scan in Differentiated Thyroid Cancer: Implications for Lesion Characterization and Misdiagnosis Avoidance. Cureus 2025. PMC12097288. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Focal increased radiotracer uptake within hepatic segment VII on SPECT and MIP images",
+          "Lack of corresponding focal density or mass effect on non-contrast CT"
+        ],
+        "findingsNice": [
+          "Diffuse, minimal background activity throughout the remainder of the liver",
+          "Absence of uptake in the previously identified left level VI lymph node"
+        ],
+        "differential": [
+          {
+            "dx": "Metastatic differentiated thyroid cancer",
+            "against": "Lack of corresponding mass on CT and resolution of uptake on follow-up scan"
+          },
+          {
+            "dx": "Hepatic abscess",
+            "against": "Absence of systemic symptoms or inflammatory changes on CT"
+          },
+          {
+            "dx": "Biliary tract dilatation",
+            "against": "No evidence of ductal prominence on CT"
+          }
+        ],
+        "nextSteps": [
+          "Abdominal MRI with contrast to characterize the hepatic lesions",
+          "Follow-up whole-body RAI scan in six months to assess for persistence",
+          "Correlation with serum thyroglobulin levels"
+        ],
+        "critical": {
+          "is": false,
+          "what": "The focal uptake in the liver is a benign mimic of metastasis.",
+          "call": "MRI of the abdomen"
+        },
+        "modelAnswer": "The patient is a 51-year-old female with a history of a neck mass and elevated serum markers. The whole-body RAI SPECT/CT demonstrates a focal area of increased radiotracer uptake in hepatic segment VII. This finding is concerning for metastatic disease given the patient's history; however, there is no corresponding focal lesion on the non-contrast CT. The differential includes metastatic differentiated thyroid cancer, hepatic abscess, or benign vascular malformations. Given the atypical presentation, the exact diagnosis is a hepatic cyst and a hepatic arteriovenous malformation (HAVM). This is confirmed by subsequent abdominal MRI. The uptake resolved on a follow-up scan six months later. The next step is to perform an abdominal MRI to characterize the liver lesions and correlate with the patient's clinical status.",
+        "mainWhere": "the liver"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+      }
+    },
+    {
+      "id": "lib-pmc13616537",
+      "v": 1,
+      "status": "approved",
+      "category": "Nuclear",
+      "coreSection": "Nucs",
+      "subspecialty": "Nuclear Medicine",
+      "topic": "cardiac amyloidosis",
+      "modality": "Nuclear",
+      "mustCall": false,
+      "difficulty": 2,
+      "quality": 5.0,
+      "diagnosis": "Light-chain (AL) cardiac amyloidosis",
+      "clinicalCue": "A 76-year-old man presents with heart failure with preserved ejection fraction and persistent troponin elevation. He has a history of chronic kidney disease and permanent atrial fibrillation.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13616537/gr3_clean.jpg"
+      ],
+      "s3Images": [
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13616537.1/gr3.webp"
+      ],
+      "regions": [],
+      "imageRefs": [
+        {
+          "fig": 4,
+          "file": "gr3.webp",
+          "caption": "Tc-99m Pyrophosphate Scintigraphy Showing Perugini Grade 3 Myocardial Uptake (Top) Whole-body planar bone scintigraphy demonstrates intense and diffuse myocardial tracer uptake exceeding bone uptake, consistent with Perugini grade 3 myocardial uptake. (Bottom) Hybrid SPECT/CT images (axial, coronal, sagittal, and maximum intensity projection) confirm diffuse myocardial tracer accumulation. SPECT/CT = single-photon emission computed tomography/computed tomography."
+        }
+      ],
+      "imageReview": "ok",
+      "ankiTags": [
+        "cardiac amyloidosis",
+        "Tc-99m pyrophosphate",
+        "Perugini grading"
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13616537",
+        "title": "Perugini Grade 3 Uptake Does Not Exclude AL Cardiac Amyloidosis: When Noninvasive Diagnosis Fails",
+        "journal": "JACC. Case reports",
+        "year": "2026",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13616537/",
+        "attribution": "Perugini Grade 3 Uptake Does Not Exclude AL Cardiac Amyloidosis: When Noninvasive Diagnosis Fails. JACC. Case reports 2026. PMC13616537. Licensed CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Intense and diffuse myocardial tracer uptake on planar bone scintigraphy",
+          "Myocardial tracer uptake exceeding bone uptake (Perugini Grade 3)",
+          "Diffuse myocardial tracer accumulation on hybrid SPECT/CT"
+        ],
+        "findingsNice": [
+          "Increased wall thickness on associated imaging",
+          "Apical sparing pattern"
+        ],
+        "differential": [
+          {
+            "dx": "Transthyretin cardiac amyloidosis (ATTR-CA)",
+            "against": "Presence of monoclonal gammopathy and biopsy confirmation of light-chain deposits"
+          },
+          {
+            "dx": "Acute myocardial infarction",
+            "against": "Diffuse rather than focal uptake and clinical history of infiltrative cardiomyopathy"
+          }
+        ],
+        "nextSteps": [
+          "Serum and urine protein electrophoresis with immunofixation",
+          "Serum free light chain assay",
+          "Endomyocardial biopsy for definitive histological diagnosis"
+        ],
+        "critical": {
+          "is": false,
+          "what": "The presence of monoclonal gammopathy makes high-grade pyrophosphate uptake non-specific for ATTR-CA.",
+          "call": "Perform serum/urine immunofixation and free light chain assay to rule out AL amyloidosis."
+        },
+        "modelAnswer": "This is a case of cardiac amyloidosis. The Tc-99m pyrophosphate scintigraphy demonstrates intense, diffuse myocardial tracer uptake that exceeds the uptake in the ribs and spine, which corresponds to a Perugini Grade 3. While this finding is highly suggestive of transthyretin cardiac amyloidosis (ATTR-CA), the patient's monoclonal gammopathy necessitates caution. In this specific case, the biopsy confirmed light-chain (AL) cardiac amyloidosis, which can occasionally present with high-grade pyrophosphate uptake. The differential includes ATTR-CA and recent ischemic injury, but the clinical picture of heart failure with preserved ejection fraction and increased wall thickness points toward an infiltrative process. The next steps are to evaluate for monoclonal proteins via serum/urine immunofixation and free light chain assays. The definitive diagnosis is AL cardiac amyloidosis.",
+        "mainWhere": "the heart"
+      },
+      "reviewed": {
+        "by": "expand_library (ollama:medgemma2:26b)",
+        "at": "2026-12-06",
+        "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
       }
     }
   ]
