@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updated": "2026-12-06",
+  "version": 6,
+  "updated": "2026-12-07",
   "auditedBy": "medgemma2:26b + visual_v5",
   "license": "CC BY 4.0 / CC0",
   "cases": [
@@ -249,7 +249,7 @@
       "diagnosis": "Acute bilateral pulmonary embolism with right heart strain",
       "clinicalCue": "A 23-year-old man has two days of progressive shortness of breath, dizziness and left pleuritic chest pain. He is tachypneic and tachycardic. He works long hours standing.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13554846/gr2_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13554846/gr2_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -485,7 +485,7 @@
       "diagnosis": "Tension pneumothorax",
       "clinicalCue": "During a left thoracotomy for thoracic spine surgery under one-lung ventilation, a 53-year-old woman suddenly desaturates and becomes hypotensive with high airway pressures. A bedside radiograph is obtained.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC11135384/cureus-0016-00000061306-i01_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC11135384/cureus-0016-00000061306-i01_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -591,7 +591,7 @@
       "diagnosis": "Emphysematous cholecystitis in a porcelain gallbladder",
       "clinicalCue": "A 57-year-old woman with type 2 diabetes has a week of right upper quadrant pain and nausea. No fever or jaundice.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC9844958/rjac600f1_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC9844958/rjac600f1_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -698,8 +698,8 @@
       "diagnosis": "High-grade (AAST grade IV) splenic laceration with hemoperitoneum",
       "clinicalCue": "A man in his twenties comes in a day after a road traffic accident with diffuse abdominal pain and distension. BP 80/50, HR 122. FAST shows free fluid.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13731748/rjag948f1_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13731748/rjag948f2_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13731748/rjag948f1_clean.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13731748/rjag948f2_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -821,7 +821,7 @@
       "diagnosis": "Ruptured hepatocellular carcinoma with hemoperitoneum",
       "clinicalCue": "A 77-year-old man with diabetes and chronic kidney disease comes in with chest pain and has a generalized seizure in the ED. Hemoglobin is falling.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13524710/gr1_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13524710/gr1_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -929,8 +929,8 @@
       "diagnosis": "Intra-articular osteoid osteoma",
       "clinicalCue": "A healthy 19-year-old man has more than two years of atraumatic right ankle pain that has not improved with a boot and brace. It was treated as early avascular necrosis.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13712508/rjag984f1_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13712508/rjag984f2_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13712508/rjag984f1_clean.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13712508/rjag984f2_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -1057,7 +1057,7 @@
       "diagnosis": "Aneurysmal bone cyst",
       "clinicalCue": "A 12-year-old girl has 11 days of left upper arm pain and limited shoulder motion after falling off her bicycle. No prior illness.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13256405/diagnostics-16-01657-g003_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13256405/diagnostics-16-01657-g003_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -1165,7 +1165,7 @@
       "diagnosis": "Sternal chondrosarcoma",
       "clinicalCue": "A 62-year-old man has a slowly enlarging, increasingly painful swelling over the lower breastbone. No history of cancer.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13605271/curroncol-33-00544-g002_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13605271/curroncol-33-00544-g002_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -1279,8 +1279,8 @@
       "diagnosis": "Comminuted lunate fracture with distal radius and scaphoid fractures",
       "clinicalCue": "A 42-year-old construction worker had his right wrist crushed by an excavator bucket half an hour ago. The wrist is swollen and painful with limited motion.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC10662819/medi-102-e34393-g001_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC10662819/medi-102-e34393-g002_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC10662819/medi-102-e34393-g001_clean.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC10662819/medi-102-e34393-g002_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -1512,7 +1512,7 @@
       "diagnosis": "Medulloblastoma with obstructive hydrocephalus",
       "clinicalCue": "A 5-year-old boy has two weeks of headache that is worse in the morning, frequent falls and difficulty walking.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13453439/gr1_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13453439/gr1_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -1625,7 +1625,7 @@
       "diagnosis": "Complex fibroadenoma (DCIS found within it on excision)",
       "clinicalCue": "A 29-year-old woman has felt a lump in the upper outer right breast for six months. It is superficial, mobile and non-tender, about 3 cm.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13773657/jmc-17-12-702-g001_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13773657/jmc-17-12-702-g001_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -1736,7 +1736,7 @@
       "diagnosis": "Malignant phyllodes tumor",
       "clinicalCue": "A 50-year-old woman has a painful right breast mass behind the nipple that has grown rapidly over several months.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13492249/cureus-0018-00000113076-i01_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13492249/cureus-0018-00000113076-i01_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -1844,8 +1844,8 @@
       "diagnosis": "Extensive ductal carcinoma in situ",
       "clinicalCue": "A 44-year-old woman on an antipsychotic has had two to three years of intermittent left breast discomfort and expressible milky nipple discharge.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12814991/cureus-0017-00000099706-i01_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12814991/cureus-0017-00000099706-i04_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12814991/cureus-0017-00000099706-i01_clean.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12814991/cureus-0017-00000099706-i04_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -1970,7 +1970,7 @@
       "diagnosis": "Hamartoma (fibroadenolipoma)",
       "clinicalCue": "A 37-year-old woman with a new invasive ductal carcinoma in the left breast also has a large palpable mass in the right breast.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC11381083/cureus-0016-00000066534-i02_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC11381083/cureus-0016-00000066534-i02_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -2083,9 +2083,9 @@
       "diagnosis": "Invasive carcinoma (triple-negative)",
       "clinicalCue": "A 42-year-old woman with multiple sclerosis presents with a rapidly enlarging lump in her right breast.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13572210/scr-12-01-26-0383-g001_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13572210/scr-12-01-26-0383-g002_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13572210/scr-12-01-26-0383-g003_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13572210/scr-12-01-26-0383-g001_clean.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13572210/scr-12-01-26-0383-g002_clean.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13572210/scr-12-01-26-0383-g003_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -2230,8 +2230,8 @@
       "diagnosis": "Primary lymphoma of the breast",
       "clinicalCue": "A 36-year-old woman with a newly biopsied invasive ductal cancer of the left breast has preoperative staging imaging of both breasts. A second lesion is found in the right breast.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC10077980/jbsr-107-1-3014-g2_clean.jpg",
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC10077980/jbsr-107-1-3014-g3_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC10077980/jbsr-107-1-3014-g2_clean.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC10077980/jbsr-107-1-3014-g3_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -2356,7 +2356,7 @@
       "diagnosis": "Graves disease",
       "clinicalCue": "A 30-year-old man with hyperthyroidism treated with propylthiouracil is referred to nuclear medicine. He has developed psychotic symptoms.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13134905/10-1055-s-0045-1813678-i2570004-1_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13134905/10-1055-s-0045-1813678-i2570004-1_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -2462,7 +2462,7 @@
       "diagnosis": "Complex regional pain syndrome",
       "clinicalCue": "A 47-year-old man was bitten by a snake on the top of his left foot several months ago. He has persistent severe pain, swelling and skin changes of the foot.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13134909/10-1055-s-0045-1812054-i2560006-2_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13134909/10-1055-s-0045-1812054-i2560006-2_clean.jpg"
       ],
       "imageRefs": [
         {
@@ -5512,7 +5512,7 @@
       "diagnosis": "Invasive lobular carcinoma",
       "clinicalCue": "A 78-year-old female presents with a palpable, enlarged lymph node in the left axilla noticed three months ago.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC7557116/cureus-0012-00000010438-i01_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC7557116/cureus-0012-00000010438-i01_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC7557116.1/cureus-0012-00000010438-i01.jpg"
@@ -5594,7 +5594,7 @@
       "diagnosis": "Invasive lobular carcinoma",
       "clinicalCue": "A 41-year-old premenopausal woman presents with a painless lump in her left breast that has been increasing in size over the past year.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC9167430/cureus-0014-00000024766-i01_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC9167430/cureus-0014-00000024766-i01_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC9167430.1/cureus-0014-00000024766-i01.jpg"
@@ -5690,7 +5690,7 @@
       "diagnosis": "Pneumomediastinum",
       "clinicalCue": "A 12-year-old boy presents with acute dyspnea, chest pain, and recurrent wheezing during a viral illness.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13406792/children-13-00959-g001_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13406792/children-13-00959-g001_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC13406792.1/children-13-00959-g001.jpg"
@@ -5787,7 +5787,7 @@
       "diagnosis": "Aortic intramural hematoma",
       "clinicalCue": "A 65-year-old woman presented with sudden sharp pain between her shoulder blades and transient loss of consciousness. She was found to have a hemorrhagic pericardial effusion on initial evaluation.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12602031/CRIC2025-1639392.005_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12602031/CRIC2025-1639392.005_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC12602031.1/CRIC2025-1639392.005.jpg"
@@ -5870,7 +5870,7 @@
       "diagnosis": "Cerebral venous thrombosis",
       "clinicalCue": "A nine-year-old boy with a known nasopharyngeal mass presents with severe headaches and intermittent vomiting two weeks after starting chemotherapy.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12450065/cureus-0017-00000090686-i05_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12450065/cureus-0017-00000090686-i05_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC12450065.1/cureus-0017-00000090686-i05.jpg"
@@ -5952,7 +5952,7 @@
       "diagnosis": "Glioblastoma",
       "clinicalCue": "A 47-year-old woman and a 51-year-old man, who are cohabiting partners, present with progressive neurological deficits and headaches over several weeks.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13457150/fonc-16-1890635-g001_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13457150/fonc-16-1890635-g001_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC13457150.1/fonc-16-1890635-g001.jpg"
@@ -6034,7 +6034,7 @@
       "diagnosis": "C2-C3 subluxation with bilateral carotid artery dissection",
       "clinicalCue": "A 48-year-old male presents with severe cervical pain and weakness in all four limbs following a high-velocity motorcycle accident.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12257098/rjaf497f1_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12257098/rjaf497f1_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC12257098.1/rjaf497f1.jpg"
@@ -6117,7 +6117,7 @@
       "diagnosis": "Left vertebral artery V3 segment dissection",
       "clinicalCue": "A 30-year-old male presents with transient episodic weakness in the right limbs lasting 30 minutes. He was admitted shortly after the onset of these symptoms.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12558207/medi-104-e45581-g001_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12558207/medi-104-e45581-g001_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC12558207.1/medi-104-e45581-g001.jpg"
@@ -6199,7 +6199,7 @@
       "diagnosis": "WHO Grade I meningioma",
       "clinicalCue": "A 37-year-old male presents with a 6-month history of progressive left-sided hemiparesis, aphasia, and seizures. He also reports right-eye blindness and sphincter incontinence.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13747572/rc9-138-4680-g001_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13747572/rc9-138-4680-g001_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC13747572.1/rc9-138-4680-g001.webp"
@@ -6295,7 +6295,7 @@
       "diagnosis": "Osteoid osteoma",
       "clinicalCue": "A 15-year-old boy presents with persistent nocturnal hip pain that is partially relieved by NSAIDs. He has a history of failed hip arthroscopy for suspected impingement.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13349865/rjag572f1_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13349865/rjag572f1_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC13349865.1/rjag572f1.jpg"
@@ -6377,7 +6377,7 @@
       "diagnosis": "Necrotizing fasciitis",
       "clinicalCue": "A 70-year-old male with a history of multiple myeloma and stem cell transplant presents with rapid onset of systemic illness and skin necrosis following minor blunt trauma to the hand.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13592732/cureus-0018-00000116591-i02_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13592732/cureus-0018-00000116591-i02_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC13592732.1/cureus-0018-00000116591-i02.webp"
@@ -6458,7 +6458,7 @@
       "diagnosis": "Advanced metastatic medullary thyroid cancer",
       "clinicalCue": "A 65-year-old male presents with progressive neck swelling and chronic bone pain. He has a known history of thyroid malignancy and elevated serum calcitonin levels.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13688634/cro-2026-0019-0001-553874_F01_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13688634/cro-2026-0019-0001-553874_F01_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC13688634.1/cro-2026-0019-0001-553874_F01.webp"
@@ -6541,7 +6541,7 @@
       "diagnosis": "Hepatic cyst and arteriovenous malformation",
       "clinicalCue": "A 51-year-old female presents for follow-up imaging after a recent surgical procedure and subsequent therapy. She has a history of a previously identified neck mass and elevated serum markers.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC12097288/cureus-0017-00000082789-i04_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12097288/cureus-0017-00000082789-i04_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC12097288.1/cureus-0017-00000082789-i04.jpg"
@@ -6627,7 +6627,7 @@
       "diagnosis": "Light-chain (AL) cardiac amyloidosis",
       "clinicalCue": "A 76-year-old man presents with heart failure with preserved ejection fraction and persistent troponin elevation. He has a history of chronic kidney disease and permanent atrial fibrillation.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_cases/main/images/PMC13616537/gr3_clean.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC13616537/gr3_clean.jpg"
       ],
       "s3Images": [
         "https://pmc-oa-opendata.s3.amazonaws.com/PMC13616537.1/gr3.webp"
