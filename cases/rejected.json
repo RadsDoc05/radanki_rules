@@ -1,0 +1,1340 @@
+{
+ "rejected": [
+  {
+   "id": "lib-pmc8462623",
+   "v": 1,
+   "status": "approved",
+   "category": "MSK",
+   "coreSection": "MSK",
+   "subspecialty": "MSK",
+   "topic": "perilunate dislocation",
+   "modality": "X-ray",
+   "mustCall": true,
+   "difficulty": 2,
+   "quality": 5,
+   "diagnosis": "Dorsal perilunate dislocation",
+   "clinicalCue": "A 45-year-old male presented after a fall from a ladder, complaining of acute wrist pain and swelling.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC8462623/medi-100-e26827-g001_clean.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/msk/lib-pmc8462623-02.jpg"
+   ],
+   "s3Images": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8462623.1/medi-100-e26827-g001.jpg"
+   ],
+   "regions": [],
+   "imageRefs": [
+    {
+     "fig": 1,
+     "file": "medi-100-e26827-g001.jpg",
+     "caption": "Posteroanterior and lateral wrist radiographs demonstrated a dorsal PLD. PLD = perilunate dislocation."
+    },
+    {
+     "figure": "Figure 5",
+     "caption": "Posteroanterior and lateral wrist radiographs demonstrated a dorsal PLD and a fracture of ulnar styloid process. PLD = perilunate dislocation.",
+     "file": "images/msk/lib-pmc8462623-02.jpg"
+    }
+   ],
+   "imageReview": "ok",
+   "ankiTags": [
+    "perilunate dislocation",
+    "wrist instability",
+    "interosseous ligament"
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC8462623",
+    "title": "Scapholunate and lunotriquetral interosseous ligament augmentation with internal bracing in perilunate dislocation: Case reports",
+    "journal": "Medicine",
+    "year": "2021",
+    "license": "CC BY 4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462623/",
+    "attribution": "Scapholunate and lunotriquetral interosseous ligament augmentation with internal bracing in perilunate dislocation: Case reports. Medicine 2021. PMC8462623. Licensed CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "Lunate displaced dorsally relative to the radius",
+     "Scaphoid and capitate alignment maintained",
+     "Intercalated segment instability pattern"
+    ],
+    "findingsNice": [
+     "Dorsal displacement of the lunate",
+     "Possible SLIL/LTIL rupture"
+    ],
+    "differential": [
+     {
+      "dx": "Volar perilunate dislocation",
+      "against": "The lunate is displaced dorsally, not volarly"
+     },
+     {
+      "dx": "Scapholunate dissociation",
+      "against": "The lunate is displaced relative to the radius, not just the scaphoid"
+     }
+    ],
+    "nextSteps": [
+     "Confirm reduction of the lunate",
+     "Assess for SLIL and LTIL integrity",
+     "Consider internal bracing for ligament augmentation"
+    ],
+    "critical": {
+     "is": false,
+     "what": "",
+     "call": ""
+    },
+    "modelAnswer": "The radiographs demonstrate a dorsal perilunate dislocation. The lunate is displaced dorsally relative to the radius, while the scaphoid and capitate remain in their normal positions. This is a critical injury often associated with complete rupture of the scapholunate and lunotriquetral interosseous ligaments. The differential diagnosis includes volar perilunate dislocation, which would show lunate displacement volarly, or scapholunate dissociation, which would show a gap between the scaphoid and lunate. The next steps involve confirming the reduction of the lunate and assessing for ligamentous instability. In this case, internal bracing was used to augment the repair of the interosseous ligaments.",
+    "mainWhere": "the wrist"
+   },
+   "reviewed": {
+    "by": "expand_library (ollama:medgemma2:latest)",
+    "at": "2026-12-05",
+    "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+   },
+   "audit26b": {
+    "model": "medgemma2:26b",
+    "date": "2026-12-05",
+    "verdict": "approve",
+    "quality": 5,
+    "reason": "The image is a classic, high-quality diagnostic X-ray of a dorsal perilunate dislocation with clear visualization of the lunate displacement and alignment of the other carpal bones."
+   }
+  },
+  {
+   "id": "lib-pmc12946762",
+   "v": 1,
+   "status": "approved",
+   "category": "Nuclear",
+   "coreSection": "Nucs",
+   "subspecialty": "Nuclear Medicine",
+   "topic": "neuroendocrine tumor",
+   "modality": "Nuclear",
+   "mustCall": false,
+   "difficulty": 2,
+   "quality": 5,
+   "diagnosis": "Mediastinal neuroendocrine tumor",
+   "clinicalCue": "A 33-year-old man presented with a one-year history of severe Cushing syndrome, characterized by proximal myopathy and central obesity.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12946762/luaf283f6_clean.jpg"
+   ],
+   "s3Images": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12946762.1/luaf283f6.jpg"
+   ],
+   "regions": [],
+   "imageRefs": [
+    {
+     "fig": 6,
+     "file": "luaf283f6.jpg",
+     "caption": "(A) 18F-NOTA-octreotide PET/CT with low uptake in the remaining tissue. (B) 18FDG PET/CT with increased uptake in the mediastinal lesion, mediastinal lymph nodes and bone lesions."
+    }
+   ],
+   "imageReview": "ok",
+   "ankiTags": [
+    "Cushing syndrome",
+    "Neuroendocrine tumor",
+    "PET/CT"
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC12946762",
+    "title": "Ectopic Cushing Syndrome Due to a Large Mediastinal Neuroendocrine Tumor",
+    "journal": "JCEM case reports",
+    "year": "2026",
+    "license": "CC BY 4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12946762/",
+    "attribution": "Ectopic Cushing Syndrome Due to a Large Mediastinal Neuroendocrine Tumor. JCEM case reports 2026. PMC12946762. Licensed CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "Large mediastinal mass with high 18F-NOTA-octreotide uptake",
+     "Increased 18FDG uptake in the mediastinal lesion and lymph nodes",
+     "Bone lesions with increased 18FDG uptake"
+    ],
+    "findingsNice": [
+     "Low uptake in remaining tissue on 18F-NOTA-octreotide PET/CT"
+    ],
+    "differential": [
+     {
+      "dx": "Adrenal cortical adenoma",
+      "against": "The mass is located in the mediastinum, not the adrenal gland"
+     },
+     {
+      "dx": "Ectopic ACTH secretion",
+      "against": "The imaging findings point to a primary mediastinal tumor"
+     }
+    ],
+    "nextSteps": [
+     "Surgical debulking of the primary tumor",
+     "Bilateral adrenalectomy",
+     "Monitoring of cortisol levels post-treatment"
+    ],
+    "critical": {
+     "is": false,
+     "what": "",
+     "call": ""
+    },
+    "modelAnswer": "The patient is a 33-year-old male with severe Cushing syndrome. Imaging reveals a large mediastinal mass with high 18F-NOTA-octreotide uptake and increased 18FDG uptake in the lesion and lymph nodes. This is consistent with an ectopic ACTH-secreting neuroendocrine tumor. The differential diagnosis includes adrenal cortical adenoma, but the mediastinal location is key. The next steps involve surgical debulking of the primary tumor followed by bilateral adrenalectomy. This is a case of ectopic Cushing syndrome due to a mediastinal neuroendocrine tumor.",
+    "mainWhere": "the mediastinum"
+   },
+   "reviewed": {
+    "by": "expand_library (ollama:medgemma2:latest)",
+    "at": "2026-12-05",
+    "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+   },
+   "audit26b": {
+    "model": "medgemma2:26b",
+    "date": "2026-12-05",
+    "verdict": "approve",
+    "quality": 5,
+    "reason": "The images are clear PET scans (A: 18F-NOTA-octreotide, B: 18FDG) showing a large mediastinal mass and widespread bone metastases, perfectly matching the diagnosis and findings."
+   }
+  },
+  {
+   "id": "lib-stack-breast-pmc13555686",
+   "status": "approved",
+   "imageReview": "ok",
+   "category": "Breast",
+   "subspecialty": "Breast",
+   "coreSection": [
+    "Breast"
+   ],
+   "ankiTags": [
+    "RadAnki::Section::Breast"
+   ],
+   "topic": "Retromammary Schwannoma",
+   "modality": "Ultrasound",
+   "isStack": true,
+   "stackLabel": "Ultrasound scrollable stack (12 slices)",
+   "mustCall": false,
+   "difficulty": 2,
+   "quality": 3,
+   "diagnosis": "Benign Schwannoma",
+   "clinicalCue": "A young woman presented with breast pain.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_01.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_02.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_03.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_04.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_05.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_06.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_07.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_08.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_09.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_10.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_11.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_12.jpg"
+   ],
+   "regions": [
+    {
+     "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-breast-pmc13555686/slice_07.jpg",
+     "det": {
+      "rects": [
+       {
+        "rects": [
+         {
+          "x": 211,
+          "y": 120,
+          "w": 247,
+          "h": 196
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "imageRefs": [
+    {
+     "href": "PMC13555686.1/scr-12-01-26-0169-s001.mp4",
+     "caption": "Scrollable Ultrasound stack (12 slices) from PMC13555686"
+    }
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC13555686",
+    "title": "Retromammary Schwannoma Mimicking a Breast Tumor in a Patient with Neurofibromatosis Type 1: A Case Report Demonstrating Surgical Avoidance Using Contrast-Enhanced Ultrasound-Informed Biopsy.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13555686/",
+    "license": "CC BY 4.0",
+    "attribution": "Retromammary Schwannoma Mimicking a Breast Tumor in a Patient with Neurofibromatosis Type 1: A Case Report Demonstrating Surgical Avoidance  (PMC13555686), CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "Mobile, well-circumscribed hypoechoic mass in the retromammary space"
+    ],
+    "findingsNice": [
+     "Heterogeneous enhancement pattern on CEUS",
+     "Vacuum-assisted biopsy confirmed the diagnosis"
+    ],
+    "differential": [
+     {
+      "dx": "Breast tumor",
+      "against": "Mobile nature and CEUS target sign"
+     },
+     {
+      "dx": "Lymph node",
+      "against": "Location in the retromammary space and target sign"
+     }
+    ],
+    "nextSteps": [
+     "Surgical avoidance based on biopsy results",
+     "Follow-up imaging if needed"
+    ],
+    "critical": {
+     "is": true,
+     "what": "The target sign on CEUS is highly suggestive of a schwannoma, which is a benign nerve sheath tumor.",
+     "call": "Avoid unnecessary surgical resection if biopsy is definitive."
+    },
+    "modelAnswer": "The patient is a young woman presenting with breast pain. Ultrasound imaging reveals a mobile, well-circumscribed hypoechoic mass located in the retromammary space. The mass is distinct from the breast parenchyma and appears to be located in the subcutaneous fat or superficial fascia. While the provided images are grayscale ultrasound, the clinical context suggests a benign nerve sheath tumor such as a schwannoma. The key diagnostic feature is the mobility and well-defined borders of the lesion. In a clinical setting, contrast-enhanced ultrasound (CEUS) would be used to identify a characteristic dynamic target sign, and MRI would be used for further characterization. Based on the ultrasound findings, the differential includes a benign tumor or a lymph node, but the location and appearance are highly suggestive of a benign schwannoma. Surgical avoidance is recommended if biopsy results are concordant with these benign features.",
+    "mainWhere": "the retromammary space"
+   },
+   "audit26b": {
+    "model": "medgemma2:26b",
+    "date": "2026-12-05",
+    "verdict": "fix",
+    "quality": 3,
+    "reason": "The model answer incorrectly references MRI findings and a biopsy result that are not visible in the provided ultrasound images."
+   }
+  },
+  {
+   "id": "lib-stack-cardiothoracic-pmc13814508",
+   "status": "approved",
+   "imageReview": "ok",
+   "category": "Cardiothoracic",
+   "subspecialty": "Chest",
+   "coreSection": [
+    "Chest",
+    "Cardiac"
+   ],
+   "ankiTags": [
+    "RadAnki::Section::Chest"
+   ],
+   "topic": "Cardiac Embolic Source",
+   "modality": "Ultrasound",
+   "isStack": true,
+   "stackLabel": "Ultrasound scrollable stack (12 slices)",
+   "mustCall": true,
+   "difficulty": 2,
+   "quality": 5,
+   "diagnosis": "Right-sided papillary fibroelastoma",
+   "clinicalCue": "A 44-year-old man presented with acute left arm numbness and confusion, which was later found to be an acute right middle cerebral artery infarct.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_01.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_02.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_03.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_04.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_05.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_06.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_07.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_08.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_09.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_10.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_11.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_12.jpg"
+   ],
+   "regions": [
+    {
+     "url": "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-cardiothoracic-pmc13814508/slice_07.jpg",
+     "det": {
+      "rects": [
+       {
+        "rects": [
+         {
+          "x": 305,
+          "y": 181,
+          "w": 254,
+          "h": 221
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "imageRefs": [
+    {
+     "href": "PMC13814508.1/mmc1.mp4",
+     "caption": "Scrollable Ultrasound stack (12 slices) from PMC13814508"
+    }
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC13814508",
+    "title": "Multimodality cardiac imaging in the diagnosis of a right-sided papillary fibroelastoma causing paradoxical embolic stroke via a patent foramen ovale.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814508/",
+    "license": "CC BY 4.0",
+    "attribution": "Multimodality cardiac imaging in the diagnosis of a right-sided papillary fibroelastoma causing paradoxical embolic stroke via a patent fora (PMC13814508), CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "A mobile, filamentous mass attached to the tricuspid valve leaflets",
+     "A patent foramen ovale (PFO) identified on agitated saline study",
+     "A web-like mass within the right heart, potentially attached to the ventricular septal endocardium"
+    ],
+    "findingsNice": [
+     "Atypical late gadolinium enhancement on cardiac MRI",
+     "Mild tricuspid regurgitation"
+    ],
+    "differential": [
+     {
+      "dx": "Right-sided papillary fibroelastoma",
+      "against": "Other cardiac masses, including myxoma or thrombus"
+     },
+     {
+      "dx": "Right-sided cardiac myxoma",
+      "against": "The filamentous, web-like morphology and lack of discrete valvular attachment"
+     }
+    ],
+    "nextSteps": [
+     "Valve-sparing excision of the mass",
+     "Concomitant closure of the patent foramen ovale"
+    ],
+    "critical": {
+     "is": true,
+     "what": "The patient had a paradoxical embolic stroke via a PFO",
+     "call": "The diagnosis of a right-sided papillary fibroelastoma is critical for guiding surgical management"
+    },
+    "modelAnswer": "The patient presented with an acute right middle cerebral artery infarct, and imaging revealed a right-sided cardiac mass. Transthoracic echocardiography showed a mobile mass attached to the tricuspid valve, while transesophageal echocardiography further characterized it as an extensive, filamentous, web-like mass. The presence of a patent foramen ovale provided a pathway for paradoxical embolization. The differential diagnosis included a right-sided cardiac myxoma or thrombus, but the morphology strongly favored a papillary fibroelastoma. The patient underwent valve-sparing excision and PFO closure, with histopathology confirming the diagnosis. This case highlights the importance of multimodality imaging in diagnosing atypical right-sided papillary fibroelastomas.",
+    "mainWhere": "the right heart"
+   },
+   "audit26b": {
+    "model": "medgemma2:26b",
+    "date": "2026-12-05",
+    "verdict": "approve",
+    "quality": 5,
+    "reason": "The images clearly show a mobile, filamentous mass in the right heart consistent with a papillary fibroelastoma, and the clinical cue is appropriate without spoiling the diagnosis."
+   }
+  },
+  {
+   "id": "lib-stack-msk-pmc12611448",
+   "status": "approved",
+   "imageReview": "ok",
+   "category": "MSK",
+   "subspecialty": "MSK",
+   "coreSection": [
+    "MSK"
+   ],
+   "ankiTags": [
+    "RadAnki::Section::MSK"
+   ],
+   "topic": "Hand tendon subluxation",
+   "modality": "Ultrasound",
+   "isStack": true,
+   "stackLabel": "Ultrasound scrollable stack (12 slices)",
+   "mustCall": false,
+   "difficulty": 2,
+   "quality": 5,
+   "diagnosis": "Intrasheath tendon subluxation",
+   "clinicalCue": "A 20-year-old male presents with persistent pain, swelling, and a clicking sensation along the volar aspect of the fifth metacarpophalangeal joint during gripping activities following a hyperextension injury.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_01.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_02.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_03.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_04.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_05.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_06.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_07.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_08.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_09.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_10.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_11.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-msk-pmc12611448/slice_12.jpg"
+   ],
+   "regions": [],
+   "imageRefs": [
+    {
+     "href": "PMC12611448.1/JUM-44-2361-s002.mp4",
+     "caption": "Scrollable Ultrasound stack (12 slices) from PMC12611448"
+    }
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC12611448",
+    "title": "Intrasheath Tendon Subluxation Beyond the Ankle: The First Case Series in the Hand.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12611448/",
+    "license": "CC BY 4.0",
+    "attribution": "Intrasheath Tendon Subluxation Beyond the Ankle: The First Case Series in the Hand. (PMC12611448), CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "Thickening of the fifth digit A1 pulley",
+     "Non-compressible hypoechoic distention of the fifth flexor tendon sheath",
+     "Dynamic intrasheath subluxation of the flexor digitorum superficialis and profundus tendons during active flexion"
+    ],
+    "findingsNice": [
+     "Mild tenosynovitis"
+    ],
+    "differential": [
+     {
+      "dx": "Stenosing tenosynovitis",
+      "against": "Dynamic US was negative for trigger finger"
+     },
+     {
+      "dx": "Tendon rupture",
+      "against": "No evidence of tendon discontinuity on US"
+     }
+    ],
+    "nextSteps": [
+     "Clinical correlation with patient's reported clicking sensation",
+     "Consideration of surgical intervention if symptoms persist"
+    ],
+    "critical": {
+     "is": true,
+     "what": "Intrasheath tendon subluxation is an uncommon finding in the hand that can be easily overlooked without dynamic ultrasound.",
+     "call": "Dynamic ultrasound is crucial for accurate diagnosis of this entity."
+    },
+    "modelAnswer": "The patient presents with symptoms suggestive of an intrasheath tendon subluxation of the flexor digitorum superficialis and profundus tendons. Dynamic ultrasound reveals thickening of the A1 pulley and hypoechoic distention of the flexor tendon sheath, which correlates with the patient's clicking sensation. This entity is rare in the hand and requires dynamic imaging to identify. Differential diagnoses include stenosing tenosynovitis or tendon rupture, but the dynamic findings here point toward subluxation. The next step is to correlate these findings with the patient's clinical presentation. This is a critical finding that should be recognized on dynamic ultrasound to avoid misdiagnosis.",
+    "mainWhere": "the fifth digit"
+   },
+   "audit26b": {
+    "model": "medgemma2:26b",
+    "date": "2026-12-05",
+    "verdict": "approve",
+    "quality": 5,
+    "reason": "The images clearly demonstrate the dynamic subluxation of the flexor tendons and the associated thickening of the A1 pulley, perfectly matching the diagnosis and findings."
+   }
+  },
+  {
+   "id": "lib-stack-peds-pmc13593123",
+   "status": "approved",
+   "imageReview": "ok",
+   "category": "Peds",
+   "subspecialty": "Peds",
+   "coreSection": [
+    "Peds"
+   ],
+   "ankiTags": [
+    "RadAnki::Section::Peds"
+   ],
+   "topic": "Pediatric liver imaging",
+   "modality": "Ultrasound",
+   "isStack": true,
+   "stackLabel": "Ultrasound scrollable stack (12 slices)",
+   "mustCall": true,
+   "difficulty": 2,
+   "quality": 5,
+   "diagnosis": "Langerhans cell histiocytosis",
+   "clinicalCue": "An 11-year-old girl presented with intermittent abdominal pain.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_01.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_02.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_03.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_04.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_05.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_06.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_07.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_08.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_09.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_10.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_11.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-peds-pmc13593123/slice_12.jpg"
+   ],
+   "regions": [],
+   "imageRefs": [
+    {
+     "href": "PMC13593123.1/medi-105-e50779-s001.mp4",
+     "caption": "Scrollable Ultrasound stack (12 slices) from PMC13593123"
+    }
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC13593123",
+    "title": "Contrast-enhanced sonography in the diagnosis of Langerhans cell hyperplasia in children with isolated liver involvement: A case report and review of the literature.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13593123/",
+    "license": "CC BY 4.0",
+    "attribution": "Contrast-enhanced sonography in the diagnosis of Langerhans cell hyperplasia in children with isolated liver involvement: A case report and  (PMC13593123), CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "Multiple liver nodules",
+     "Peripheral wash-in and wash-out enhancement pattern",
+     "Non-enhancing central areas"
+    ],
+    "findingsNice": [
+     "Isolated hepatic involvement",
+     "Absence of systemic findings"
+    ],
+    "differential": [
+     {
+      "dx": "Hepatic metastasis",
+      "against": "The characteristic peripheral enhancement pattern is less typical for metastases"
+     },
+     {
+      "dx": "Hepatic abscess",
+      "against": "The enhancement pattern is more suggestive of LCH than an abscess"
+     }
+    ],
+    "nextSteps": [
+     "Liver biopsy for confirmation",
+     "Immunosuppressant therapy"
+    ],
+    "critical": {
+     "is": true,
+     "what": "The characteristic peripheral enhancement pattern is highly suggestive of LCH",
+     "call": "Confirm the diagnosis with biopsy"
+    },
+    "modelAnswer": "The patient is an 11-year-old girl with intermittent abdominal pain. Imaging reveals multiple liver nodules with a characteristic peripheral wash-in and wash-out enhancement pattern, while the centers remain non-enhancing. This pattern is highly suggestive of Langerhans cell histiocytosis, although other focal liver lesions must be considered. The differential includes hepatic metastasis and abscess, but the enhancement pattern strongly favors LCH. The next step is a liver biopsy for definitive diagnosis, followed by immunosuppressant therapy. The critical finding is the peripheral enhancement pattern, which is a key clue for LCH in the absence of systemic findings.",
+    "mainWhere": "the liver"
+   },
+   "audit26b": {
+    "model": "medgemma2:26b",
+    "date": "2026-12-05",
+    "verdict": "approve",
+    "quality": 5,
+    "reason": "The images clearly demonstrate the characteristic peripheral wash-in and wash-out enhancement pattern of multiple liver nodules in a Contrast-Enhanced Ultrasound (CEUS) study, which is highly suggestive of LCH."
+   }
+  },
+  {
+   "id": "lib-stack-abdominal-pmc13696224",
+   "status": "approved",
+   "imageReview": "ok",
+   "category": "Abdominal",
+   "subspecialty": "GI",
+   "coreSection": [
+    "GI",
+    "GU",
+    "OB_Gyn",
+    "IR_Vascular"
+   ],
+   "ankiTags": [
+    "RadAnki::Section::GI"
+   ],
+   "topic": "Aortic dissection repair",
+   "modality": "Fluoroscopy",
+   "isStack": true,
+   "stackLabel": "Fluoroscopy scrollable stack (12 slices)",
+   "mustCall": false,
+   "difficulty": 2,
+   "quality": 5,
+   "diagnosis": "True lumen collapse after FET",
+   "clinicalCue": "A 44-year-old female presented with abdominal distension, hepatic and renal dysfunction, and elevated lactate levels following a recent aortic surgery.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_01.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_02.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_03.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_04.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_05.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_06.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_07.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_08.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_09.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_10.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_11.jpg",
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/lib-stack-abdominal-pmc13696224/slice_12.jpg"
+   ],
+   "regions": [],
+   "imageRefs": [
+    {
+     "href": "PMC13696224.1/Video2.mp4",
+     "caption": "Scrollable Fluoroscopy stack (12 slices) from PMC13696224"
+    }
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC13696224",
+    "title": "Case Report: Endovascular repair for true lumen collapse after frozen elephant trunk for type A aortic dissection.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696224/",
+    "license": "CC BY 4.0",
+    "attribution": "Case Report: Endovascular repair for true lumen collapse after frozen elephant trunk for type A aortic dissection. (PMC13696224), CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "The stent graft was positioned within the false lumen",
+     "The true lumen was collapsed",
+     "A new pathway was established between the stent graft and the true lumen"
+    ],
+    "findingsNice": [
+     "Improved postoperative hemodynamics based on computational fluid dynamics analysis.",
+     "Normalization of organ function."
+    ],
+    "differential": [
+     {
+      "dx": "False lumen occlusion",
+      "against": "True lumen collapse"
+     },
+     {
+      "dx": "Aortic dissection",
+      "against": "Postoperative complication of FET"
+     }
+    ],
+    "nextSteps": [
+     "Establish a 'FET-false lumen-true lumen' pathway with an additional stent graft.",
+     "Monitor organ function and hemodynamic stability."
+    ],
+    "critical": {
+     "is": true,
+     "what": "True lumen collapse due to inadvertent FET deployment into the false lumen.",
+     "call": "Immediate endovascular repair is required to restore true lumen flow."
+    },
+    "modelAnswer": "The patient presents with visceral malperfusion following a Bentall procedure and FET implantation. The primary diagnosis is true lumen collapse due to inadvertent FET deployment into the false lumen. Key findings include the stent graft residing in the false lumen, resulting in true lumen collapse, and the subsequent establishment of a 'FET-false lumen-true lumen' pathway. Differential diagnoses include false lumen occlusion or stent graft migration. The next step is to ensure adequate flow redirection into the true lumen. This is a critical situation requiring immediate intervention to prevent further organ dysfunction.",
+    "mainWhere": "the thoracic aorta"
+   },
+   "audit26b": {
+    "model": "medgemma2:26b",
+    "date": "2026-12-05",
+    "verdict": "approve",
+    "quality": 5,
+    "reason": "The images clearly demonstrate the stent graft positioned within the false lumen with collapse of the true lumen and the creation of a new pathway, matching the diagnosis and findings perfectly."
+   }
+  },
+  {
+   "id": "lib-pmc12558207",
+   "v": 1,
+   "status": "approved",
+   "category": "Neuro",
+   "coreSection": "Neuro",
+   "subspecialty": "Neuro",
+   "topic": "vertebral artery dissection",
+   "modality": "CT",
+   "mustCall": true,
+   "difficulty": 2,
+   "quality": 5.0,
+   "diagnosis": "Left vertebral artery V3 segment dissection",
+   "clinicalCue": "A 30-year-old male presents with transient episodic weakness in the right limbs lasting 30 minutes. He was admitted shortly after the onset of these symptoms.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12558207/medi-104-e45581-g001_clean.jpg"
+   ],
+   "s3Images": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12558207.1/medi-104-e45581-g001.jpg"
+   ],
+   "regions": [],
+   "imageRefs": [
+    {
+     "fig": 1,
+     "file": "medi-104-e45581-g001.jpg",
+     "caption": "On January 24, 2019, non-contrast CT images of the patient."
+    }
+   ],
+   "imageReview": "ok",
+   "ankiTags": [
+    "vertebral artery dissection",
+    "posterior circulation stroke",
+    "cervical vasculature"
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC12558207",
+    "title": "Intravenous thrombolysis for acute ischemic stroke due to vertebral artery dissection: A case report",
+    "journal": "Medicine",
+    "year": "2025",
+    "license": "CC BY 4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12558207/",
+    "attribution": "Intravenous thrombolysis for acute ischemic stroke due to vertebral artery dissection: A case report. Medicine 2025. PMC12558207. Licensed CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "Hyperdense intramural hematoma within the V3 segment of the left vertebral artery",
+     "Narrowing of the arterial lumen with eccentric wall thickening"
+    ],
+    "findingsNice": [
+     "Absence of significant intracranial hemorrhage on non-contrast CT",
+     "Evidence of early ischemic changes in the posterior circulation territory"
+    ],
+    "differential": [
+     {
+      "dx": "Vertebral artery occlusion",
+      "against": "Presence of an intramural hematoma rather than complete absence of flow"
+     },
+     {
+      "dx": "Arterial embolism",
+      "against": "The focal wall thickening and hyperdense crescent are characteristic of dissection rather than an embolus"
+     }
+    ],
+    "nextSteps": [
+     "CTA or MRA of the neck and head to evaluate the extent of the dissection",
+     "Neurological consultation for potential thrombolytic therapy",
+     "Monitoring for posterior circulation stroke progression"
+    ],
+    "critical": {
+     "is": false,
+     "what": "The patient's symptoms are transient and the CT is negative for hemorrhage, but the dissection is a high-risk cause of stroke.",
+     "call": "Identify the dissection on CTA/MRA to guide thrombolytic therapy."
+    },
+    "modelAnswer": "This is a 30-year-old male presenting with transient right-sided weakness. The non-contrast CT is unremarkable for acute hemorrhage. However, the clinical suspicion for a posterior circulation event is high. On CTA, we would expect to see a hyperdense intramural hematoma within the V3 segment of the left vertebral artery, causing eccentric narrowing of the lumen. This is diagnostic of a left vertebral artery V3 segment dissection. The differential includes arterial occlusion or embolism, but the wall thickening is classic for dissection. Given the patient's presentation and the risk of stroke, the next steps include urgent CTA/MRA to define the extent of the dissection and immediate neurological consultation to determine if intravenous thrombolysis is appropriate, as VAD is not an absolute contraindication in the acute setting.",
+    "mainWhere": "the cervical spine and posterior circulation"
+   },
+   "reviewed": {
+    "by": "expand_library (ollama:medgemma2:26b)",
+    "at": "2026-12-06",
+    "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+   }
+  },
+  {
+   "id": "lib-pmc12097288",
+   "v": 1,
+   "status": "approved",
+   "category": "Nuclear",
+   "coreSection": "Nucs",
+   "subspecialty": "Nuclear Medicine",
+   "topic": "thyroid cancer",
+   "modality": "Nuclear",
+   "mustCall": false,
+   "difficulty": 2,
+   "quality": 4.0,
+   "diagnosis": "Hepatic cyst and arteriovenous malformation",
+   "clinicalCue": "A 51-year-old female presents for follow-up imaging after a recent surgical procedure and subsequent therapy. She has a history of a previously identified neck mass and elevated serum markers.",
+   "images": [
+    "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/PMC12097288/cureus-0017-00000082789-i04_clean.jpg"
+   ],
+   "s3Images": [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12097288.1/cureus-0017-00000082789-i04.jpg"
+   ],
+   "regions": [],
+   "imageRefs": [
+    {
+     "fig": 4,
+     "file": "cureus-0017-00000082789-i04.jpg",
+     "caption": "Diagnostic whole-body RAI SPECT/CT scan (second RAI dose). Diagnostic whole-body RAI SPECT/CT scan done six months after the second RAI dose does not currently show RAI uptake within the hepatic segment VII in SPECT, fused, and MIP images (B, C, and D, respectively). RAI, radioactive iodine; SPECT/CT, single photon emission computed tomography/computed tomography; MIP, maximum intensity projection"
+    }
+   ],
+   "imageReview": "ok",
+   "ankiTags": [
+    "RAI scan",
+    "liver",
+    "thyroid cancer"
+   ],
+   "source": {
+    "db": "PMC (via Europe PMC)",
+    "pmcid": "PMC12097288",
+    "title": "Hepatic Cyst Radioiodine Uptake on Whole-Body Scan in Differentiated Thyroid Cancer: Implications for Lesion Characterization and Misdiagnosis Avoidance",
+    "journal": "Cureus",
+    "year": "2025",
+    "license": "CC BY 4.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097288/",
+    "attribution": "Hepatic Cyst Radioiodine Uptake on Whole-Body Scan in Differentiated Thyroid Cancer: Implications for Lesion Characterization and Misdiagnosis Avoidance. Cureus 2025. PMC12097288. Licensed CC BY 4.0."
+   },
+   "key": {
+    "findingsMust": [
+     "Focal increased radiotracer uptake within hepatic segment VII on SPECT and MIP images",
+     "Lack of corresponding focal density or mass effect on non-contrast CT"
+    ],
+    "findingsNice": [
+     "Diffuse, minimal background activity throughout the remainder of the liver",
+     "Absence of uptake in the previously identified left level VI lymph node"
+    ],
+    "differential": [
+     {
+      "dx": "Metastatic differentiated thyroid cancer",
+      "against": "Lack of corresponding mass on CT and resolution of uptake on follow-up scan"
+     },
+     {
+      "dx": "Hepatic abscess",
+      "against": "Absence of systemic symptoms or inflammatory changes on CT"
+     },
+     {
+      "dx": "Biliary tract dilatation",
+      "against": "No evidence of ductal prominence on CT"
+     }
+    ],
+    "nextSteps": [
+     "Abdominal MRI with contrast to characterize the hepatic lesions",
+     "Follow-up whole-body RAI scan in six months to assess for persistence",
+     "Correlation with serum thyroglobulin levels"
+    ],
+    "critical": {
+     "is": false,
+     "what": "The focal uptake in the liver is a benign mimic of metastasis.",
+     "call": "MRI of the abdomen"
+    },
+    "modelAnswer": "The patient is a 51-year-old female with a history of a neck mass and elevated serum markers. The whole-body RAI SPECT/CT demonstrates a focal area of increased radiotracer uptake in hepatic segment VII. This finding is concerning for metastatic disease given the patient's history; however, there is no corresponding focal lesion on the non-contrast CT. The differential includes metastatic differentiated thyroid cancer, hepatic abscess, or benign vascular malformations. Given the atypical presentation, the exact diagnosis is a hepatic cyst and a hepatic arteriovenous malformation (HAVM). This is confirmed by subsequent abdominal MRI. The uptake resolved on a follow-up scan six months later. The next step is to perform an abdominal MRI to characterize the liver lesions and correlate with the patient's clinical status.",
+    "mainWhere": "the liver"
+   },
+   "reviewed": {
+    "by": "expand_library (ollama:medgemma2:26b)",
+    "at": "2026-12-06",
+    "what": "automated Europe PMC harvest, S3 fetch, visual QC, Show-Me region, key authoring & oral_sim validation"
+   }
+  },
+  {
+   "id": "v8-pmc11543889",
+   "category": "Abdominal",
+   "diagnosis": "Appendiceal stump abscess",
+   "status": "rejected",
+   "reason": "Sepia photo-quality image.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc3711730",
+   "category": "Abdominal",
+   "diagnosis": "Acute mesenteric ischemia",
+   "status": "rejected",
+   "reason": "Coronal MIP doesn't clearly show the embolus.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc5758227",
+   "category": "Abdominal",
+   "diagnosis": "Bosniak category II renal cyst",
+   "status": "rejected",
+   "reason": "Bosniak II plus a pathology slide: low value.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc8454230",
+   "category": "Abdominal",
+   "diagnosis": "Focal nodular hyperplasia",
+   "status": "rejected",
+   "reason": "Six panels with arrowheads and MRE.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc10788688",
+   "category": "Abdominal",
+   "diagnosis": "Hepatic hemangioma",
+   "status": "rejected",
+   "reason": "Arrows on all panels.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc9118862",
+   "category": "Breast",
+   "diagnosis": "Spiculated mass",
+   "status": "rejected",
+   "reason": "Six tiny panels including PET; unreadable.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc11926939",
+   "category": "Breast",
+   "diagnosis": "Breast hamartoma with associated invasive ductal carcinoma",
+   "status": "rejected",
+   "reason": "Complex annotated composite (hamartoma plus cancer).",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12774454",
+   "category": "Breast",
+   "diagnosis": "Fibrous breast hamartoma",
+   "status": "rejected",
+   "reason": "Ultrasound with asterisk, arrowheads and circle; not a classic hamartoma image.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc8811439",
+   "category": "Breast",
+   "diagnosis": "Pituitary tumor",
+   "status": "rejected",
+   "reason": "Wrong section: pituitary MRI.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12699083",
+   "category": "Breast",
+   "diagnosis": "Focal asymmetric density",
+   "status": "rejected",
+   "reason": "Low-quality focal asymmetry with arrows.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc7592406",
+   "category": "Breast",
+   "diagnosis": "Intraductal papilloma",
+   "status": "rejected",
+   "reason": "Negative mammogram plus annotated MRI.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc9849870",
+   "category": "Cardiothoracic",
+   "diagnosis": "Mediastinal mature cystic teratoma",
+   "status": "rejected",
+   "reason": "Photo of a film sheet.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc8633517",
+   "category": "Cardiothoracic",
+   "diagnosis": "Pulmonary sarcoidosis",
+   "status": "rejected",
+   "reason": "Tiny Octreoscan composite.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc7647840",
+   "category": "Cardiothoracic",
+   "diagnosis": "Hypertrophic cardiomyopathy and pericarditis",
+   "status": "rejected",
+   "reason": "Arrows; mixed HCM plus pericarditis.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc6062763",
+   "category": "Cardiothoracic",
+   "diagnosis": "Left ventricular hypertrophy",
+   "status": "rejected",
+   "reason": "Poor-quality echo still.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12790878",
+   "category": "Cardiothoracic",
+   "diagnosis": "Acute myocarditis",
+   "status": "rejected",
+   "reason": "T2 map with ROI measurement text.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc9745285",
+   "category": "Cardiothoracic",
+   "diagnosis": "Myocardial injury",
+   "status": "rejected",
+   "reason": "Multi-panel parametric maps; faint findings.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-mpx1755",
+   "category": "Cardiothoracic",
+   "diagnosis": "Calcified pericardium",
+   "status": "rejected",
+   "reason": "Pericardial calcification not visible at this size; lateral view missing.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12236118",
+   "category": "MSK",
+   "diagnosis": "Avascular necrosis of the femoral heads",
+   "status": "rejected",
+   "reason": "STIR arrows point at the trochanteric region; AVN not convincingly shown.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc8930376",
+   "category": "MSK",
+   "diagnosis": "Giant cell tumor of the distal radius",
+   "status": "rejected",
+   "reason": "Post-treatment (bone cement) recurrence.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc9983387",
+   "category": "MSK",
+   "diagnosis": "Giant cell tumor of talus",
+   "status": "rejected",
+   "reason": "Low-quality MRI with arrows.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc10866038",
+   "category": "MSK",
+   "diagnosis": "Normal talus morphology",
+   "status": "rejected",
+   "reason": "Normal radiograph.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc3616933",
+   "category": "MSK",
+   "diagnosis": "Talar declination angle",
+   "status": "rejected",
+   "reason": "Measurement diagram (talar declination angle), not a diagnosis.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc6555104",
+   "category": "MSK",
+   "diagnosis": "Charcot neuroarthropathy",
+   "status": "rejected",
+   "reason": "Epidural injection radiculograms: wrong topic.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-mpx1215",
+   "category": "MSK",
+   "diagnosis": "Calcium pyrophosphate dihydrate (CPPD) crystal deposition disease",
+   "status": "rejected",
+   "reason": "Circle annotation; CPPD not visible (caption describes joint narrowing).",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12413269",
+   "category": "MSK",
+   "diagnosis": "Bucket handle meniscal tear",
+   "status": "rejected",
+   "reason": "Annotated composite of a post-repair knee.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-mpx2663",
+   "category": "MSK",
+   "diagnosis": "Occult non-displaced fracture of the right scaphoid bone",
+   "status": "rejected",
+   "reason": "No MRI available on MedPix/Open-i (per Jace override rule)",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc10944334",
+   "category": "Neuro",
+   "diagnosis": "Acute subdural hematoma",
+   "status": "rejected",
+   "reason": "Subtle tentorial SDH with a dense artifact; weak teaching image.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc4727608",
+   "category": "Neuro",
+   "diagnosis": "Hyperdense middle cerebral artery dot sign",
+   "status": "rejected",
+   "reason": "Post-thrombolysis follow-up, 4 panels with arrows; dot sign 'less prominent'.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-mpx1719",
+   "category": "Neuro",
+   "diagnosis": "Colloid cyst of the third ventricle and an incidental pineal region cyst",
+   "status": "rejected",
+   "reason": "Labeled normal-anatomy figure (max, EAC, sigmoid sinus); the colloid cyst isn't shown.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc6666943",
+   "category": "Neuro",
+   "diagnosis": "Vestibular schwannoma and glomus jugulare tumor",
+   "status": "rejected",
+   "reason": "Two diagnoses with arrows on the lesions.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12515503",
+   "category": "Neuro",
+   "diagnosis": "Pituitary macroadenoma",
+   "status": "rejected",
+   "reason": "Duplicate pituitary macroadenoma; arrows on the lesion.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12127502",
+   "category": "Neuro",
+   "diagnosis": "Asymmetric FLAIR hyperintensity in the left temporal lobe",
+   "status": "rejected",
+   "reason": "Nonspecific FLAIR asymmetry with a red arrow; no diagnosis.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc10973824",
+   "category": "Neuro",
+   "diagnosis": "Herpes simplex encephalitis",
+   "status": "rejected",
+   "reason": "12-panel review figure with arrows and a circle.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc11449730",
+   "category": "Neuro",
+   "diagnosis": "Posterior reversible encephalopathy syndrome (PRES)",
+   "status": "rejected",
+   "reason": "12 tiny panels; unreadable at this size.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12017295",
+   "category": "Nuclear",
+   "diagnosis": "Choledocholithiasis",
+   "status": "rejected",
+   "reason": "Wrong section: ultrasound (CBD stone), with a red circle and calipers.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc7756244",
+   "category": "Nuclear",
+   "diagnosis": "Gallbladder visualization",
+   "status": "rejected",
+   "reason": "Incidental gallbladder on a cardiac MIBI projection: not a teaching diagnosis.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc11132349",
+   "category": "Nuclear",
+   "diagnosis": "Pulmonary tumor thrombotic microangiopathy",
+   "status": "rejected",
+   "reason": "Wrong section (CT) and a rare diagnosis (PTTM); annotated panel.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc8451714",
+   "category": "Nuclear",
+   "diagnosis": "Deep vein thrombosis and superficial venous thrombosis",
+   "status": "rejected",
+   "reason": "Wrong section: ultrasound DVT.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc7053690",
+   "category": "Nuclear",
+   "diagnosis": "Negative sestamibi scan",
+   "status": "rejected",
+   "reason": "Normal (negative) sestamibi study.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc9743262",
+   "category": "Nuclear",
+   "diagnosis": "Diffuse cerebral edema",
+   "status": "rejected",
+   "reason": "Wrong section: CT cerebral edema, with arrows.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc4466332",
+   "category": "Nuclear",
+   "diagnosis": "Malignant lymphoma",
+   "status": "rejected",
+   "reason": "Odd figure (arms raised, retropharyngeal/intramuscular uptake), red arrows; not a clear lymphoma teaching image.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc9986376",
+   "category": "Nuclear",
+   "diagnosis": "Left adrenal incidentaloma",
+   "status": "rejected",
+   "reason": "Wrong section: CT adrenal incidentaloma, annotated multi-panel.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc9369916",
+   "category": "Nuclear",
+   "diagnosis": "MIBG-negative pheochromocytoma",
+   "status": "rejected",
+   "reason": "Negative MIBG study: nothing to find.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc6685091",
+   "category": "Nuclear",
+   "diagnosis": "Pulmonary embolism and a soft tissue mass in the right middle lobe",
+   "status": "rejected",
+   "reason": "Wrong section: CT pulmonary embolism, with arrows.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12098358",
+   "category": "Nuclear",
+   "diagnosis": "Adrenal gland splenosis",
+   "status": "rejected",
+   "reason": "Wrong section: CT adrenal splenosis (rare).",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc5690428",
+   "category": "Nuclear",
+   "diagnosis": "Toxic adenoma",
+   "status": "rejected",
+   "reason": "'Toxic adenoma' is written on the image; zoomed, low quality.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc7911775",
+   "category": "Nuclear",
+   "diagnosis": "Thyroid nodule",
+   "status": "rejected",
+   "reason": "Photo of an ultrasound screen; wrong section.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12047603",
+   "category": "Peds",
+   "diagnosis": "Midgut volvulus",
+   "status": "rejected",
+   "reason": "Unconvincing grayscale whirlpool.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc12665150",
+   "category": "Peds",
+   "diagnosis": "Large complex renal mass",
+   "status": "rejected",
+   "reason": "Arrows and measurement boxes; uncertain diagnosis.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc11925195",
+   "category": "Peds",
+   "diagnosis": "Secondary ovarian germ cell tumor",
+   "status": "rejected",
+   "reason": "Arrows; rare secondary germ cell tumor.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc4510255",
+   "category": "Peds",
+   "diagnosis": "Congenital pulmonary airway malformation",
+   "status": "rejected",
+   "reason": "The arrow points to a vein; CPAM is subtle.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc11586161",
+   "category": "Peds",
+   "diagnosis": "Extralobar pulmonary sequestration",
+   "status": "rejected",
+   "reason": "No feeding vessel shown; arrows.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc11602264",
+   "category": "Peds",
+   "diagnosis": "Pulmonary sequestration",
+   "status": "rejected",
+   "reason": "Many arrows and a chest tube.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc3485908",
+   "category": "Peds",
+   "diagnosis": "Pulmonary sequestration",
+   "status": "rejected",
+   "reason": "Post-embolization (regressed) sequestration.",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc7343929",
+   "category": "Peds",
+   "diagnosis": "Posterior urethral valves",
+   "status": "rejected",
+   "reason": "Measurements on the image and Elsevier copyright text (not reusable).",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc6697460",
+   "category": "Cardiothoracic",
+   "diagnosis": "Mediastinal mature cystic teratoma",
+   "status": "rejected",
+   "reason": "Rejected by Jace in v8-final-decisions-2026-12-14.json",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc3579994",
+   "category": "Cardiothoracic",
+   "diagnosis": "Fibrotic NSIP (not IPF)",
+   "status": "rejected",
+   "reason": "Rejected by Jace in v8-final-decisions-2026-12-14.json",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc11497265",
+   "category": "Nuclear",
+   "diagnosis": "Ectopic mediastinal parathyroid adenoma",
+   "status": "rejected",
+   "reason": "Rejected by Jace in v8-final-decisions-2026-12-14.json",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc10606069",
+   "category": "Nuclear",
+   "diagnosis": "Ileocecal lymphoma with psoas and retroperitoneal involvement (FDG-avid)",
+   "status": "rejected",
+   "reason": "Rejected by Jace in v8-final-decisions-2026-12-14.json",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc10005986",
+   "category": "Abdominal",
+   "diagnosis": "Acute appendicitis",
+   "status": "rejected",
+   "reason": "Rejected by Jace in v8-final-decisions-2026-12-14.json",
+   "at": "2026-12-14"
+  },
+  {
+   "id": "v8-pmc3945237",
+   "category": "MSK",
+   "diagnosis": "Bilateral femoral head avascular necrosis",
+   "status": "rejected",
+   "reason": "Dropped by Jace (2009 publisher copyright, no CC tag for public radanki_rules repo)",
+   "at": "2026-12-14"
+  }
+ ]
+}
