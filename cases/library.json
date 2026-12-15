@@ -1,6 +1,6 @@
 {
-  "version": "8",
-  "updated": "2026-12-14",
+  "version": 9,
+  "updated": "2026-12-15",
   "auditedBy": "Claude v8 screen + Jace final approval (2026-12-14) + Antigravity fairness & CASE_PIPELINE §4 validation",
   "license": "Open-access (CC BY / CC BY-NC / CC BY-NC-ND; see per-case source.license)",
   "cases": [
@@ -41,7 +41,7 @@
         "year": "2025",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12701542/",
-        "attribution": "Beyond the Headache: A Subtle Horner's Syndrome Revealing Carotid Artery Dissection. Cureus 2025. PMC12701542. Licensed CC BY 4.0."
+        "attribution": "Sankar S et al. Beyond the Headache: A Subtle Horner's Syndrome Revealing Carotid Artery Dissection. Cureus 2025. PMC12701542. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -164,7 +164,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020767/",
-        "attribution": "From Benign Symptoms to Subarachnoid Hemorrhage: A Pediatric Case. Cureus 2026. PMC13020767. Licensed CC BY 4.0."
+        "attribution": "Omran HH et al. From Benign Symptoms to Subarachnoid Hemorrhage: A Pediatric Case. Cureus 2026. PMC13020767. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -296,7 +296,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13554846/",
-        "attribution": "Pulmonary Embolism as the Initial Presentation of Klippel-Trenaunay Syndrome. JACC: Case Reports 2026. PMC13554846. Licensed CC BY 4.0."
+        "attribution": "Pulmonary Embolism as the Initial Presentation of Klippel-Trénaunay Syndrome. JACC. Case reports 2026. PMC13554846. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -430,7 +430,7 @@
         "year": "2023",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10323720/",
-        "attribution": "Tension pneumothorax caused by the ruptured hydatid cyst of the lung. Clinical Case Reports 2023. PMC10323720. Licensed CC BY 4.0."
+        "attribution": "Rezaei R et al. Tension pneumothorax caused by the ruptured hydatid cyst of the lung. Clinical case reports 2023. PMC10323720. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -552,7 +552,7 @@
         "year": "2024",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11135384/",
-        "attribution": "Contralateral Tension Pneumothorax in One-Lung Ventilation: A Case Report and Systematic Review. Cureus 2024. PMC11135384. Licensed CC BY 4.0."
+        "attribution": "Chang AH et al. Contralateral Tension Pneumothorax in One-Lung Ventilation: A Case Report and Systematic Review. Cureus 2024. PMC11135384. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -665,7 +665,7 @@
         "year": "2023",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9844958/",
-        "attribution": "Emphysematous cholecystitis in a patient with porcelain gallbladder. Journal of Surgical Case Reports 2023. PMC9844958. Licensed CC BY 4.0."
+        "attribution": "Vera V et al. Emphysematous cholecystitis in a patient with porcelain gallbladder. Journal of surgical case reports 2023. PMC9844958. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -786,7 +786,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731748/",
-        "attribution": "Successful nonoperative management of AAST grade IV splenic injury with splenic vein thrombosis without angioembolization: a case report. Journal of Surgical Case Reports 2026. PMC13731748. Licensed CC BY 4.0."
+        "attribution": "Ramanujam R et al. Successful nonoperative management of AAST grade IV splenic injury with splenic vein thrombosis without angioembolizati…. Journal of surgical case reports 2026. PMC13731748. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -910,7 +910,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13524710/",
-        "attribution": "Hemorrhagic hepatocellular carcinoma managed with urgent transarterial particle embolization: A case report. Radiology Case Reports 2026. PMC13524710. Licensed CC BY 4.0."
+        "attribution": "Agwuncha O et al. Hemorrhagic hepatocellular carcinoma managed with urgent transarterial particle embolization: A case report. Radiology case reports 2026. PMC13524710. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1030,7 +1030,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13712508/",
-        "attribution": "Intra-articular osteoid osteoma of the talar neck initially managed as early avascular necrosis: a case report. Journal of Surgical Case Reports 2026. PMC13712508. Licensed CC BY 4.0."
+        "attribution": "Evoniuk C et al. Intra-articular osteoid osteoma of the talar neck initially managed as early avascular necrosis: a case report. Journal of surgical case reports 2026. PMC13712508. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1158,7 +1158,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256405/",
-        "attribution": "Transphyseal Proximal Humeral Aneurysmal Bone Cyst with Pathologic Fracture in a Child: A Case Report. Diagnostics 2026. PMC13256405. Licensed CC BY 4.0."
+        "attribution": "Li T et al. Transphyseal Proximal Humeral Aneurysmal Bone Cyst with Pathologic Fracture in a Child: A Case Report. Diagnostics (Basel, Switzerland) 2026. PMC13256405. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1277,7 +1277,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13605271/",
-        "attribution": "High-Grade Chondrosarcoma Involving the Xiphoid Process and Lower Sternum: A Case Report. Current Oncology 2026. PMC13605271. Licensed CC BY 4.0."
+        "attribution": "Rallis T et al. High-Grade Chondrosarcoma Involving the Xiphoid Process and Lower Sternum-The Continuing Role of Extended Open Chest Wa…. Current oncology (Toronto, Ont.) 2026. PMC13605271. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1392,7 +1392,7 @@
         "year": "2023",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10662819/",
-        "attribution": "Comminuted lunate fracture combined with distal radius fracture and scaphoid fracture: A case report. Medicine 2023. PMC10662819. Licensed CC BY 4.0."
+        "attribution": "Li J et al. Comminuted lunate fracture combined with distal radius fracture and scaphoid fracture: A case report. Medicine 2023. PMC10662819. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1520,7 +1520,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13691196/",
-        "attribution": "Chronic constipation in a 9-year-old male: a case of Hirschsprung disease with complex transition zone pathology. The Pan African Medical Journal 2026. PMC13691196. Licensed CC BY 4.0."
+        "attribution": "Kataria G et al. Chronic constipation in a 9-year-old male: a case of Hirschsprung disease with complex transition zone pathology. The Pan African medical journal 2026. PMC13691196. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1639,7 +1639,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13453439/",
-        "attribution": "Educational Case: Medulloblastoma. Academic Pathology 2026. PMC13453439. Licensed CC BY 4.0."
+        "attribution": "Bittner C et al. Educational Case: Medulloblastoma. Academic pathology 2026. PMC13453439. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1758,7 +1758,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13773657/",
-        "attribution": "Ductal Carcinoma In Situ in a Complex Fibroadenoma. Journal of Medical Cases 2026. PMC13773657. Licensed CC BY 4.0."
+        "attribution": "Mitrousias A et al. Ductal Carcinoma &lt;i&gt;In Situ&lt;/i&gt; in a Complex Fibroadenoma. Journal of medical cases 2026. PMC13773657. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1879,7 +1879,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13492249/",
-        "attribution": "Malignant Phyllodes Tumor of the Breast With Multiple Heterologous Sarcomatous Differentiations and Focal Rhabdoid-Like Features: A Case Report. Cureus 2026. PMC13492249. Licensed CC BY 4.0."
+        "attribution": "El Hadi Y et al. Malignant Phyllodes Tumor of the Breast With Multiple Heterologous Sarcomatous Differentiations and Focal Rhabdoid-Like…. Cureus 2026. PMC13492249. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -1993,7 +1993,7 @@
         "year": "2025",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12814991/",
-        "attribution": "Antipsychotic-Associated Galactorrhea May Mask Diffuse Ductal Carcinoma in Situ: A Diagnostic Challenge. Cureus 2025. PMC12814991. Licensed CC BY 4.0."
+        "attribution": "Engele I et al. Antipsychotic-Associated Galactorrhea May Mask Diffuse Ductal Carcinoma in Situ: A Diagnostic Challenge. Cureus 2025. PMC12814991. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -2124,7 +2124,7 @@
         "year": "2024",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11381083/",
-        "attribution": "Breast Hamartoma With Synchronous Contralateral Breast Cancer: A Case Report. Cureus 2024. PMC11381083. Licensed CC BY 4.0."
+        "attribution": "El Yousfi Z et al. Breast Hamartoma With Synchronous Contralateral Breast Cancer: A Case Report. Cureus 2024. PMC11381083. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -2246,7 +2246,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13572210/",
-        "attribution": "Combining Pembrolizumab and Ofatumumab in Triple-Negative Breast Cancer and Multiple Sclerosis: A Case Report. Surgical Case Reports 2026. PMC13572210. Licensed CC BY 4.0."
+        "attribution": "Iriyama H et al. Combining Pembrolizumab and Ofatumumab in Triple-Negative Breast Cancer and Multiple Sclerosis: A Case Report. Surgical case reports 2026. PMC13572210. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -2393,7 +2393,7 @@
         "year": "2023",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10077980/",
-        "attribution": "MRI Features of Primary Breast Lymphoma in Patient with Breast Carcinoma for Differential Diagnosis. Journal of the Belgian Society of Radiology 2023. PMC10077980. Licensed CC BY 4.0."
+        "attribution": "Lee S et al. MRI Features of Primary Breast Lymphoma in Patient with Breast Carcinoma for Differential Diagnosis. Journal of the Belgian Society of Radiology 2023. PMC10077980. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -2519,7 +2519,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13134905/",
-        "attribution": "Consideration of Radioactive Iodine Therapy in a Graves' Disease Patient with Secondary Psychosis: A Case Report. World Journal of Nuclear Medicine 2026. PMC13134905. Licensed CC BY 4.0."
+        "attribution": "Sultan VU et al. Consideration of Radioactive Iodine Therapy in a Graves' Disease Patient with Secondary Psychosis: A Case Report. World journal of nuclear medicine 2026. PMC13134905. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -2636,7 +2636,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13134909/",
-        "attribution": "Complex Regional Pain Syndrome Triggered by Snake Bite: Diagnostic Utility of Triple-Phase SPECT-CT Bone Scan: Case Report. World Journal of Nuclear Medicine 2026. PMC13134909. Licensed CC BY 4.0."
+        "attribution": "Ragab O et al. Complex Regional Pain Syndrome Triggered by Snake Bite: Diagnostic Utility of Triple-Phase Single-Photon Emission Compu…. World journal of nuclear medicine 2026. PMC13134909. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -2759,7 +2759,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13822954/",
-        "attribution": "Three in One: Pneumopericardium, Pneumomediastinum, and Pneumothorax in an X-ray. Cureus 2026. PMC13822954. Licensed CC BY 4.0."
+        "attribution": "Lambert G et al. Three in One: Pneumopericardium, Pneumomediastinum, and Pneumothorax in an X-ray. Cureus 2026. PMC13822954. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -2868,7 +2868,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13074103/",
-        "attribution": "Management of Aneurysmal Subarachnoid Hemorrhage During Pregnancy with a Devastating Clinical Course: A Case Report. Journal of clinical medicine 2026. PMC13074103. Licensed CC BY 4.0."
+        "attribution": "Kim YS et al. Management of Aneurysmal Subarachnoid Hemorrhage During Pregnancy with a Devastating Clinical Course: A Case Report. Journal of clinical medicine 2026. PMC13074103. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -2970,7 +2970,7 @@
         "year": "2025",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12270514/",
-        "attribution": "Recurrent Idiopathic Cerebral Venous Thrombosis. Cureus 2025. PMC12270514. Licensed CC BY 4.0."
+        "attribution": "Tebaldi M et al. Recurrent Idiopathic Cerebral Venous Thrombosis. Cureus 2025. PMC12270514. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3076,7 +3076,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13692439/",
-        "attribution": "Recurrent Lelliottia amnigena Septic Arthritis in an Immunocompetent Child. Cureus 2026. PMC13692439. Licensed CC BY 4.0."
+        "attribution": "Kooistra J et al. Recurrent Lelliottia amnigena Septic Arthritis in an Immunocompetent Child. Cureus 2026. PMC13692439. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3183,7 +3183,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13750450/",
-        "attribution": "Acute small-bowel obstruction caused by coiling of a ventriculoperitoneal shunt catheter: a case report. Journal of surgical case reports 2026. PMC13750450. Licensed CC BY 4.0."
+        "attribution": "Alsanjak TH et al. Acute small-bowel obstruction caused by coiling of a ventriculoperitoneal shunt catheter: a case report. Journal of surgical case reports 2026. PMC13750450. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3278,7 +3278,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12935390/",
-        "attribution": "Point-of-Care Ultrasound Diagnosis of Emphysematous Cholecystitis. Cureus 2026. PMC12935390. Licensed CC BY 4.0."
+        "attribution": "Kons HL et al. Point-of-Care Ultrasound Diagnosis of Emphysematous Cholecystitis. Cureus 2026. PMC12935390. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3397,7 +3397,7 @@
         "year": "2024",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10883781/",
-        "attribution": "Managing silent threats: Unveiling gangrenous complication in acute emphysematous cholecystitis. Radiology case reports 2024. PMC10883781. Licensed CC BY 4.0."
+        "attribution": "Asgari Mehr M. Managing silent threats: Unveiling gangrenous complication in acute emphysematous cholecystitis. Radiology case reports 2024. PMC10883781. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3494,7 +3494,7 @@
         "year": "2020",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7158607/",
-        "attribution": "Anesthetic Management of Laparoscopic Pyloromyotomy for Pyloric Stenosis in a Neonate with Hereditary Spherocytosis. Cureus 2020. PMC7158607. Licensed CC BY 4.0."
+        "attribution": "Kamath AS et al. Anesthetic Management of Laparoscopic Pyloromyotomy for Pyloric Stenosis in a Neonate with Hereditary Spherocytosis. Cureus 2020. PMC7158607. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3621,7 +3621,7 @@
         "year": "2025",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12483060/",
-        "attribution": "Delayed Diagnosis of Hirschsprung Disease in an 18-Year-Old Male Patient With Fecaloma and Colonic Perforation: A Case Report. Cureus 2025. PMC12483060. Licensed CC BY 4.0."
+        "attribution": "Martínez Gómez AY et al. Delayed Diagnosis of Hirschsprung Disease in an 18-Year-Old Male Patient With Fecaloma and Colonic Perforation: A Case…. Cureus 2025. PMC12483060. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3736,7 +3736,7 @@
         "year": "2020",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7714618/",
-        "attribution": "Image of the Month: Decision-Making in Surgery for Late Onset Hirschsprung Disease. European journal of pediatric surgery reports 2020. PMC7714618. Licensed CC BY 4.0."
+        "attribution": "Apte A et al. Image of the Month: Decision-Making in Surgery for Late Onset Hirschsprung Disease. European journal of pediatric surgery reports 2020. PMC7714618. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3852,7 +3852,7 @@
         "title": "Sigmoid intussusception from submucosal lipoma in an adolescent.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13213598/",
         "license": "CC BY 4.0",
-        "attribution": "Sigmoid intussusception from submucosal lipoma in an adolescent. (PMC13213598), CC BY 4.0."
+        "attribution": "Chishti SSA et al. Sigmoid intussusception from submucosal lipoma in an adolescent. Journal of surgical case reports 2026. PMC13213598. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -3964,7 +3964,7 @@
         "title": "Catastrophic Acute Aortic Dissection in a Young Healthy Patient.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478492/",
         "license": "CC BY 4.0",
-        "attribution": "Catastrophic Acute Aortic Dissection in a Young Healthy Patient. (PMC12478492), CC BY 4.0."
+        "attribution": "Abdallah Omar M et al. Catastrophic Acute Aortic Dissection in a Young Healthy Patient. JACC. Case reports 2025. PMC12478492. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4065,7 +4065,7 @@
         "title": "Capillary telangiectatic osteosarcoma misdiagnosed as aneurysmal bone cyst in a 12-year-old girl: A case report.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11995106/",
         "license": "CC BY 4.0",
-        "attribution": "Capillary telangiectatic osteosarcoma misdiagnosed as aneurysmal bone cyst in a 12-year-old girl: A case report. (PMC11995106), CC BY 4.0."
+        "attribution": "Luo X et al. Capillary telangiectatic osteosarcoma misdiagnosed as aneurysmal bone cyst in a 12-year-old girl: A case report. International journal of surgery case reports 2025. PMC11995106. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4166,7 +4166,7 @@
         "title": "Bilateral blindness from optic chiasm metastasis as the initial presentation of stage 4 neuroblastoma: A case report.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12991780/",
         "license": "CC BY 4.0",
-        "attribution": "Bilateral blindness from optic chiasm metastasis as the initial presentation of stage 4 neuroblastoma: A case report. (PMC12991780), CC BY 4.0."
+        "attribution": "Amer H et al. Bilateral blindness from optic chiasm metastasis as the initial presentation of stage 4 neuroblastoma: A case report. Medicine 2026. PMC12991780. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4254,7 +4254,7 @@
         "title": "Case Report: Late-Presenting Congenital Diaphragmatic Hernia With Tension Gastrothorax.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8081028/",
         "license": "CC BY 4.0",
-        "attribution": "Case Report: Late-Presenting Congenital Diaphragmatic Hernia With Tension Gastrothorax. (PMC8081028), CC BY 4.0."
+        "attribution": "Anekar AA et al. Case Report: Late-Presenting Congenital Diaphragmatic Hernia With Tension Gastrothorax. Frontiers in pediatrics 2021. PMC8081028. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4344,7 +4344,7 @@
         "title": "Surgical management of cecal volvulus using endoscopic reduction as a bridge to elective laparoscopic surgery: a three-case series",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13722120/",
         "license": "CC BY 4.0",
-        "attribution": "Surgical management of cecal volvulus using endoscopic reduction as a bridge to elective laparoscopic surgery: a three-case series (PMC13722120, CC BY 4.0)"
+        "attribution": "Suzuki K et al. Surgical management of cecal volvulus using endoscopic reduction as a bridge to elective laparoscopic surgery: a three-…. Journal of surgical case reports 2026. PMC13722120. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4431,7 +4431,7 @@
         "title": "A Case of Cecal Volvulus Successfully Managed With Transnasal Ileus Tube Decompression Followed by Elective Laparoscopic Ileocecal Resection",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12481623/",
         "license": "CC BY 4.0",
-        "attribution": "A Case of Cecal Volvulus Successfully Managed With Transnasal Ileus Tube Decompression Followed by Elective Laparoscopic Ileocecal Resection (PMC12481623, CC BY 4.0)"
+        "attribution": "Hirohara M et al. A Case of Cecal Volvulus Successfully Managed With Transnasal Ileus Tube Decompression Followed by Elective Laparoscopi…. Cureus 2025. PMC12481623. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4551,7 +4551,7 @@
         "title": "Infectious Acute Pancreatitis: Salmonella Typhimurium",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13589449/",
         "license": "CC BY 4.0",
-        "attribution": "Infectious Acute Pancreatitis: Salmonella Typhimurium (PMC13589449, CC BY 4.0)"
+        "attribution": "Gurung P et al. Infectious Acute Pancreatitis: Salmonella Typhimurium. Cureus 2026. PMC13589449. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4648,7 +4648,7 @@
         "title": "An elusive diagnosis: pericardial effusion and hypereosinophilia revealing seronegative eosinophilic granulomatosis with polyangitis: a case report",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13657445/",
         "license": "CC BY 4.0",
-        "attribution": "An elusive diagnosis: pericardial effusion and hypereosinophilia revealing seronegative eosinophilic granulomatosis with polyangitis: a case (PMC13657445, CC BY 4.0)"
+        "attribution": "Akula V et al. An elusive diagnosis: pericardial effusion and hypereosinophilia revealing seronegative eosinophilic granulomatosis wit…. Annals of medicine and surgery (2012) 2026. PMC13657445. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4766,7 +4766,7 @@
         "title": "Bacteroides fragilis Abscess Associated With Fat Necrosis Following Breast Augmentation With Autologous Fat Grafting: A Case Report With Review of the Literature",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13686225/",
         "license": "CC BY 4.0",
-        "attribution": "Bacteroides fragilis Abscess Associated With Fat Necrosis Following Breast Augmentation With Autologous Fat Grafting: A Case Report With Rev (PMC13686225, CC BY 4.0)"
+        "attribution": "Redmann N et al. Bacteroides fragilis Abscess Associated With Fat Necrosis Following Breast Augmentation With Autologous Fat Grafting: A…. Cureus 2026. PMC13686225. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4868,7 +4868,7 @@
         "title": "Hyperacute Fulminant Pulmonary Tuberculosis Complicated by Acute Respiratory Distress Syndrome in a Patient Without Recognised Immunocompromise Successfully Managed With Veno-Venous Extracorporeal Membrane Oxygenation: A Case Report",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13776853/",
         "license": "CC BY 4.0",
-        "attribution": "Hyperacute Fulminant Pulmonary Tuberculosis Complicated by Acute Respiratory Distress Syndrome in a Patient Without Recognised Immunocomprom (PMC13776853, CC BY 4.0)"
+        "attribution": "Brustad K et al. Hyperacute Fulminant Pulmonary Tuberculosis Complicated by Acute Respiratory Distress Syndrome in a Patient Without Rec…. Cureus 2026. PMC13776853. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -4985,7 +4985,7 @@
         "title": "When Omental Infarction Imitates Appendicitis: Advancing Diagnosis with POCUS",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658570/",
         "license": "CC BY 4.0",
-        "attribution": "When Omental Infarction Imitates Appendicitis: Advancing Diagnosis with POCUS (PMC12658570, CC BY 4.0)"
+        "attribution": "McCreary DJ et al. When Omental Infarction Imitates Appendicitis: Advancing Diagnosis with POCUS. POCUS journal 2025. PMC12658570. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5094,7 +5094,7 @@
         "title": "Successful thoracoscopic resection of costal osteochondroma causing pneumothorax",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542973/",
         "license": "CC BY 4.0",
-        "attribution": "Successful thoracoscopic resection of costal osteochondroma causing pneumothorax (PMC12542973, CC BY 4.0)"
+        "attribution": "Ide S et al. Successful thoracoscopic resection of costal osteochondroma causing pneumothorax. Journal of surgical case reports 2025. PMC12542973. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5211,7 +5211,7 @@
         "title": "A Pediatric Case of Esophageal Foreign Body Removal Facilitated by Structured Briefing and Shared Visualization Using a Video Laryngoscope",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13499947/",
         "license": "CC BY 4.0",
-        "attribution": "A Pediatric Case of Esophageal Foreign Body Removal Facilitated by Structured Briefing and Shared Visualization Using a Video Laryngoscope (PMC13499947, CC BY 4.0)"
+        "attribution": "Seino S et al. A Pediatric Case of Esophageal Foreign Body Removal Facilitated by Structured Briefing and Shared Visualization Using a…. Cureus 2026. PMC13499947. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5273,7 +5273,7 @@
       "modality": "Mammogram",
       "mustCall": false,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Axillary adenopathy with mammographically occult breast cancer",
       "clinicalCue": "A 78-year-old female presents with a palpable, enlarged lymph node in the left axilla noticed three months ago.",
       "images": [
@@ -5304,7 +5304,7 @@
         "year": "2020",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7557116/",
-        "attribution": "Whole Breast Invasive Lobular Carcinoma Not Detected Radiographically. Cureus 2020. PMC7557116. Licensed CC BY 4.0."
+        "attribution": "Vlastarakos P et al. Whole Breast Invasive Lobular Carcinoma Not Detected Radiographically. Cureus 2020. PMC7557116. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5372,7 +5372,7 @@
       "modality": "Mammogram",
       "mustCall": false,
       "difficulty": 2,
-      "quality": 4.0,
+      "quality": 4,
       "diagnosis": "Invasive lobular carcinoma",
       "clinicalCue": "A 41-year-old premenopausal woman presents with a painless lump in her left breast that has been increasing in size over the past year.",
       "images": [
@@ -5417,7 +5417,7 @@
         "year": "2022",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9167430/",
-        "attribution": "Invasive Lobular Carcinoma in Premenopausal Woman: A Delayed Diagnosis Due to Socio-Cultural Factors Prevalent in Pakistan. Cureus 2022. PMC9167430. Licensed CC BY 4.0."
+        "attribution": "Rehman S et al. Invasive Lobular Carcinoma in Premenopausal Woman: A Delayed Diagnosis Due to Socio-Cultural Factors Prevalent in Pakis…. Cureus 2022. PMC9167430. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5476,7 +5476,7 @@
       "modality": "X-ray",
       "mustCall": true,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Pneumomediastinum",
       "clinicalCue": "A 12-year-old boy presents with acute dyspnea, chest pain, and recurrent wheezing during a viral illness.",
       "images": [
@@ -5521,7 +5521,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13406792/",
-        "attribution": "When Asthma Leads to Air: Pneumomediastinum in a Child. Children (Basel, Switzerland) 2026. PMC13406792. Licensed CC BY 4.0."
+        "attribution": "Ferrante G et al. When Asthma Leads to Air: Pneumomediastinum in a Child. Children (Basel, Switzerland) 2026. PMC13406792. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5580,7 +5580,7 @@
       "modality": "CT",
       "mustCall": true,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Aortic intramural hematoma",
       "clinicalCue": "A 65-year-old woman presents with sudden sharp interscapular chest pain and transient syncope.",
       "images": [
@@ -5611,7 +5611,7 @@
         "year": "2025",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12602031/",
-        "attribution": "Missed Diagnosis of Aortic Intramural Hematoma Presenting With Hemorrhagic Pericardial Effusion: A Case Report. Case reports in cardiology 2025. PMC12602031. Licensed CC BY 4.0."
+        "attribution": "Pavlov B et al. Missed Diagnosis of Aortic Intramural Hematoma Presenting With Hemorrhagic Pericardial Effusion: A Case Report. Case Reports in Cardiology 2025. PMC12602031. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5668,7 +5668,7 @@
       "modality": "CT and MRI",
       "mustCall": true,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Cerebral venous thrombosis",
       "clinicalCue": "A 9-year-old boy receiving chemotherapy for nasopharyngeal lymphoma presents with severe headaches and intermittent vomiting.",
       "images": [
@@ -5699,7 +5699,7 @@
         "year": "2025",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12450065/",
-        "attribution": "Cerebral Venous Thrombosis in Pediatric Oncology: A Case of Burkitt Lymphoma. Cureus 2025. PMC12450065. Licensed CC BY 4.0."
+        "attribution": "Fouad KE et al. Cerebral Venous Thrombosis in Pediatric Oncology: A Case of Burkitt Lymphoma. Cureus 2025. PMC12450065. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5767,7 +5767,7 @@
       "modality": "MRI",
       "mustCall": false,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Glioblastoma",
       "clinicalCue": "A 47-year-old woman has several weeks of progressive headaches and new left-sided weakness.",
       "images": [
@@ -5798,7 +5798,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13457150/",
-        "attribution": "Case Report: Glioblastoma in cohabiting partners: a molecularly characterized temporal cluster. Frontiers in oncology 2026. PMC13457150. Licensed CC BY 4.0."
+        "attribution": "Belotti EG et al. Case Report: Glioblastoma in cohabiting partners: a molecularly characterized temporal cluster. Frontiers in oncology 2026. PMC13457150. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5867,7 +5867,7 @@
       "modality": "CT and Angiography",
       "mustCall": true,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "C2-C3 subluxation with bilateral carotid artery dissection",
       "clinicalCue": "A 48-year-old male presents with severe cervical pain and weakness in all four limbs following a high-velocity motorcycle accident.",
       "images": [
@@ -5899,7 +5899,7 @@
         "year": "2025",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12257098/",
-        "attribution": "Surgical management of traumatic C2-C3 subluxation with bilateral carotid artery dissection. Journal of surgical case reports 2025. PMC12257098. Licensed CC BY 4.0."
+        "attribution": "Ferraz VR et al. Surgical management of traumatic C2-C3 subluxation with bilateral carotid artery dissection. Journal of surgical case reports 2025. PMC12257098. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -5966,7 +5966,7 @@
       "modality": "CT",
       "mustCall": false,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Meningioma",
       "clinicalCue": "A 37-year-old male presents with a 6-month history of progressive left-sided hemiparesis, aphasia, and seizures. He also reports right-eye blindness and sphincter incontinence.",
       "images": [
@@ -5998,7 +5998,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13747572/",
-        "attribution": "Surgical management of meningioma in a resource-limited setting: a case report. International journal of surgery case reports 2026. PMC13747572. Licensed CC BY 4.0."
+        "attribution": "Edouard RK et al. Surgical management of meningioma in a resource-limited setting: a case report. International journal of surgery case reports 2026. PMC13747572. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -6067,7 +6067,7 @@
       "modality": "CT",
       "mustCall": true,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Osteoid osteoma",
       "clinicalCue": "A 15-year-old boy presents with persistent nocturnal hip pain that is partially relieved by NSAIDs. He has a history of failed hip arthroscopy for suspected impingement.",
       "images": [
@@ -6098,7 +6098,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13349865/",
-        "attribution": "Surgical hip dislocation for the management of acetabular osteoid osteoma in an adolescent: a case report. Journal of surgical case reports 2026. PMC13349865. Licensed CC BY 4.0."
+        "attribution": "Tserovski S et al. Surgical hip dislocation for the management of acetabular osteoid osteoma in an adolescent: a case report. Journal of surgical case reports 2026. PMC13349865. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -6163,7 +6163,7 @@
       "modality": "X-ray and CT",
       "mustCall": true,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Necrotizing fasciitis",
       "clinicalCue": "A 70-year-old male with a history of multiple myeloma and stem cell transplant presents with rapid onset of systemic illness and skin necrosis following minor blunt trauma to the hand.",
       "images": [
@@ -6195,7 +6195,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13592732/",
-        "attribution": "A Case Report of a Fulminant Necrotizing Fasciitis of the Upper Extremity in an Immunocompromised Patient. Cureus 2026. PMC13592732. Licensed CC BY 4.0."
+        "attribution": "Boyett R et al. A Case Report of a Fulminant Necrotizing Fasciitis of the Upper Extremity in an Immunocompromised Patient. Cureus 2026. PMC13592732. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -6260,7 +6260,7 @@
       "modality": "Nuclear",
       "mustCall": false,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Advanced metastatic medullary thyroid cancer",
       "clinicalCue": "A 65-year-old man with a history of thyroid malignancy presents with progressive neck swelling and chronic bone pain.",
       "images": [
@@ -6291,7 +6291,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13688634/",
-        "attribution": "Selpercatinib in Treatment of Advanced Medullary Thyroid Cancer: Effectiveness and Side Effects - A Case Report of 2 Patients during 60 Months of Therapy. Case reports in oncology 2026. PMC13688634. Licensed CC BY 4.0."
+        "attribution": "Severgnini L et al. Selpercatinib in Treatment of Advanced Medullary Thyroid Cancer: Effectiveness and Side Effects - A Case Report of 2 Pa…. Case reports in oncology 2026. PMC13688634. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -6348,7 +6348,7 @@
       "modality": "Nuclear",
       "mustCall": false,
       "difficulty": 2,
-      "quality": 5.0,
+      "quality": 5,
       "diagnosis": "Cardiac amyloidosis (Perugini grade 3 uptake)",
       "clinicalCue": "A 76-year-old man presents with heart failure with preserved ejection fraction and persistent troponin elevation. He has a history of chronic kidney disease and permanent atrial fibrillation.",
       "images": [
@@ -6379,7 +6379,7 @@
         "year": "2026",
         "license": "CC BY 4.0",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13616537/",
-        "attribution": "Perugini Grade 3 Uptake Does Not Exclude AL Cardiac Amyloidosis: When Noninvasive Diagnosis Fails. JACC. Case reports 2026. PMC13616537. Licensed CC BY 4.0."
+        "attribution": "Cacciapuoti F et al. Perugini Grade 3 Uptake Does Not Exclude AL Cardiac Amyloidosis: When Noninvasive Diagnosis Fails. JACC. Case reports 2026. PMC13616537. CC BY 4.0."
       },
       "key": {
         "findingsMust": [
@@ -6458,7 +6458,8 @@
         "title": "Case of a Giant Appendicolith",
         "citation": "Cureus. 2022 Feb 8;14(2):e22034. doi: 10.7759/cureus.22034",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8912172/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8912172/",
+        "attribution": "Rampersad CA et al. Case of a Giant Appendicolith. Cureus 2022. PMC8912172. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -6516,7 +6517,8 @@
         "title": "Giant adrenal myelolipoma: Incidentaloma with a rare incidental association",
         "citation": "Urol Ann. 2010 Sep-Dec;2(3):130–3. doi: 10.4103/0974-7796.68865",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2955231/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2955231/",
+        "attribution": "Wani NA et al. Giant adrenal myelolipoma: Incidentaloma with a rare incidental association. Urology annals 2010. PMC2955231. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -6569,7 +6571,8 @@
         "pmcid": "MPX1455",
         "title": "Radial Scar/Complex Sclerosing Lesion of the Breast",
         "license": "CC BY-NC-ND",
-        "url": "https://openi.nlm.nih.gov/detailedresult?img=MPX1455"
+        "url": "https://openi.nlm.nih.gov/detailedresult?img=MPX1455",
+        "attribution": "Seay TMS. Radial Scar/Complex Sclerosing Lesion of the Breast. MedPix. MPX1455. CC BY-NC-ND."
       },
       "key": {
         "findingsMust": [
@@ -6602,7 +6605,12 @@
       "qaFlags": [
         "license-NC-ND-unchanged",
         "low-res-image"
-      ]
+      ],
+      "licenseFlag": "NC",
+      "licenseTerms": [
+        "ND"
+      ],
+      "imagesUnchanged": true
     },
     {
       "id": "v8-pmc4378709",
@@ -6626,7 +6634,8 @@
         "title": "Fat Necrosis of the Breast: A Pictorial Review of the Mammographic, Ultrasound, CT, and MRI Findings with Histopathologic Correlation",
         "citation": "Radiol Res Pract. 2015 Mar 16;2015:613139. doi: 10.1155/2015/613139",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378709/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378709/",
+        "attribution": "Kerridge WD et al. Fat Necrosis of the Breast: A Pictorial Review of the Mammographic, Ultrasound, CT, and MRI Findings with Histopatholog…. Radiology research and practice 2015. PMC4378709. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -6680,7 +6689,8 @@
         "title": "Mediastinal aberrant goiter characterized by high radiodensity on non-enhanced computed tomography: a case report",
         "citation": "Gen Thorac Cardiovasc Surg Cases. 2022 Sep 27;1:6. doi: 10.1186/s44215-022-00004-3",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11533638/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11533638/",
+        "attribution": "Suzuki M et al. Mediastinal aberrant goiter characterized by high radiodensity on non-enhanced computed tomography: a case report. General thoracic and cardiovascular surgery cases 2022. PMC11533638. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -6739,7 +6749,8 @@
         "title": "Asymmetric Bilateral Traumatic Epidural Hematoma: A Report of a Rare Traumatic Lesion",
         "citation": "Korean J Neurotrauma. 2022 Sep 19;18(2):324–8. doi: 10.13004/kjnt.2022.18.e45",
         "license": "CC BY-NC",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9634312/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9634312/",
+        "attribution": "Gader G et al. Asymmetric Bilateral Traumatic Epidural Hematoma: A Report of a Rare Traumatic Lesion. Korean journal of neurotrauma 2022. PMC9634312. CC BY-NC."
       },
       "key": {
         "findingsMust": [
@@ -6773,7 +6784,8 @@
         "license-NC",
         "duplicate-dx-in-section"
       ],
-      "ddxOptional": true
+      "ddxOptional": true,
+      "licenseFlag": "NC"
     },
     {
       "id": "v8-pmc12240494",
@@ -6797,7 +6809,8 @@
         "title": "Neurogenic pulmonary edema in a child with traumatic epidural hematoma and brain herniation",
         "citation": "Saudi J Anaesth. 2025 Jun 16;19(3):406–9. doi: 10.4103/sja.sja_561_24",
         "license": "CC BY-NC-SA",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240494/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12240494/",
+        "attribution": "Guo G et al. Neurogenic pulmonary edema in a child with traumatic epidural hematoma and brain herniation. Saudi journal of anaesthesia 2025. PMC12240494. CC BY-NC-SA."
       },
       "key": {
         "findingsMust": [
@@ -6833,7 +6846,12 @@
         "low-res-image",
         "duplicate-dx-in-section"
       ],
-      "ddxOptional": true
+      "ddxOptional": true,
+      "licenseFlag": "NC",
+      "licenseTerms": [
+        "SA"
+      ],
+      "imagesUnchanged": true
     },
     {
       "id": "v8-pmc8464216",
@@ -6857,7 +6875,8 @@
         "title": "Acute spontaneous subdural hematoma as an inaugural presentation of systemic lupus erythematosus with acquired factor XIII deficiency: a case report",
         "citation": "Pan Afr Med J. 2021 Jul 21;39:207. doi: 10.11604/pamj.2021.39.207.26336",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8464216/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8464216/",
+        "attribution": "Sandouno TM et al. Acute spontaneous subdural hematoma as an inaugural presentation of systemic lupus erythematosus with acquired factor X…. The Pan African medical journal 2021. PMC8464216. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -6912,7 +6931,8 @@
         "title": "Is there association between hyperdense middle cerebral artery sign on CT scan and time from stroke onset within the first 24-hours?",
         "citation": "BMC Neurol. 2015 Jul 3;15:101. doi: 10.1186/s12883-015-0358-5",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4489032/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4489032/",
+        "attribution": "Haridy J et al. Is there association between hyperdense middle cerebral artery sign on CT scan and time from stroke onset within the fi…. BMC neurology 2015. PMC4489032. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -6969,7 +6989,8 @@
         "title": "Contrast-Enhanced Ultrasound (CEUS) as an Ancillary Imaging Test for Confirmation of Brain Death in an Infant: A Case Report",
         "citation": "Children (Basel). 2022 Oct 5;9(10):1525. doi: 10.3390/children9101525",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9600316/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9600316/",
+        "attribution": "Slak P et al. Contrast-Enhanced Ultrasound (CEUS) as an Ancillary Imaging Test for Confirmation of Brain Death in an Infant: A Case R…. Children (Basel, Switzerland) 2022. PMC9600316. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -7024,7 +7045,8 @@
         "title": "Food protein-induced enterocolitis syndrome presenting after necrotizing enterocolitis in a preterm neonate: a case report",
         "citation": "Transl Pediatr. 2021 May;10(5):1393–8. doi: 10.21037/tp-21-9",
         "license": "CC BY-NC-ND",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192982/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192982/",
+        "attribution": "Lu Y et al. Food protein-induced enterocolitis syndrome presenting after necrotizing enterocolitis in a preterm neonate: a case rep…. Translational pediatrics 2021. PMC8192982. CC BY-NC-ND."
       },
       "key": {
         "findingsMust": [
@@ -7058,7 +7080,12 @@
         "license-NC-ND-unchanged",
         "duplicate-dx-in-section"
       ],
-      "ddxOptional": true
+      "ddxOptional": true,
+      "licenseFlag": "NC",
+      "licenseTerms": [
+        "ND"
+      ],
+      "imagesUnchanged": true
     },
     {
       "id": "v8-pmc10198119",
@@ -7082,7 +7109,8 @@
         "title": "Endoscopic ultrasound-guided transrectal drainage of a pelvic abscess after Hinchey II sigmoid colon diverticulitis: A case report",
         "citation": "World J Clin Cases. 2023 Apr 26;11(12):2848–54. doi: 10.12998/wjcc.v11.i12.2848",
         "license": "CC BY-NC",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198119/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198119/",
+        "attribution": "Drnovšek J et al. Endoscopic ultrasound-guided transrectal drainage of a pelvic abscess after Hinchey II sigmoid colon diverticulitis: A…. World journal of clinical cases 2023. PMC10198119. CC BY-NC."
       },
       "key": {
         "findingsMust": [
@@ -7121,7 +7149,8 @@
       "qaFlags": [
         "license-NC",
         "low-res-image"
-      ]
+      ],
+      "licenseFlag": "NC"
     },
     {
       "id": "v8-pmc8518217",
@@ -7145,7 +7174,8 @@
         "title": "Myocarditis as an immune-related adverse event following treatment with ipilimumab and nivolumab combination therapy for metastatic renal cell carcinoma: a case report",
         "citation": "J Med Case Rep. 2021 Oct 15;15:508. doi: 10.1186/s13256-021-03097-6",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8518217/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8518217/",
+        "attribution": "Miyauchi Y et al. Myocarditis as an immune-related adverse event following treatment with ipilimumab and nivolumab combination therapy fo…. Journal of medical case reports 2021. PMC8518217. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -7219,7 +7249,8 @@
         "title": "A compendium of male breast imaging: The road less traveled",
         "citation": "World J Radiol. 2025 Sep 28;17(9):110906. doi: 10.4329/wjr.v17.i9.110906",
         "license": "CC BY-NC",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476806/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476806/",
+        "attribution": "Singla V et al. A compendium of male breast imaging: The road less traveled. World journal of radiology 2025. PMC12476806. CC BY-NC."
       },
       "key": {
         "findingsMust": [
@@ -7258,7 +7289,8 @@
       "qaFlags": [
         "license-NC",
         "low-res-image"
-      ]
+      ],
+      "licenseFlag": "NC"
     },
     {
       "id": "v8-pmc8299501",
@@ -7282,7 +7314,8 @@
         "title": "Hyperechoic Lesions on Breast Ultrasound: All Things Bright and Beautiful?",
         "citation": "Indian J Radiol Imaging. 2021 Apr 19;31(1):18–23. doi: 10.1055/s-0041-1729124",
         "license": "CC BY-NC-ND",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8299501/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8299501/",
+        "attribution": "Ramani SK et al. Hyperechoic Lesions on Breast Ultrasound: All Things Bright and Beautiful?. The Indian journal of radiology & imaging 2021. PMC8299501. CC BY-NC-ND."
       },
       "key": {
         "findingsMust": [
@@ -7329,14 +7362,16 @@
           "claude": "reject"
         }
       },
-      "qaFlags": [
-        "ND-license-conflict"
-      ]
+      "licenseFlag": "NC",
+      "licenseTerms": [
+        "ND"
+      ],
+      "imagesUnchanged": true
     },
     {
       "id": "v8-pmc8107523",
       "v": 8,
-      "status": "approved",
+      "status": "draft",
       "category": "Cardiothoracic",
       "modality": "CT",
       "mustCall": false,
@@ -7355,7 +7390,8 @@
         "title": "Several specific high-resolution computed tomography patterns correlate with survival in patients with idiopathic pulmonary fibrosis",
         "citation": "J Thorac Dis. 2021 Apr;13(4):2319–30. doi: 10.21037/jtd-20-1957",
         "license": "CC BY-NC-ND",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8107523/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8107523/",
+        "attribution": "Mononen ME et al. Several specific high-resolution computed tomography patterns correlate with survival in patients with idiopathic pulmo…. Journal of thoracic disease 2021. PMC8107523. CC BY-NC-ND."
       },
       "key": {
         "findingsMust": [
@@ -7397,12 +7433,17 @@
       },
       "qaFlags": [
         "ND-license-conflict"
-      ]
+      ],
+      "licenseFlag": "NC",
+      "licenseTerms": [
+        "ND"
+      ],
+      "imagesUnchanged": true
     },
     {
       "id": "v8-pmc3389856",
       "v": 8,
-      "status": "approved",
+      "status": "draft",
       "category": "MSK",
       "modality": "MRI",
       "mustCall": false,
@@ -7422,8 +7463,9 @@
         "pmcid": "PMC3389856",
         "title": "Suitability of imaging methods (X-ray, CT, MRI) in the diagnostics of Ewing’s sarcoma in children – analysis of own material",
         "citation": "Pol J Radiol. 2010 Jan-Mar;75(1):18–28.",
-        "license": "Open Access (Non-Commercial)",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3389856/"
+        "license": "Pol J Radiol Open Access (Non-Commercial)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3389856/",
+        "attribution": "Kuleta-Bosak E et al. Suitability of imaging methods (X-ray, CT, MRI) in the diagnostics of Ewing's sarcoma in children - analysis of own mat…. Polish journal of radiology 2010. PMC3389856. Pol J Radiol Open Access (Non-Commercial)."
       },
       "key": {
         "findingsMust": [
@@ -7466,7 +7508,8 @@
       "qaFlags": [
         "license-NC",
         "low-res-image"
-      ]
+      ],
+      "licenseFlag": "NC"
     },
     {
       "id": "v8-pmc10493472",
@@ -7490,7 +7533,8 @@
         "title": "MRI in the Diagnosis of Bucket Handle Tears: What Is the Current Situation?",
         "citation": "Cureus. 2023 Aug 11;15(8):e43324. doi: 10.7759/cureus.43324",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493472/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493472/",
+        "attribution": "Pakdemirli E et al. MRI in the Diagnosis of Bucket Handle Tears: What Is the Current Situation?. Cureus 2023. PMC10493472. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -7550,7 +7594,8 @@
         "title": "A Case of Hypervascular Vestibular Schwannoma with Ventricular Enlargement Improved by the Tumor Volume Reduction Effect of Preoperative Embolization",
         "citation": "J Neuroendovasc Ther. 2025 Sep 30;19(1):2025-0083. doi: 10.5797/jnet.cr.2025-0083",
         "license": "CC BY-NC",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12498023/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12498023/",
+        "attribution": "Sakamoto H et al. A Case of Hypervascular Vestibular Schwannoma with Ventricular Enlargement Improved by the Tumor Volume Reduction Effec…. Journal of neuroendovascular therapy 2025. PMC12498023. CC BY-NC."
       },
       "key": {
         "findingsMust": [
@@ -7591,7 +7636,8 @@
       "qaFlags": [
         "license-NC",
         "low-res-image"
-      ]
+      ],
+      "licenseFlag": "NC"
     },
     {
       "id": "v8-pmc10594721",
@@ -7615,7 +7661,8 @@
         "title": "Pituitary macroadenoma apoplexy as a rare complication of Bruton tyrosine kinase inhibitor in chronic lymphoid leukaemia",
         "citation": "Chin Neurosurg J. 2023 Oct 24;9:30. doi: 10.1186/s41016-023-00345-0",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10594721/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10594721/",
+        "attribution": "Gomaa A et al. Pituitary macroadenoma apoplexy as a rare complication of Bruton tyrosine kinase inhibitor in chronic lymphoid leukaemia. Chinese neurosurgical journal 2023. PMC10594721. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -7659,7 +7706,7 @@
     {
       "id": "v8-pmc12290721",
       "v": 8,
-      "status": "approved",
+      "status": "draft",
       "category": "Neuro",
       "modality": "MRI",
       "mustCall": true,
@@ -7678,7 +7725,8 @@
         "title": "MRI slow diffusion coefficient (SDC) shows liver pyogenic abscess has faster diffusion than adjacent liver parenchyma",
         "citation": "Quant Imaging Med Surg. 2025 Jun 13;15(7):6547–51. doi: 10.21037/qims-2025-1010",
         "license": "CC BY-NC-ND",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290721/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12290721/",
+        "attribution": "Ling GH et al. MRI slow diffusion coefficient (SDC) shows liver pyogenic abscess has faster diffusion than adjacent liver parenchyma. Quantitative imaging in medicine and surgery 2025. PMC12290721. CC BY-NC-ND."
       },
       "key": {
         "findingsMust": [
@@ -7719,7 +7767,12 @@
       },
       "qaFlags": [
         "ND-license-conflict"
-      ]
+      ],
+      "licenseFlag": "NC",
+      "licenseTerms": [
+        "ND"
+      ],
+      "imagesUnchanged": true
     },
     {
       "id": "v8-pmc11612036",
@@ -7743,7 +7796,8 @@
         "title": "Sacrococcygeal Teratoma With a Unique Gastrointestinal Presentation of Necrotizing Enterocolitis",
         "citation": "Cureus. 2024 Nov 2;16(11):e72904. doi: 10.7759/cureus.72904",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11612036/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11612036/",
+        "attribution": "Sahu A et al. Sacrococcygeal Teratoma With a Unique Gastrointestinal Presentation of Necrotizing Enterocolitis. Cureus 2024. PMC11612036. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -7807,7 +7861,8 @@
         "title": "Malrotation and Midgut Volvulus associated with Asymptomatic Duplication Cyst of Jejunum",
         "citation": "APSP J Case Rep. 2016 Sep 1;7(4):33. doi: 10.21699/ajcr.v7i4.447",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027064/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5027064/",
+        "attribution": "Rahul SK et al. Malrotation and Midgut Volvulus associated with Asymptomatic Duplication Cyst of Jejunum. APSP journal of case reports 2016. PMC5027064. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -7848,7 +7903,7 @@
     {
       "id": "v8-pmc12094605",
       "v": 8,
-      "status": "approved",
+      "status": "draft",
       "category": "Peds",
       "modality": "Fluoroscopy",
       "mustCall": false,
@@ -7856,10 +7911,10 @@
       "diagnosis": "Posterior urethral valves",
       "clinicalCue": "Male infant with antenatal hydronephrosis. Voiding cystourethrogram.",
       "images": [
-        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/v8/PMC12094605__v8-panel-a.jpg"
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/v8/PMC12094605__v8-full.jpg"
       ],
       "imageDimensions": [
-        "274x314"
+        "539x314"
       ],
       "source": {
         "db": "PMC (s3://pmc-oa-opendata)",
@@ -7867,7 +7922,8 @@
         "title": "Urinary Bladder/ Posterior Urethra Morphology in Posterior Urethral Valves Outcome",
         "citation": "J Indian Assoc Pediatr Surg. 2025 Apr 15;30(3):424–5. doi: 10.4103/jiaps.jiaps_292_24",
         "license": "CC BY-NC-SA",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12094605/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12094605/",
+        "attribution": "Babu R. Urinary Bladder/ Posterior Urethra Morphology in Posterior Urethral Valves Outcome. Journal of Indian Association of Pediatric Surgeons 2025. PMC12094605. CC BY-NC-SA."
       },
       "key": {
         "findingsMust": [
@@ -7909,7 +7965,12 @@
         "license-NC",
         "low-res-image"
       ],
-      "ddxOptional": true
+      "ddxOptional": true,
+      "licenseFlag": "NC",
+      "licenseTerms": [
+        "SA"
+      ],
+      "imagesUnchanged": true
     },
     {
       "id": "v8-pmc12125829",
@@ -7933,7 +7994,8 @@
         "title": "Pedunculated focal nodular hyperplasia: a case report, case series, and in-depth surgical, radiological, and histological analysis of a rare phenomenon",
         "citation": "Diagn Pathol. 2025 May 30;20:69. doi: 10.1186/s13000-025-01661-y",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12125829/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12125829/",
+        "attribution": "Strange T et al. Pedunculated focal nodular hyperplasia: a case report, case series, and in-depth surgical, radiological, and histologic…. Diagnostic pathology 2025. PMC12125829. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8005,7 +8067,8 @@
         "title": "Can Dynamic Contrast-Enhanced MRI Be Used to Differentiate Hepatic Hemangioma from Other Lesions in Early Infancy?",
         "citation": "Indian J Radiol Imaging. 2024 Apr 21;34(4):612–9. doi: 10.1055/s-0044-1785208",
         "license": "CC BY-NC-ND",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11419760/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11419760/",
+        "attribution": "Halevy D et al. Can Dynamic Contrast-Enhanced MRI Be Used to Differentiate Hepatic Hemangioma from Other Lesions in Early Infancy?. The Indian journal of radiology & imaging 2024. PMC11419760. CC BY-NC-ND."
       },
       "key": {
         "findingsMust": [
@@ -8056,7 +8119,12 @@
       },
       "qaFlags": [
         "license-NC-ND-unchanged"
-      ]
+      ],
+      "licenseFlag": "NC",
+      "licenseTerms": [
+        "ND"
+      ],
+      "imagesUnchanged": true
     },
     {
       "id": "v8-pmc10540493",
@@ -8080,7 +8148,8 @@
         "title": "The Great Imitator: A Case of Multisystem Sarcoidosis Involving the Genitourinary System",
         "citation": "Cureus. 2023 Aug 30;15(8):e44401. doi: 10.7759/cureus.44401",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10540493/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10540493/",
+        "attribution": "Alhashimalsayed Z et al. The Great Imitator: A Case of Multisystem Sarcoidosis Involving the Genitourinary System. Cureus 2023. PMC10540493. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8150,7 +8219,8 @@
         "db": "PMC (s3://pmc-oa-opendata)",
         "pmcid": "PMC12145573",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12145573/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12145573/",
+        "attribution": "Bechert R. Myelofibrosis as an Unusual Cause of Back Pain: A Case Report. Cureus 2025. PMC12145573. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8215,7 +8285,8 @@
         "db": "PMC (s3://pmc-oa-opendata)",
         "pmcid": "PMC13581514",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13581514/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13581514/",
+        "attribution": "Pang X et al. A collision tumor of buccal squamous cell carcinoma and diffuse large B-cell lymphoma: a case report and literature rev…. Frontiers in oncology 2026. PMC13581514. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8280,7 +8351,8 @@
         "db": "PMC (s3://pmc-oa-opendata)",
         "pmcid": "PMC12753321",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12753321/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12753321/",
+        "attribution": "Lin YC et al. Hypercalcemia episodes caused by ectopic parathyroid adenoma and subsequent gastrointestinal stromal tumor: A case repo…. Frontiers in oncology 2025. PMC12753321. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8345,7 +8417,8 @@
         "db": "PMC (s3://pmc-oa-opendata)",
         "pmcid": "PMC13159756",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13159756/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13159756/",
+        "attribution": "Jihad Y et al. Delayed Dorsalis Pedis Artery Pseudoaneurysm Following Open Reduction and Internal Fixation of a Lisfranc Injury: A Cas…. Cureus 2026. PMC13159756. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8411,7 +8484,8 @@
         "db": "PMC (s3://pmc-oa-opendata)",
         "pmcid": "PMC12272136",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12272136/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12272136/",
+        "attribution": "Ali M et al. Neglected Lunate Dislocation: A Case Report on Successful Management With Open Reduction and Internal Fixation. Cureus 2025. PMC12272136. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8477,7 +8551,8 @@
         "db": "PMC (s3://pmc-oa-opendata)",
         "pmcid": "PMC13834498",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834498/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13834498/",
+        "attribution": "Roach PJ et al. SNMMI/EANM/ACNM/ANZSNM Procedure Standard/Procedure Guideline for Ventilation–Perfusion Pulmonary Scintigraphy. Journal of Nuclear Medicine Technology 2026. PMC13834498. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8540,7 +8615,8 @@
         "db": "PMC (s3://pmc-oa-opendata)",
         "pmcid": "PMC9249057",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9249057/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9249057/",
+        "attribution": "Mainali A et al. Symptomatic Sinus Bradycardia in a Patient With Acute Calculous Cholecystitis Due to the Cardio-Biliary Reflex (Cope's…. Cureus 2022. PMC9249057. CC BY."
       },
       "key": {
         "findingsMust": [
@@ -8603,7 +8679,8 @@
         "db": "PMC (s3://pmc-oa-opendata)",
         "pmcid": "PMC13695562",
         "license": "CC BY",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13695562/"
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13695562/",
+        "attribution": "Valadez Villalobos C. Thyrotoxic Periodic Paralysis as an Initial Manifestation of Hyperthyroidism in a Young Male Patient. Cureus 2026. PMC13695562. CC BY."
       },
       "key": {
         "findingsMust": [
