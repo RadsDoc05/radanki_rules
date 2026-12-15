@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.12.14-2",
+  "version": "2026.12.14-3",
   "minExtensionVersion": "4.0.0",
   "_about": "RadAnki rules: data only (no code). The built-in copy ships with the extension; a newer copy is read once a day from the radanki_rules GitHub repo. Lists here ADD to the rules built into the code.",
   "features": {
@@ -49,7 +49,8 @@
     "confusableContrast": true,
     "weeklyDebrief": true,
     "cardSelfCheck": true,
-    "oralLibrary": true
+    "oralLibrary": true,
+    "oralCip": false
   },
   "relay": {
     "url": "https://radanki-relay.jbuxton05.workers.dev"
