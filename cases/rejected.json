@@ -1335,6 +1335,26 @@
    "status": "rejected",
    "reason": "Dropped by Jace (2009 publisher copyright, no CC tag for public radanki_rules repo)",
    "at": "2026-12-14"
+  },
+  {
+   "id": "p1-pmc12710293",
+   "blueprintSlot": "ABD-014",
+   "category": "Abdominal",
+   "diagnosis": "Crohn disease with fistula/abscess",
+   "pmcid": "PMC12710293",
+   "status": "rejected",
+   "reason": "Pulled in P1 review by Jace; back to search — perianal fistula needs a convincing T2-bright tract (and ideally post-contrast). Prefer unannotated figures; LaMa only as fallback.",
+   "at": "2026-12-16"
+  },
+  {
+   "id": "p1-pmc13781578",
+   "blueprintSlot": "ABD-054",
+   "category": "Abdominal",
+   "diagnosis": "Testicular torsion",
+   "pmcid": "PMC13781578",
+   "status": "rejected",
+   "reason": "Pulled in P1 review by Jace; back to search — testicular torsion needs color Doppler showing absent/reduced flow and/or a clearly twisted cord; no grayscale-only whirlpool. Prefer unannotated figures; LaMa only as fallback.",
+   "at": "2026-12-16"
   }
  ]
 }

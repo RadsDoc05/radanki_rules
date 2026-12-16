@@ -191,6 +191,22 @@ function main() {
   let draftCount = 0;
   const exposure = { approvedNC: 0, approvedND: 0, approvedSA: 0, draftNC: 0, draftND: 0, draftSA: 0 };
 
+  const RADIOPAEDIA_OR_COURTESY_RE = /\bradiopaedia\b|courtesy\s+of/i;
+  let radFieldsScanned = 0;
+  const radHits = [];
+  function scanRadText(tag, field, val) {
+    if (!isNonEmptyString(val)) return;
+    radFieldsScanned++;
+    const m = RADIOPAEDIA_OR_COURTESY_RE.exec(val);
+    if (m) {
+      const start = Math.max(0, m.index - 30);
+      const end = Math.min(val.length, m.index + m[0].length + 30);
+      const snippet = val.slice(start, end).replace(/\s+/g, ' ').trim();
+      radHits.push({ tag, field, snippet });
+      errors.push(`${tag}: Radiopaedia/"courtesy of" match in ${field}: "${snippet}"`);
+    }
+  }
+
   for (let i = 0; i < lib.cases.length; i++) {
     const c = lib.cases[i] || {};
     const tag = isNonEmptyString(c.id) ? c.id : `(index ${i}, no id)`;
@@ -235,6 +251,7 @@ function main() {
 
       const urls = [].concat(
         Array.isArray(c.images) ? c.images : [],
+        Array.isArray(c.comparisonImages) ? c.comparisonImages : [],
         Array.isArray(c.followUpImages) ? c.followUpImages.flatMap(f => (f && Array.isArray(f.images) ? f.images : [])) : []
       );
       for (const u of urls) {
@@ -246,6 +263,29 @@ function main() {
       if (isNC) exposure.draftNC++;
       if (isND) exposure.draftND++;
       if (isSA) exposure.draftSA++;
+    }
+
+    // Radiopaedia / "courtesy of" scan across captions and source/case metadata
+    if (Array.isArray(c.imageRefs)) {
+      c.imageRefs.forEach((r, idx) => scanRadText(tag, `imageRefs[${idx}].caption`, r && r.caption));
+    }
+    if (Array.isArray(c.imageNotes)) {
+      c.imageNotes.forEach((n, idx) => scanRadText(tag, `imageNotes[${idx}]`, n));
+    }
+    if (Array.isArray(c.comparisonNotes)) {
+      c.comparisonNotes.forEach((n, idx) => scanRadText(tag, `comparisonNotes[${idx}]`, n));
+    }
+    if (c.source && typeof c.source === 'object') {
+      scanRadText(tag, 'source.attribution', c.source.attribution);
+      scanRadText(tag, 'source.title', c.source.title);
+      scanRadText(tag, 'source.citation', c.source.citation);
+      scanRadText(tag, 'source.url', c.source.url);
+      scanRadText(tag, 'source.db', c.source.db);
+    }
+    scanRadText(tag, 'clinicalCue', c.clinicalCue);
+    scanRadText(tag, 'diagnosis', c.diagnosis);
+    if (c.key && typeof c.key === 'object') {
+      scanRadText(tag, 'key.modelAnswer', c.key.modelAnswer);
     }
 
     // Spoiler check: clinicalCue against diagnosis (parentheticals stripped)
@@ -266,6 +306,10 @@ function main() {
   console.log('  approved by category:');
   for (const cat of ORAL_CATEGORIES) {
     console.log(`    ${cat.padEnd(15)} ${approvedByCat[cat]}`);
+  }
+  console.log(`  Radiopaedia/"courtesy of" caption scan: ${radHits.length} hits across ${lib.cases.length} cases (${radFieldsScanned} captions/fields scanned)`);
+  for (const h of radHits) {
+    console.log(`    - ${h.tag} (${h.field}): "${h.snippet}"`);
   }
 
   if (errors.length) {
