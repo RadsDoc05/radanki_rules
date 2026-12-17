@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "updated": "2026-12-16",
   "auditedBy": "Claude v8 + P1 screen + Jace final approval (2026-12-14, 2026-12-16) + Antigravity CASE_PIPELINE §4 validation",
   "license": "Open-access (CC BY / CC BY-NC / CC BY-NC-ND; see per-case source.license)",
@@ -13035,6 +13035,2766 @@
         "note": "Approved in P1 review"
       },
       "qaFlags": []
+    },
+    {
+      "id": "p1-pmc13652480",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-010",
+      "category": "Abdominal",
+      "subspecialty": "Bowel",
+      "topic": "Perforated appendicitis with abscess",
+      "modality": "CT",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Walled-off perforated appendicitis with periappendiceal abscess (first-trimester pregnancy)",
+      "clinicalCue": "28-year-old woman, 9 weeks pregnant, with one week of abdominal pain and fever. Ultrasound showed an ill-defined right lower quadrant mass.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-010/ABD-010-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-010/ABD-010-02.jpg"
+      ],
+      "imageNotes": [
+        "Axial contrast CT of the lower abdomen: multiloculated rim-enhancing fluid collection in the right lower quadrant with surrounding fat stranding and inflamed bowel loops.",
+        "Coronal contrast CT: the right lower quadrant collection lies above and separate from the uterus and bladder in the pelvis."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-010/ABD-010-01.jpg",
+          "role": "presenting",
+          "caption": "Axial contrast CT of the lower abdomen: multiloculated rim-enhancing fluid collection in the right lower quadrant with surrounding fat stranding and inflamed bowel loops."
+        },
+        {
+          "file": "images/p1/ABD-010/ABD-010-02.jpg",
+          "role": "presenting",
+          "caption": "Coronal contrast CT: the right lower quadrant collection lies above and separate from the uterus and bladder in the pelvis."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13652480",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13652480/",
+        "attribution": "Usuki S et al. Successful interval laparoscopic appendectomy for walled-off perforated appendicitis during pregnancy: a case report. International journal of surgery case reports 2026. PMC13652480. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Rim-enhancing (multiloculated) right lower quadrant fluid collection: abscess",
+          "Surrounding inflammatory stranding consistent with perforated appendicitis",
+          "Collection separate from the uterus"
+        ],
+        "findingsNice": [
+          "No free intraperitoneal air",
+          "No bowel obstruction",
+          "Appendix itself not discretely seen (walled-off)"
+        ],
+        "differential": [
+          {
+            "dx": "Tubo-ovarian abscess",
+            "against": "Collection centered in the right lower quadrant bowel/mesentery, separate from the uterus"
+          },
+          {
+            "dx": "Crohn disease with abscess",
+            "against": "No long-segment terminal ileal thickening or other bowel involvement; acute presentation"
+          },
+          {
+            "dx": "Ectopic pregnancy / hemorrhagic adnexal mass",
+            "against": "Known intrauterine pregnancy by history; collection is rim-enhancing, centered in the bowel mesentery, with fever"
+          }
+        ],
+        "nextSteps": [
+          "Surgical and obstetric consultation together",
+          "IV antibiotics; percutaneous drainage if large or not improving",
+          "Interval appendectomy after resolution (here done laparoscopically in the second trimester)",
+          "Prefer ultrasound/MRI for follow-up imaging in pregnancy"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Perforated appendicitis with abscess in a pregnant patient",
+          "call": "Call the surgical and obstetric teams now: perforated appendicitis with an abscess in a pregnant patient."
+        },
+        "modelAnswer": "Axial and coronal contrast CT in a woman who is 9 weeks pregnant with a week of pain and fever. In the right lower quadrant there is a multiloculated, rim-enhancing fluid collection with surrounding inflammatory stranding involving adjacent bowel loops. On the coronal image the collection is separate from the uterus. There's no free air or obstruction. This is a walled-off perforated appendicitis with a periappendiceal abscess. A tubo-ovarian abscess is less likely because the collection sits in the right lower quadrant mesentery away from the uterus and adnexa, and Crohn disease is less likely without long-segment ileal thickening. I'd call the surgical and obstetric teams now. Management is IV antibiotics with drainage if needed, then interval appendectomy, and I'd use ultrasound or MRI rather than CT for follow-up in pregnancy.",
+        "mainWhere": "the right lower quadrant"
+      }
+    },
+    {
+      "id": "p1-pmc13840331",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-013",
+      "category": "Abdominal",
+      "subspecialty": "Bowel",
+      "topic": "Acute mesenteric ischemia with pneumatosis",
+      "modality": "CT",
+      "mustCall": true,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Non-occlusive mesenteric ischemia with colonic pneumatosis",
+      "clinicalCue": "64-year-old woman on hemodialysis, recently on VA-ECMO for cardiogenic shock after cardiac surgery, now with severe abdominal pain.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-013/ABD-013-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-013/ABD-013-02.jpg"
+      ],
+      "imageNotes": [
+        "Axial contrast CT: gas in the wall of the right colon (pneumatosis) with poor mural enhancement.",
+        "Axial contrast CT slightly lower: circumferential intramural gas in the ascending colon and cecum with hypoenhancing wall."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-013/ABD-013-01.jpg",
+          "role": "presenting",
+          "caption": "Axial contrast CT: gas in the wall of the right colon (pneumatosis) with poor mural enhancement."
+        },
+        {
+          "file": "images/p1/ABD-013/ABD-013-02.jpg",
+          "role": "presenting",
+          "caption": "Axial contrast CT slightly lower: circumferential intramural gas in the ascending colon and cecum with hypoenhancing wall."
+        },
+        {
+          "file": "images/p1/ABD-013/ABD-013-fu-01.jpg",
+          "role": "followUp",
+          "caption": "New long segment of distal ileal hypoenhancement with wall edema and intramural gas: recurrent NOMI; mesenteric vessels patent."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13840331",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13840331/",
+        "attribution": "Alamri NS et al. Non-occlusive Mesenteric Ischemia Following Venoarterial Extracorporeal Membrane Oxygenation for Postcardiotomy Cardiog…. Cureus 2026. PMC13840331. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Pneumatosis (intramural gas) of the right colon",
+          "Reduced or absent mural enhancement of the affected colon",
+          "Mesenteric ischemia in a low-flow state (non-occlusive)"
+        ],
+        "findingsNice": [
+          "Look for portal venous/mesenteric venous gas and free air",
+          "Mesenteric arteries patent (supports NOMI over embolus/thrombus)",
+          "No free air on these images"
+        ],
+        "differential": [
+          {
+            "dx": "Benign pneumatosis intestinalis",
+            "against": "Critically ill patient with pain and hypoenhancing bowel wall; benign pneumatosis has normally enhancing wall and no symptoms"
+          },
+          {
+            "dx": "Occlusive arterial (SMA) embolus or thrombosis",
+            "against": "Arteries patent; low-flow setting after ECMO and vasopressors"
+          },
+          {
+            "dx": "Infectious or inflammatory colitis",
+            "against": "Wall is thin and hypoenhancing with intramural gas rather than thickened and hyperenhancing"
+          }
+        ],
+        "nextSteps": [
+          "Urgent surgical consultation: transmural ischemia needs exploration/resection",
+          "CTA review of SMA/IMA and mesenteric veins",
+          "Optimize perfusion, reduce vasopressors, broad-spectrum antibiotics",
+          "Consider catheter-directed vasodilator therapy if no transmural necrosis"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Bowel ischemia with pneumatosis",
+          "call": "Call the ICU and surgery now: pneumatosis with nonenhancing right colon, concerning for transmural mesenteric ischemia."
+        },
+        "modelAnswer": "Axial contrast CT of the abdomen in a critically ill patient after cardiac surgery and ECMO, now with abdominal pain. There is intramural gas in the cecum and ascending colon, pneumatosis, and the affected colonic wall enhances poorly compared with normal bowel. I'd look carefully for portal and mesenteric venous gas and free air. In this low-flow setting with patent mesenteric arteries, this is non-occlusive mesenteric ischemia with pneumatosis, concerning for transmural infarction. Benign pneumatosis is unlikely given the symptoms and hypoenhancing wall, and an occlusive SMA embolus or thrombosis should be excluded on the arterial phase. This is critical: I'd call the ICU and surgical teams now for exploration, along with optimizing perfusion and reducing vasopressors.",
+        "mainWhere": "the right colon"
+      },
+      "followUpImages": [
+        {
+          "label": "Repeat CT six weeks later",
+          "modality": "CT",
+          "images": [
+            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-013/ABD-013-fu-01.jpg"
+          ],
+          "note": "New long segment of distal ileal hypoenhancement with wall edema and intramural gas: recurrent NOMI; mesenteric vessels patent."
+        }
+      ]
+    },
+    {
+      "id": "p1-pmc8956504",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-017",
+      "category": "Abdominal",
+      "subspecialty": "Bowel",
+      "topic": "Colon cancer (apple-core lesion)",
+      "modality": "CT/fluoroscopy",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Obstructing rectosigmoid adenocarcinoma (apple-core) with a synchronous lung primary",
+      "clinicalCue": "69-year-old man with severe abdominal pain, vomiting and constipation; abdomen distended.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-017/ABD-017-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-017/ABD-017-02.jpg"
+      ],
+      "imageNotes": [
+        "Axial contrast CT of the pelvis: short-segment circumferential, shouldered wall thickening of the rectosigmoid narrowing the lumen (apple-core).",
+        "Sagittal contrast CT: stricturing rectosigmoid mass with dilated colon proximally."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-017/ABD-017-01.jpg",
+          "role": "presenting",
+          "caption": "Axial contrast CT of the pelvis: short-segment circumferential, shouldered wall thickening of the rectosigmoid narrowing the lumen (apple-core)."
+        },
+        {
+          "file": "images/p1/ABD-017/ABD-017-02.jpg",
+          "role": "presenting",
+          "caption": "Sagittal contrast CT: stricturing rectosigmoid mass with dilated colon proximally."
+        },
+        {
+          "file": "images/p1/ABD-017/ABD-017-fu-01.jpg",
+          "role": "followUp",
+          "caption": "Left lower lobe soft-tissue nodule; proved to be a separate primary lung cancer rather than a metastasis."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC8956504",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 3.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8956504/",
+        "attribution": "Alghanmi HA Successful Treatment of Synchronous Double Lung Primary Malignancies and Colon Cancer. Cureus 2022. PMC8956504. CC BY 3.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Short-segment circumferential, shouldered wall thickening at the rectosigmoid (apple-core) narrowing the lumen",
+          "Large-bowel obstruction with dilated colon proximal to the lesion"
+        ],
+        "findingsNice": [
+          "Look for regional nodes and liver metastases",
+          "Lung nodule on chest CT (here a synchronous primary)",
+          "No perforation or free air"
+        ],
+        "differential": [
+          {
+            "dx": "Diverticulitis with stricture",
+            "against": "Short, shouldered, circumferential mass without diverticula or long-segment inflammatory stranding"
+          },
+          {
+            "dx": "Sigmoid volvulus",
+            "against": "Fixed stricturing mass rather than a twisted dilated loop with a whirl"
+          },
+          {
+            "dx": "Lymphoma",
+            "against": "Lymphoma tends to cause aneurysmal dilatation rather than obstruction"
+          }
+        ],
+        "nextSteps": [
+          "Surgical consultation for the obstruction (resection or diversion; stenting as a bridge in selected cases)",
+          "Colonoscopy and biopsy when safe; CEA",
+          "Staging CT chest/abdomen/pelvis; pelvic MRI if rectal",
+          "Characterize lung nodule (biopsy/PET) since it changes management"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Large-bowel obstruction from a colonic mass",
+          "call": "Call the surgical team today: obstructing rectosigmoid mass with proximal colonic dilatation."
+        },
+        "modelAnswer": "Axial and sagittal contrast CT in an older man with pain, vomiting and constipation. At the rectosigmoid there is short-segment circumferential, shouldered wall thickening that narrows the lumen, an apple-core lesion, with dilated colon upstream, so this is a large-bowel obstruction from a colonic mass. The leading diagnosis is colorectal adenocarcinoma. Diverticulitis with stricture is less likely without diverticula or long inflammatory change, and there's no twist to suggest volvulus. I'd look for regional nodes and liver metastases and image the chest; here there's also a left lower lobe nodule that turned out to be a separate lung primary. I'd call surgery today for the obstruction and recommend colonoscopy with biopsy and full staging.",
+        "mainWhere": "the rectosigmoid colon"
+      },
+      "followUpImages": [
+        {
+          "label": "Chest CT",
+          "modality": "CT",
+          "images": [
+            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-017/ABD-017-fu-01.jpg"
+          ],
+          "note": "Left lower lobe soft-tissue nodule; proved to be a separate primary lung cancer rather than a metastasis."
+        }
+      ]
+    },
+    {
+      "id": "p1-pmc13150379",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-033",
+      "category": "Abdominal",
+      "subspecialty": "Hepatobiliary",
+      "topic": "Acute calculous cholecystitis",
+      "modality": "US",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": true,
+      "diagnosis": "Acute calculous cholecystitis with a stone impacted in the gallbladder neck",
+      "clinicalCue": "49-year-old man with diabetes and three visits over 18 days for episodic chest and epigastric pain; cardiac workup negative. Now tender in the right upper quadrant.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-033/ABD-033-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-033/ABD-033-02.jpg"
+      ],
+      "imageNotes": [
+        "Longitudinal right upper quadrant ultrasound: echogenic shadowing stone impacted in the gallbladder neck; echogenic (fatty) liver.",
+        "Longitudinal ultrasound of the gallbladder: distended gallbladder with thickened wall."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-033/ABD-033-01.jpg",
+          "role": "presenting",
+          "caption": "Longitudinal right upper quadrant ultrasound: echogenic shadowing stone impacted in the gallbladder neck; echogenic (fatty) liver."
+        },
+        {
+          "file": "images/p1/ABD-033/ABD-033-02.jpg",
+          "role": "presenting",
+          "caption": "Longitudinal ultrasound of the gallbladder: distended gallbladder with thickened wall."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13150379",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13150379/",
+        "attribution": "Al Hariri B et al. Recurrent Chest Pain as the Sole Initial Manifestation of Acute Cholecystitis: A Case Report and Diagnostic Challenge. Cureus 2026. PMC13150379. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Shadowing gallstone impacted in the gallbladder neck",
+          "Gallbladder wall thickening (with distension)",
+          "Acute calculous cholecystitis"
+        ],
+        "findingsNice": [
+          "Sonographic Murphy sign (clinical)",
+          "No pericholecystic fluid or gas; no biliary dilatation",
+          "Hepatic steatosis"
+        ],
+        "differential": [
+          {
+            "dx": "Symptomatic cholelithiasis / biliary colic",
+            "against": "Wall thickening and an impacted neck stone with focal tenderness indicate acute inflammation"
+          },
+          {
+            "dx": "Wall thickening from hepatitis, heart failure or hypoalbuminemia",
+            "against": "Distended (not contracted) gallbladder with an impacted stone"
+          },
+          {
+            "dx": "Acalculous cholecystitis",
+            "against": "An obstructing stone is present"
+          }
+        ],
+        "nextSteps": [
+          "Surgical consultation for cholecystectomy (early laparoscopic)",
+          "Check LFTs/bilirubin; MRCP if ductal stones suspected",
+          "Look for gangrenous signs (gas, membranes, irregular wall)"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Longitudinal right upper quadrant ultrasound in a man with recurrent chest and epigastric pain and negative cardiac workup, now tender in the right upper quadrant. There's an echogenic shadowing gallstone impacted in the gallbladder neck, and the gallbladder is distended with a thickened wall. I don't see pericholecystic fluid, gas or biliary dilatation, and the liver is echogenic from steatosis. With focal tenderness, this is acute calculous cholecystitis. Biliary colic alone is less likely given the wall thickening, and wall thickening from hepatitis or heart failure usually comes with a contracted gallbladder. The take-home is that cholecystitis can mimic cardiac pain. I'd recommend surgical consultation for early laparoscopic cholecystectomy and liver function tests to look for ductal stones.",
+        "mainWhere": "the gallbladder"
+      }
+    },
+    {
+      "id": "p1-pmc4408310",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-040",
+      "category": "Abdominal",
+      "subspecialty": "Hepatobiliary",
+      "topic": "Liver metastases",
+      "modality": "CT",
+      "mustCall": false,
+      "difficulty": 1,
+      "ddxOptional": false,
+      "diagnosis": "Multiple hepatic metastases from rectal cancer",
+      "clinicalCue": "63-year-old man with a history of rectal cancer, for staging.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-040/ABD-040-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-040/ABD-040-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-040/ABD-040-03.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-040/ABD-040-04.jpg"
+      ],
+      "imageNotes": [
+        "Axial portal venous CT, liver dome: hypoattenuating lesion in the right lobe.",
+        "Axial CT: hypoattenuating lesion with peripheral enhancement in the posterior right lobe.",
+        "Axial CT: additional hypoattenuating lesion in the right lobe.",
+        "Axial CT, lower: further small hypoattenuating lesion(s)."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-040/ABD-040-01.jpg",
+          "role": "presenting",
+          "caption": "Axial portal venous CT, liver dome: hypoattenuating lesion in the right lobe."
+        },
+        {
+          "file": "images/p1/ABD-040/ABD-040-02.jpg",
+          "role": "presenting",
+          "caption": "Axial CT: hypoattenuating lesion with peripheral enhancement in the posterior right lobe."
+        },
+        {
+          "file": "images/p1/ABD-040/ABD-040-03.jpg",
+          "role": "presenting",
+          "caption": "Axial CT: additional hypoattenuating lesion in the right lobe."
+        },
+        {
+          "file": "images/p1/ABD-040/ABD-040-04.jpg",
+          "role": "presenting",
+          "caption": "Axial CT, lower: further small hypoattenuating lesion(s)."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC4408310",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4408310/",
+        "attribution": "Ome Y et al. Two-stage hepatectomy and associated liver partition and portal vein ligation for staged hepatectomy (ALPPS) in treatin…. SpringerPlus 2015. PMC4408310. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Multiple hypoattenuating liver lesions in both segments/lobes",
+          "Hepatic metastases in a patient with colorectal cancer"
+        ],
+        "findingsNice": [
+          "Some lesions show faint rim enhancement",
+          "Assess segmental distribution and future liver remnant for resection",
+          "No biliary dilatation or ascites"
+        ],
+        "differential": [
+          {
+            "dx": "Hepatic cysts",
+            "against": "Lesions are not water density and some have rim enhancement"
+          },
+          {
+            "dx": "Hemangiomas",
+            "against": "No peripheral nodular discontinuous enhancement; known primary"
+          },
+          {
+            "dx": "Abscesses",
+            "against": "No fever or sepsis; lesions lack gas or septations"
+          }
+        ],
+        "nextSteps": [
+          "Liver MRI with hepatobiliary contrast to count and map lesions",
+          "Multidisciplinary hepatobiliary/oncology review for resectability",
+          "Volumetry of the future liver remnant (portal vein embolization/ALPPS if small)",
+          "Chest CT for extrahepatic disease; CEA"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Axial portal venous CT images of the liver in a man with rectal cancer. There are multiple hypoattenuating lesions in the right lobe and elsewhere, some with faint rim enhancement. There's no biliary dilatation or ascites. In a patient with colorectal cancer, these are hepatic metastases until proven otherwise. Cysts are less likely because the lesions aren't water density and enhance at the rim, and hemangiomas would show peripheral nodular discontinuous enhancement. Colorectal liver metastases are potentially curable, so I'd recommend liver MRI with a hepatobiliary agent to map every lesion, chest CT for extrahepatic disease, and multidisciplinary review for resection, including volumetry of the future liver remnant.",
+        "mainWhere": "the liver"
+      },
+      "spoilerReviewed": [
+        "rectal",
+        "cancer"
+      ]
+    },
+    {
+      "id": "p1-pmc13841483",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-041",
+      "category": "Abdominal",
+      "subspecialty": "Hepatobiliary",
+      "topic": "Pyogenic liver abscess",
+      "modality": "CT",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Multiple pyogenic liver abscesses (hypervirulent Klebsiella)",
+      "clinicalCue": "65-year-old woman with type 2 diabetes and high fever.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-041/ABD-041-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-041/ABD-041-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-041/ABD-041-03.jpg"
+      ],
+      "imageNotes": [
+        "Axial arterial-phase CT: multiple low-attenuation lesions in the liver with internal septations (cluster/honeycomb appearance).",
+        "Axial portal venous CT: multiloculated hypoattenuating lesions with enhancing septa and rim.",
+        "Axial delayed CT: persistent septated low-attenuation lesions."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-041/ABD-041-01.jpg",
+          "role": "presenting",
+          "caption": "Axial arterial-phase CT: multiple low-attenuation lesions in the liver with internal septations (cluster/honeycomb appearance)."
+        },
+        {
+          "file": "images/p1/ABD-041/ABD-041-02.jpg",
+          "role": "presenting",
+          "caption": "Axial portal venous CT: multiloculated hypoattenuating lesions with enhancing septa and rim."
+        },
+        {
+          "file": "images/p1/ABD-041/ABD-041-03.jpg",
+          "role": "presenting",
+          "caption": "Axial delayed CT: persistent septated low-attenuation lesions."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13841483",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13841483/",
+        "attribution": "Li JH et al. Case Report: Experience in treating a liver abscess caused by carbapenem-resistant hypervirulent klebsiella pneumoniae. Frontiers in medicine 2026. PMC13841483. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Multiple multiloculated/septated low-attenuation liver lesions",
+          "Enhancing rims and septa (cluster or honeycomb pattern)",
+          "Pyogenic liver abscesses in a febrile diabetic patient"
+        ],
+        "findingsNice": [
+          "Think hypervirulent Klebsiella: look for septic emboli in lungs and eyes (endophthalmitis) and septic thrombophlebitis",
+          "Right pleural effusion may develop"
+        ],
+        "differential": [
+          {
+            "dx": "Necrotic metastases",
+            "against": "Acute febrile illness; septated cluster pattern with enhancing septa favors abscess"
+          },
+          {
+            "dx": "Amebic abscess",
+            "against": "Multiple septated lesions; amebic is usually single, unilocular, subcapsular"
+          },
+          {
+            "dx": "Biliary cystadenoma",
+            "against": "Multiple lesions with fever; cystadenoma is a solitary cystic mass"
+          }
+        ],
+        "nextSteps": [
+          "Blood cultures and IV antibiotics",
+          "Percutaneous drainage of large or accessible collections",
+          "Screen for metastatic infection (ophthalmology exam, chest imaging)",
+          "Follow-up imaging to document resolution"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Multiphase axial CT of the liver in a febrile diabetic woman. There are multiple low-attenuation lesions in both lobes that are multiloculated, with enhancing rims and internal septa giving a cluster or honeycomb appearance. In this setting these are pyogenic liver abscesses. In a diabetic patient, hypervirulent Klebsiella is the classic organism, so I'd look for septic emboli in the lungs, endophthalmitis and septic thrombophlebitis. Necrotic metastases are less likely given the acute fever and septated cluster pattern, and an amebic abscess is usually single and unilocular. I'd recommend blood cultures, IV antibiotics, percutaneous drainage of the larger collections, an ophthalmology exam, and follow-up imaging.",
+        "mainWhere": "the liver"
+      }
+    },
+    {
+      "id": "p1-pmc13816813",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-051",
+      "category": "Abdominal",
+      "subspecialty": "Kidney/ureter/bladder",
+      "topic": "Emphysematous pyelonephritis",
+      "modality": "CT",
+      "mustCall": true,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Emphysematous pyelonephritis of the right kidney (class 2) with a renal calculus",
+      "clinicalCue": "30-year-old man with type 2 diabetes and a neurogenic bladder, admitted with fever, malaise, generalized edema and rising creatinine.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-051/ABD-051-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-051/ABD-051-02.jpg"
+      ],
+      "imageNotes": [
+        "Axial non-contrast CT: gas within the right kidney (collecting system and parenchyma); free fluid and diffuse edema.",
+        "Coronal non-contrast CT: gas within the right kidney with a small renal calculus; gas confined to the kidney."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-051/ABD-051-01.jpg",
+          "role": "presenting",
+          "caption": "Axial non-contrast CT: gas within the right kidney (collecting system and parenchyma); free fluid and diffuse edema."
+        },
+        {
+          "file": "images/p1/ABD-051/ABD-051-02.jpg",
+          "role": "presenting",
+          "caption": "Coronal non-contrast CT: gas within the right kidney with a small renal calculus; gas confined to the kidney."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13816813",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13816813/",
+        "attribution": "Pilco-Paredes MB et al. Case Report: Emergency medical and urological management of emphysematous pyelonephritis complicated by acute kidney in…. Frontiers in medicine 2026. PMC13816813. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Gas within the right kidney (parenchyma/collecting system)",
+          "Emphysematous pyelonephritis in a diabetic patient",
+          "Gas confined to the kidney, without perinephric extension"
+        ],
+        "findingsNice": [
+          "Right renal calculus",
+          "Ascites/anasarca and subcutaneous edema",
+          "Check for obstruction (stent or nephrostomy)"
+        ],
+        "differential": [
+          {
+            "dx": "Emphysematous pyelitis",
+            "against": "Gas involves the renal parenchyma rather than only the collecting system"
+          },
+          {
+            "dx": "Gas from instrumentation or fistula",
+            "against": "No recent instrumentation of this kidney; febrile diabetic patient"
+          },
+          {
+            "dx": "Renal abscess",
+            "against": "Gas dissects through parenchyma rather than forming a rim-enhancing fluid collection"
+          }
+        ],
+        "nextSteps": [
+          "Emergency IV antibiotics and resuscitation; glucose control",
+          "Urgent urology: decompression (double-J stent or percutaneous nephrostomy/drain)",
+          "Nephrectomy if extensive gas or failure to improve",
+          "Repeat CT to assess response"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Emphysematous pyelonephritis",
+          "call": "Call the ED/medical team and urology now: emphysematous pyelonephritis of the right kidney needs urgent antibiotics and decompression."
+        },
+        "modelAnswer": "Axial and coronal non-contrast CT in a febrile young diabetic man with a neurogenic bladder and acute kidney injury. There is gas within the right kidney, involving the parenchyma and collecting system, and a small right renal calculus. The gas stays within the kidney without extension into the perinephric space. There's also free fluid and diffuse soft-tissue edema. In a diabetic patient this is emphysematous pyelonephritis, which is a urological emergency. Emphysematous pyelitis alone is less likely because the gas involves the parenchyma, and I'd confirm no recent instrumentation. I'd call the clinical team and urology now for immediate antibiotics and decompression with a stent or nephrostomy, with nephrectomy if it progresses.",
+        "mainWhere": "the right kidney"
+      }
+    },
+    {
+      "id": "p1-pmc8421185",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-052",
+      "category": "Abdominal",
+      "subspecialty": "Kidney/ureter/bladder",
+      "topic": "Intraperitoneal bladder rupture",
+      "modality": "CT cystogram",
+      "mustCall": true,
+      "difficulty": 2,
+      "ddxOptional": true,
+      "diagnosis": "Intraperitoneal bladder rupture on CT cystogram",
+      "clinicalCue": "40-year-old woman with prior cesarean sections and one week of worsening abdominal pain that suddenly became severe. A similar episode four years ago required surgery.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-052/ABD-052-01.jpg"
+      ],
+      "imageNotes": [
+        "Axial CT cystogram of the pelvis: contrast-filled bladder anteriorly with dense contrast layering in the peritoneal cavity posterior to the bladder (rectouterine pouch); a few foci of free air."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-052/ABD-052-01.jpg",
+          "role": "presenting",
+          "caption": "Axial CT cystogram of the pelvis: contrast-filled bladder anteriorly with dense contrast layering in the peritoneal cavity posterior to the bladder (rectouterine pouch); a few foci of free air."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC8421185",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8421185/",
+        "attribution": "Bartholomew R et al. A Case of Idiopathic Recurrent Spontaneous Bladder Rupture. Case reports in surgery 2021. PMC8421185. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Extravasated bladder contrast in the peritoneal cavity (outlining the pelvic recess/bowel)",
+          "Intraperitoneal bladder rupture"
+        ],
+        "findingsNice": [
+          "Small amount of free intraperitoneal air",
+          "Contrast distribution distinguishes intra- from extraperitoneal (perivesical, molar-tooth) rupture"
+        ],
+        "differential": [
+          {
+            "dx": "Extraperitoneal bladder rupture",
+            "against": "Contrast lies in the peritoneal recess behind the bladder rather than in the perivesical/prevesical space"
+          },
+          {
+            "dx": "Ascites or hemoperitoneum",
+            "against": "Fluid is as dense as bladder contrast after retrograde filling"
+          },
+          {
+            "dx": "Vesicouterine fistula",
+            "against": "Contrast is free in the peritoneal cavity rather than filling the uterine cavity"
+          }
+        ],
+        "nextSteps": [
+          "Urgent urology/surgery: intraperitoneal rupture needs operative repair",
+          "Bladder catheter drainage; antibiotics",
+          "Postoperative cystogram before catheter removal"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Intraperitoneal bladder rupture",
+          "call": "Call urology/surgery now: intraperitoneal bladder rupture requires operative repair."
+        },
+        "modelAnswer": "Axial CT cystogram of the pelvis in a woman with prior cesarean sections and sudden severe abdominal pain. The bladder is filled with contrast anteriorly, and there is dense contrast layering in the peritoneal cavity behind the bladder in the rectouterine pouch, with a few foci of free air. Contrast in the peritoneal recesses means intraperitoneal bladder rupture. Extraperitoneal rupture would put contrast in the perivesical and prevesical spaces, sometimes with a molar-tooth shape. Simple ascites wouldn't be as dense as the bladder contrast. Spontaneous rupture is rare; it's associated with prior surgery, radiation, intoxication or neurogenic bladder. Intraperitoneal rupture needs surgical repair, so I'd call urology now.",
+        "mainWhere": "the pelvis"
+      }
+    },
+    {
+      "id": "p1-pmc13574465",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-054",
+      "category": "Abdominal",
+      "subspecialty": "Male reproductive",
+      "topic": "Testicular torsion",
+      "modality": "US",
+      "mustCall": true,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Neonatal (extravaginal) testicular torsion",
+      "clinicalCue": "16-hour-old term boy admitted for jaundice; on routine examination the right hemiscrotum is enlarged and firm.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-054/ABD-054-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-054/ABD-054-02.jpg"
+      ],
+      "imageNotes": [
+        "Grayscale scrotal ultrasound: enlarged testis with markedly heterogeneous echotexture and hypoechoic areas, surrounded by a thickened echogenic rim.",
+        "Color Doppler ultrasound: no flow within the testis; flow only in the surrounding tunica/scrotal wall."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-054/ABD-054-01.jpg",
+          "role": "presenting",
+          "caption": "Grayscale scrotal ultrasound: enlarged testis with markedly heterogeneous echotexture and hypoechoic areas, surrounded by a thickened echogenic rim."
+        },
+        {
+          "file": "images/p1/ABD-054/ABD-054-02.jpg",
+          "role": "presenting",
+          "caption": "Color Doppler ultrasound: no flow within the testis; flow only in the surrounding tunica/scrotal wall."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13574465",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13574465/",
+        "attribution": "Abu-Sharikh G et al. Neonatal unilateral testicular torsion in the first 16 hours of life: A case report and literature review. Medicine 2026. PMC13574465. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Enlarged, heterogeneous right testis",
+          "Absent intratesticular flow on color Doppler (only peripheral flow)",
+          "Neonatal (extravaginal) testicular torsion"
+        ],
+        "findingsNice": [
+          "Peripheral rim of flow in the scrotal wall",
+          "Heterogeneity suggests the testis may already be nonviable",
+          "Examine the contralateral testis"
+        ],
+        "differential": [
+          {
+            "dx": "Neonatal scrotal hematoma or hemorrhage",
+            "against": "Enlarged testis with absent internal flow and heterogeneous parenchyma"
+          },
+          {
+            "dx": "Hydrocele",
+            "against": "Abnormal testicular parenchyma with no flow; not a simple fluid collection"
+          },
+          {
+            "dx": "Testicular tumor (e.g., teratoma)",
+            "against": "Acute firm swelling with absent flow rather than a vascular mass"
+          }
+        ],
+        "nextSteps": [
+          "Urgent pediatric urology: scrotal exploration",
+          "Contralateral orchidopexy to protect the other testis",
+          "Orchiectomy if nonviable at surgery"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Testicular torsion",
+          "call": "Call pediatric urology now: neonatal right testicular torsion with absent flow."
+        },
+        "modelAnswer": "Grayscale and color Doppler scrotal ultrasound in a one-day-old boy with a firm, enlarged right hemiscrotum. The right testis is enlarged with a markedly heterogeneous echotexture and hypoechoic areas, and on color Doppler there is no flow within the testis, only in the surrounding scrotal wall. This is neonatal, extravaginal testicular torsion. The heterogeneity suggests the testis may already be nonviable. A scrotal hematoma or a hydrocele are less likely because the testicular parenchyma itself is abnormal with no internal flow. This needs urgent pediatric urology: scrotal exploration, and fixation of the contralateral testis, since bilateral or asynchronous torsion can occur. I'd call urology now.",
+        "mainWhere": "the right hemiscrotum"
+      }
+    },
+    {
+      "id": "p1-pmc11620711",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-055",
+      "category": "Abdominal",
+      "subspecialty": "Male reproductive",
+      "topic": "Testicular seminoma",
+      "modality": "US",
+      "mustCall": false,
+      "difficulty": 1,
+      "ddxOptional": false,
+      "diagnosis": "Testicular seminoma (large heterogeneous left testicular mass)",
+      "clinicalCue": "30-year-old man with a firm left scrotal mass, a large left upper quadrant abdominal mass and 50 pounds of weight loss over a year.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-055/ABD-055-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-055/ABD-055-02.jpg"
+      ],
+      "imageNotes": [
+        "Sagittal scrotal ultrasound: large heterogeneous solid mass replacing the left testis.",
+        "Transverse scrotal ultrasound: the same large heterogeneous solid intratesticular mass."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-055/ABD-055-01.jpg",
+          "role": "presenting",
+          "caption": "Sagittal scrotal ultrasound: large heterogeneous solid mass replacing the left testis."
+        },
+        {
+          "file": "images/p1/ABD-055/ABD-055-02.jpg",
+          "role": "presenting",
+          "caption": "Transverse scrotal ultrasound: the same large heterogeneous solid intratesticular mass."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC11620711",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11620711/",
+        "attribution": "Sivanandam A et al. Tumor Lysis Syndrome in a 30-Year-Old Male With Metastatic Seminoma: A Case Report. Cureus 2024. PMC11620711. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Large heterogeneous solid intratesticular mass replacing the left testis",
+          "Testicular germ cell tumor (seminoma) until proven otherwise"
+        ],
+        "findingsNice": [
+          "Abdominal mass suggests bulky retroperitoneal nodal metastases (left renal hilar/para-aortic drainage)",
+          "Check for tumor lysis risk with bulky disease"
+        ],
+        "differential": [
+          {
+            "dx": "Nonseminomatous germ cell tumor",
+            "against": "Seminomas tend to be more homogeneous and hypoechoic; NSGCT are more cystic/calcified. Tumor markers and histology decide"
+          },
+          {
+            "dx": "Lymphoma",
+            "against": "Patient age 30; lymphoma typically affects older men and is often bilateral"
+          },
+          {
+            "dx": "Orchitis or abscess",
+            "against": "No acute inflammatory presentation; mass replaces the testis"
+          }
+        ],
+        "nextSteps": [
+          "Tumor markers: AFP, beta-hCG, LDH",
+          "CT chest/abdomen/pelvis for staging (retroperitoneal nodes)",
+          "Urology: radical inguinal orchiectomy (no scrotal biopsy)",
+          "Oncology; tumor lysis precautions if bulky disease"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Sagittal and transverse scrotal ultrasound in a 30-year-old man with a scrotal mass, an abdominal mass and weight loss. There is a large, heterogeneous, solid mass replacing the left testis. Any solid intratesticular mass in a young man is a germ cell tumor until proven otherwise, and seminoma is the most common. A nonseminomatous tumor is possible; markers and histology decide. Lymphoma is less likely at this age. The abdominal mass is most likely bulky retroperitoneal nodal metastasis, because the left testis drains to the left para-aortic nodes near the renal hilum. I'd recommend tumor markers (AFP, beta-hCG, LDH), CT staging of the chest, abdomen and pelvis, and radical inguinal orchiectomy, not scrotal biopsy.",
+        "mainWhere": "the left testis"
+      }
+    },
+    {
+      "id": "p1-pmc13076940",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "BR-001",
+      "category": "Breast",
+      "subspecialty": "Altered breast",
+      "topic": "Intracapsular silicone implant rupture",
+      "modality": "MRI",
+      "mustCall": false,
+      "difficulty": 1,
+      "ddxOptional": true,
+      "diagnosis": "Left intracapsular silicone implant rupture (linguine sign)",
+      "clinicalCue": "Woman with 7-year-old silicone breast implants; possible abnormality on a breast ultrasound done during pregnancy. Postpartum MRI.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/BR-001/BR-001-01.jpg"
+      ],
+      "imageNotes": [
+        "Axial fluid-sensitive breast MRI: right implant intact; left implant contains multiple curvilinear low-signal lines floating within the silicone (linguine sign), with peri-implant fluid."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/BR-001/BR-001-01.jpg",
+          "role": "presenting",
+          "caption": "Axial fluid-sensitive breast MRI: right implant intact; left implant contains multiple curvilinear low-signal lines floating within the silicone (linguine sign), with peri-implant fluid."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13076940",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13076940/",
+        "attribution": "Nguyễn NM et al. Asymptomatic breast implant rupture detected in pregnancy: a case report and a management pathway. Journal of surgical case reports 2026. PMC13076940. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Multiple curvilinear low-signal lines within the left implant (linguine sign)",
+          "Left intracapsular silicone implant rupture"
+        ],
+        "findingsNice": [
+          "Right implant intact",
+          "Small peri-implant fluid collection",
+          "Look for extracapsular silicone in breast tissue and axillary nodes"
+        ],
+        "differential": [
+          {
+            "dx": "Radial folds of an intact implant",
+            "against": "Folds attach to the shell periphery; here the lines float freely within the silicone"
+          },
+          {
+            "dx": "Extracapsular rupture",
+            "against": "No silicone seen outside the fibrous capsule on this image"
+          },
+          {
+            "dx": "Gel bleed",
+            "against": "Collapsed shell visible as floating lines, not just a tiny amount of silicone outside an intact shell"
+          }
+        ],
+        "nextSteps": [
+          "Plastic surgery referral for explantation/exchange",
+          "Silicone-specific sequences to check for extracapsular silicone",
+          "Ultrasound of axillae for silicone nodes if symptomatic"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Axial fluid-sensitive breast MRI in a woman with silicone implants. The right implant looks intact. Within the left implant there are multiple curvilinear low-signal lines floating within the silicone, the linguine sign, with a small peri-implant fluid collection. This is intracapsular rupture of the left implant: the shell has collapsed but the silicone is still contained by the fibrous capsule. Radial folds are the main mimic, but they attach to the periphery of the shell rather than floating centrally. I don't see silicone outside the capsule on this image, but I'd check silicone-specific sequences and the axillae for extracapsular spread. I'd recommend plastic surgery referral for implant removal or exchange.",
+        "mainWhere": "the left breast implant"
+      },
+      "spoilerReviewed": [
+        "silicone",
+        "implant"
+      ]
+    },
+    {
+      "id": "p1-pmc12831948",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "BR-017",
+      "category": "Breast",
+      "subspecialty": "Axilla",
+      "topic": "Metastatic axillary lymphadenopathy",
+      "modality": "US/Mammo",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Bilateral axillary nodal metastases from occult (lobular) breast cancer",
+      "clinicalCue": "67-year-old woman with five weeks of left axillary swelling. No palpable breast lumps.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/BR-017/BR-017-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/BR-017/BR-017-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/BR-017/BR-017-03.jpg"
+      ],
+      "imageNotes": [
+        "Right MLO mammogram: enlarged, dense axillary lymph node without a fatty hilum; no breast mass.",
+        "Left MLO mammogram: large, round, dense axillary lymph node; no breast mass.",
+        "Axial contrast-enhanced breast MRI: enlarged enhancing axillary nodes, larger on the left; no enhancing breast lesion."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/BR-017/BR-017-01.jpg",
+          "role": "presenting",
+          "caption": "Right MLO mammogram: enlarged, dense axillary lymph node without a fatty hilum; no breast mass."
+        },
+        {
+          "file": "images/p1/BR-017/BR-017-02.jpg",
+          "role": "presenting",
+          "caption": "Left MLO mammogram: large, round, dense axillary lymph node; no breast mass."
+        },
+        {
+          "file": "images/p1/BR-017/BR-017-03.jpg",
+          "role": "presenting",
+          "caption": "Axial contrast-enhanced breast MRI: enlarged enhancing axillary nodes, larger on the left; no enhancing breast lesion."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12831948",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12831948/",
+        "attribution": "Khoo WSK et al. Contralateral Axillary Metastasis With Synchronous Ipsilateral Axillary Metastasis From Occult Breast Cancer: A Case Re…. Cureus 2025. PMC12831948. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Enlarged dense axillary lymph nodes with loss of fatty hilum, bilateral (left larger)",
+          "No mammographic or MRI breast primary (occult breast cancer)"
+        ],
+        "findingsNice": [
+          "Consider lymphoma and other primaries (lung, melanoma, ovarian) for bilateral nodes",
+          "MRI is the test to search for an occult primary"
+        ],
+        "differential": [
+          {
+            "dx": "Lymphoma",
+            "against": "Possible; nodal biopsy decides. Bilateral axillary nodes without other nodal stations seen here"
+          },
+          {
+            "dx": "Reactive lymphadenopathy",
+            "against": "Nodes are large, round and dense without a fatty hilum"
+          },
+          {
+            "dx": "Metastases from a non-breast primary (lung, melanoma, ovarian)",
+            "against": "Needs histology and receptor/immunostains"
+          }
+        ],
+        "nextSteps": [
+          "Ultrasound-guided core biopsy of the largest axillary node (with immunohistochemistry)",
+          "Breast MRI to search for the primary (done here: negative)",
+          "Staging CT/PET; oncology and breast surgery referral"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Bilateral MLO mammograms and an axial contrast-enhanced breast MRI in a 67-year-old woman with left axillary swelling. Both axillae contain enlarged, round, dense lymph nodes with loss of the fatty hilum, larger on the left. I don't see a mass, distortion or suspicious calcifications in either breast, and the MRI shows enhancing axillary nodes without an enhancing breast lesion. This is suspicious axillary lymphadenopathy. The main differential is occult breast cancer versus lymphoma, with metastases from another primary such as lung, melanoma or ovarian also possible. Reactive nodes are unlikely given their size and shape. I'd recommend ultrasound-guided core biopsy of the largest node with immunohistochemistry. Here the biopsy showed lobular breast cancer, so this is occult breast cancer with nodal metastases.",
+        "mainWhere": "both axillae"
+      },
+      "spoilerReviewed": [
+        "axillary"
+      ]
+    },
+    {
+      "id": "p1-pmc10519646",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "BR-045",
+      "category": "Breast",
+      "subspecialty": "Male breast",
+      "topic": "Male breast cancer",
+      "modality": "Mammo/US",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Male breast carcinoma (metaplastic) with axillary nodal metastasis",
+      "clinicalCue": "Man in his early thirties with a left breast lump for more than six months; enlarged left axillary nodes on examination.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/BR-045/BR-045-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/BR-045/BR-045-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/BR-045/BR-045-03.jpg"
+      ],
+      "imageNotes": [
+        "Left mammogram (CC): high-density lobulated retroareolar mass, slightly eccentric to the nipple.",
+        "Left mammogram (MLO): dense mass with a large lobulated axillary lymph node.",
+        "Left breast ultrasound: hypoechoic lobulated solid mass with internal echogenic foci."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/BR-045/BR-045-01.jpg",
+          "role": "presenting",
+          "caption": "Left mammogram (CC): high-density lobulated retroareolar mass, slightly eccentric to the nipple."
+        },
+        {
+          "file": "images/p1/BR-045/BR-045-02.jpg",
+          "role": "presenting",
+          "caption": "Left mammogram (MLO): dense mass with a large lobulated axillary lymph node."
+        },
+        {
+          "file": "images/p1/BR-045/BR-045-03.jpg",
+          "role": "presenting",
+          "caption": "Left breast ultrasound: hypoechoic lobulated solid mass with internal echogenic foci."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC10519646",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 3.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10519646/",
+        "attribution": "Kanwal MA et al. Unraveling Stigmas of Male Breast Carcinoma: A Singular Case of Advanced Metaplastic Breast Carcinoma in a Young Male. Cureus 2023. PMC10519646. CC BY 3.0."
+      },
+      "key": {
+        "findingsMust": [
+          "High-density lobulated retroareolar mass in the left male breast",
+          "Suspicious enlarged left axillary lymph node",
+          "Hypoechoic solid lobulated mass on ultrasound: BI-RADS 5"
+        ],
+        "findingsNice": [
+          "Eccentric to the nipple (unlike gynecomastia)",
+          "Few microcalcifications/internal echogenic foci"
+        ],
+        "differential": [
+          {
+            "dx": "Gynecomastia",
+            "against": "Discrete lobulated high-density mass rather than flame-shaped subareolar tissue centered on the nipple; abnormal axillary node"
+          },
+          {
+            "dx": "Abscess or fat necrosis",
+            "against": "Six-month painless lump with solid mass and abnormal node"
+          },
+          {
+            "dx": "Lymphoma or metastasis",
+            "against": "Possible; biopsy decides"
+          }
+        ],
+        "nextSteps": [
+          "Ultrasound-guided core biopsy of the mass and the axillary node",
+          "Staging imaging; oncology and breast surgery referral",
+          "Genetic counseling (BRCA2) for a young man with breast cancer"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Left mammogram and breast ultrasound in a man in his early thirties with a left breast lump and palpable axillary nodes. There is a high-density, lobulated retroareolar mass, eccentric to the nipple, and a large lobulated axillary lymph node. On ultrasound the mass is hypoechoic, solid and lobulated with a few internal echogenic foci. This is highly suspicious for male breast cancer with axillary nodal metastasis, BI-RADS 5. Gynecomastia is the main mimic, but that is flame-shaped subareolar tissue centered behind the nipple, not a discrete mass with an abnormal node. I'd recommend ultrasound-guided core biopsy of the mass and node, staging, and genetic counseling for BRCA2 given his age.",
+        "mainWhere": "the left breast and axilla"
+      },
+      "spoilerReviewed": [
+        "axillary"
+      ]
+    },
+    {
+      "id": "p1-pmc12679500",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "CT-009",
+      "category": "Cardiothoracic",
+      "subspecialty": "Acute",
+      "topic": "Feeding tube in the bronchus",
+      "modality": "Radiograph",
+      "mustCall": true,
+      "difficulty": 1,
+      "ddxOptional": true,
+      "diagnosis": "Nasogastric tube malpositioned in the right main/intermedius bronchus",
+      "clinicalCue": "89-year-old man in respiratory distress after a nasogastric tube was replaced. Radiograph to check tube position before feeding.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/CT-009/CT-009-01.jpg"
+      ],
+      "imageNotes": [
+        "Frontal chest radiograph: enteric tube coils in the upper chest and its tip projects over the right main/intermedius bronchus rather than below the diaphragm; bilateral airspace opacities."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/CT-009/CT-009-01.jpg",
+          "role": "presenting",
+          "caption": "Frontal chest radiograph: enteric tube coils in the upper chest and its tip projects over the right main/intermedius bronchus rather than below the diaphragm; bilateral airspace opacities."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12679500",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12679500/",
+        "attribution": "Kermanshah A et al. Radiologic Assessment of Malpositioned Indwelling Catheters and Medical Devices: A Retrospective Case Series With Picto…. Cureus 2025. PMC12679500. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Enteric tube follows the airway with tip over the right main/bronchus intermedius, not below the diaphragm",
+          "Malpositioned nasogastric tube in the right bronchial tree"
+        ],
+        "findingsNice": [
+          "Tube is coiled in the upper chest",
+          "Bilateral airspace opacities (aspiration/edema)",
+          "Check for pneumothorax"
+        ],
+        "differential": [
+          {
+            "dx": "Tube in the esophagus",
+            "against": "Esophageal tube stays midline and crosses the diaphragm; this one deviates along the right bronchus"
+          },
+          {
+            "dx": "Tube in the stomach projecting over the chest",
+            "against": "Tip is above the diaphragm over the right hilum"
+          }
+        ],
+        "nextSteps": [
+          "Do not use the tube; remove it and reinsert",
+          "Confirm new position radiographically before feeding",
+          "Check for pneumothorax after removal"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Nasogastric tube in the airway",
+          "call": "Call the clinical team now: the nasogastric tube is in the right bronchus; do not feed or give medications through it; remove and reposition."
+        },
+        "modelAnswer": "Frontal chest radiograph after nasogastric tube placement in an elderly man in respiratory distress. The enteric tube coils in the upper chest and then follows the right main bronchus, with its tip projecting over the bronchus intermedius rather than crossing the diaphragm into the stomach. This is a nasogastric tube malpositioned in the airway. There are also bilateral airspace opacities, and I'd look for a pneumothorax. An esophageal tube would stay midline and pass below the diaphragm. This is a critical finding: anything given through it goes into the lung. I'd call the clinical team now to say not to use the tube and to remove and replace it, with a repeat radiograph before feeding.",
+        "mainWhere": "the right hilum"
+      },
+      "spoilerReviewed": [
+        "nasogastric"
+      ]
+    },
+    {
+      "id": "p1-pmc9090303",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "CT-010",
+      "category": "Cardiothoracic",
+      "subspecialty": "Acute",
+      "topic": "Esophageal rupture (Boerhaave)",
+      "modality": "CT/esophagram",
+      "mustCall": true,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Distal esophageal rupture (Boerhaave) with contrast extravasation into the right mediastinum/hemithorax",
+      "clinicalCue": "64-year-old man with a history of alcohol use disorder and sudden chest and abdominal pain after eating; intubated in transit.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/CT-010/CT-010-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/CT-010/CT-010-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/CT-010/CT-010-03.jpg"
+      ],
+      "imageNotes": [
+        "Axial CT, lung window: pneumomediastinum around the esophagus with bilateral pleural effusions and consolidation.",
+        "Axial CT after water-soluble oral contrast: contrast extravasating from the distal esophagus into the right mediastinum/hemithorax; pneumomediastinum; bilateral effusions.",
+        "Axial CT lower: extravasated contrast and air in the mediastinum adjacent to the distal esophagus."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/CT-010/CT-010-01.jpg",
+          "role": "presenting",
+          "caption": "Axial CT, lung window: pneumomediastinum around the esophagus with bilateral pleural effusions and consolidation."
+        },
+        {
+          "file": "images/p1/CT-010/CT-010-02.jpg",
+          "role": "presenting",
+          "caption": "Axial CT after water-soluble oral contrast: contrast extravasating from the distal esophagus into the right mediastinum/hemithorax; pneumomediastinum; bilateral effusions."
+        },
+        {
+          "file": "images/p1/CT-010/CT-010-03.jpg",
+          "role": "presenting",
+          "caption": "Axial CT lower: extravasated contrast and air in the mediastinum adjacent to the distal esophagus."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC9090303",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 3.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9090303/",
+        "attribution": "Anand R et al. Above and Below the Diaphragm: A Previously Undescribed Case of Recurrent Boerhaave Syndrome Diagnosed With Computerize…. Cureus 2022. PMC9090303. CC BY 3.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Pneumomediastinum",
+          "Extravasation of oral contrast from the distal esophagus into the mediastinum/right pleural space",
+          "Pleural effusions (bilateral)"
+        ],
+        "findingsNice": [
+          "Consolidation in the lower lobes",
+          "Prior left-sided rupture repair (recurrent Boerhaave)",
+          "Look for hydropneumothorax and mediastinitis"
+        ],
+        "differential": [
+          {
+            "dx": "Spontaneous pneumomediastinum (Macklin)",
+            "against": "Contrast extravasation from the esophagus with effusions"
+          },
+          {
+            "dx": "Perforated peptic ulcer",
+            "against": "Air and contrast are in the mediastinum and pleura, not free intraperitoneal"
+          },
+          {
+            "dx": "Aortic dissection",
+            "against": "No intimal flap; mediastinal air and leaking oral contrast"
+          }
+        ],
+        "nextSteps": [
+          "Emergent thoracic surgery",
+          "NPO, broad-spectrum antibiotics and antifungals, resuscitation",
+          "Chest tube drainage of contaminated effusions",
+          "Endoscopic stent or surgical repair depending on timing and contamination"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Esophageal perforation",
+          "call": "Call thoracic surgery and the ICU now: distal esophageal rupture with contrast leaking into the mediastinum and right pleural space."
+        },
+        "modelAnswer": "Axial CT of the chest in a man with alcohol use disorder and sudden chest and abdominal pain after eating. There's pneumomediastinum around the esophagus, bilateral pleural effusions and lower-lobe consolidation. After water-soluble oral contrast, contrast leaks from the distal esophagus into the right mediastinum and hemithorax. This is a distal esophageal rupture, Boerhaave syndrome; here it's recurrent, after a prior left-sided repair. Spontaneous pneumomediastinum wouldn't show leaking oral contrast or effusions, and a perforated ulcer would give free intraperitoneal air. This is critical, with high mortality from mediastinitis, so I'd call thoracic surgery and the ICU now. Management is NPO, broad-spectrum antibiotics, chest drainage, and surgical or endoscopic repair.",
+        "mainWhere": "the mediastinum"
+      }
+    },
+    {
+      "id": "p1-pmc4468172",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "CT-033",
+      "category": "Cardiothoracic",
+      "subspecialty": "Infection",
+      "topic": "Empyema (split pleura sign)",
+      "modality": "CT",
+      "mustCall": false,
+      "difficulty": 1,
+      "ddxOptional": false,
+      "diagnosis": "Empyema with split pleura sign",
+      "clinicalCue": "Adult with pneumonia, persistent fever and a pleural effusion on chest radiograph.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/CT-033/CT-033-01.jpg"
+      ],
+      "imageNotes": [
+        "Axial contrast chest CT: loculated lenticular right posterior pleural collection with enhancing, thickened visceral and parietal pleura separated by fluid (split pleura sign); compressed adjacent lung."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/CT-033/CT-033-01.jpg",
+          "role": "presenting",
+          "caption": "Axial contrast chest CT: loculated lenticular right posterior pleural collection with enhancing, thickened visceral and parietal pleura separated by fluid (split pleura sign); compressed adjacent lung."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC4468172",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4468172/",
+        "attribution": "Tsujimoto N et al. A Simple Method for Differentiating Complicated Parapneumonic Effusion/Empyema from Parapneumonic Effusion Using the Sp…. PloS one 2015. PMC4468172. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Loculated lenticular right pleural collection",
+          "Enhancing thickened visceral and parietal pleura separated by fluid (split pleura sign)",
+          "Empyema / complicated parapneumonic effusion"
+        ],
+        "findingsNice": [
+          "Compression of adjacent lung (obtuse angles, displaces rather than destroys lung)",
+          "Look for gas (bronchopleural fistula) and extrapleural fat thickening"
+        ],
+        "differential": [
+          {
+            "dx": "Simple parapneumonic effusion",
+            "against": "Loculated, lenticular collection with enhancing split pleura"
+          },
+          {
+            "dx": "Lung abscess",
+            "against": "Lenticular shape with obtuse margins and split pleura, compressing rather than destroying lung; abscess is round with thick irregular wall and acute angles"
+          },
+          {
+            "dx": "Malignant pleural effusion",
+            "against": "Smooth pleural thickening without nodularity in a febrile patient with pneumonia"
+          }
+        ],
+        "nextSteps": [
+          "Chest tube (image-guided) drainage; send fluid (pH, glucose, LDH, Gram stain/culture)",
+          "Antibiotics; consider intrapleural fibrinolytics",
+          "Thoracic surgery (VATS decortication) if drainage fails"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Axial contrast-enhanced chest CT in a febrile patient with pneumonia. There's a loculated, lenticular collection in the right posterior pleural space. The visceral and parietal pleura are both thickened and enhancing, separated by the fluid: the split pleura sign. The collection compresses the adjacent lung. This is an empyema or complicated parapneumonic effusion. A lung abscess is the key differential, but an abscess is round with a thick irregular wall, acute angles with the chest wall, and destroys lung rather than displacing it. A simple parapneumonic effusion wouldn't be loculated with enhancing split pleura. I'd recommend image-guided chest tube drainage with fluid analysis and culture, continued antibiotics, fibrinolytics if needed, and surgical decortication if drainage fails.",
+        "mainWhere": "the right pleural space"
+      },
+      "spoilerReviewed": [
+        "pleura"
+      ]
+    },
+    {
+      "id": "p1-pmc13220499",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "CT-054",
+      "category": "Cardiothoracic",
+      "subspecialty": "Mediastinal",
+      "topic": "Thymoma",
+      "modality": "CT",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Thymoma (type A) presenting as a rim-calcified anterior mediastinal nodule",
+      "clinicalCue": "74-year-old man with an abnormality on a chest CT done for another reason.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/CT-054/CT-054-01.jpg"
+      ],
+      "imageNotes": [
+        "Axial contrast chest CT at the aortic arch level: well-circumscribed round soft-tissue nodule in the anterior mediastinum (prevascular space) with peripheral curvilinear calcification."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/CT-054/CT-054-01.jpg",
+          "role": "presenting",
+          "caption": "Axial contrast chest CT at the aortic arch level: well-circumscribed round soft-tissue nodule in the anterior mediastinum (prevascular space) with peripheral curvilinear calcification."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13220499",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13220499/",
+        "attribution": "Tobari K et al. Multiple lung metastases from typical type A thymoma after long-term follow-up: a case report. Journal of cardiothoracic surgery 2026. PMC13220499. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Well-circumscribed round anterior (prevascular) mediastinal soft-tissue nodule",
+          "Peripheral/curvilinear calcification",
+          "Thymoma (thymic epithelial tumor) as the leading diagnosis in an older adult"
+        ],
+        "findingsNice": [
+          "No invasion of adjacent vessels or pleural drop metastases seen",
+          "Ask about myasthenia gravis and other paraneoplastic syndromes"
+        ],
+        "differential": [
+          {
+            "dx": "Thymic cyst",
+            "against": "Soft-tissue (enhancing) contents rather than fluid; confirm with MRI"
+          },
+          {
+            "dx": "Lymphoma",
+            "against": "Solitary well-circumscribed calcified nodule in an older man; lymphoma is lobulated, often with other nodes and calcifies only after treatment"
+          },
+          {
+            "dx": "Teratoma / germ cell tumor",
+            "against": "No fat or fluid components; patient older"
+          },
+          {
+            "dx": "Thymic hyperplasia",
+            "against": "Round focal mass rather than diffuse triangular gland preserving its shape"
+          }
+        ],
+        "nextSteps": [
+          "Chest MRI (in/out of phase, T2) to characterize if uncertain",
+          "Thoracic surgery: thymectomy for a resectable thymoma (biopsy usually avoided)",
+          "Check for myasthenia gravis (anti-AChR antibodies)",
+          "Long-term surveillance; rare late recurrence/metastasis"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Axial contrast-enhanced chest CT at the level of the aortic arch in a 74-year-old man. There is a well-circumscribed, round soft-tissue nodule in the anterior, prevascular mediastinum with peripheral curvilinear calcification. I don't see invasion of the adjacent vessels or pleural nodules. In an older adult, a solitary well-defined anterior mediastinal mass is most likely a thymic epithelial tumor, a thymoma. A thymic cyst is the main alternative, which MRI can sort out; lymphoma is usually lobulated with other nodes and doesn't calcify before treatment, and there's no fat to suggest a teratoma. I'd ask about myasthenia gravis and recommend thoracic surgical referral for thymectomy, with MRI first if characterization is uncertain.",
+        "mainWhere": "the anterior mediastinum"
+      }
+    },
+    {
+      "id": "p1-pmc13830838",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "MSK-001",
+      "category": "MSK",
+      "subspecialty": "Arthropathy",
+      "topic": "Rheumatoid arthritis",
+      "modality": "Radiograph",
+      "mustCall": false,
+      "difficulty": 1,
+      "ddxOptional": false,
+      "diagnosis": "Advanced rheumatoid arthritis of both hands and wrists",
+      "clinicalCue": "60-year-old woman with many years of symmetric hand and wrist pain, swelling and progressive deformity.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-001/MSK-001-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-001/MSK-001-02.jpg"
+      ],
+      "imageNotes": [
+        "PA radiograph of the left hand: carpal joint space loss and erosions with carpal collapse, MCP subluxation with ulnar deviation, periarticular osteopenia.",
+        "PA radiograph of the right hand: similar symmetric carpal destruction, MCP erosions/subluxation and ulnar deviation."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/MSK-001/MSK-001-01.jpg",
+          "role": "presenting",
+          "caption": "PA radiograph of the left hand: carpal joint space loss and erosions with carpal collapse, MCP subluxation with ulnar deviation, periarticular osteopenia."
+        },
+        {
+          "file": "images/p1/MSK-001/MSK-001-02.jpg",
+          "role": "presenting",
+          "caption": "PA radiograph of the right hand: similar symmetric carpal destruction, MCP erosions/subluxation and ulnar deviation."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13830838",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13830838/",
+        "attribution": "Huang YH et al. Treg Recovery During Adjunctive Molecular Hydrogen Therapy in Refractory Rheumatoid Arthritis With Recurrent Sepsis: A…. Clinical medicine insights. Case reports 2026. PMC13830838. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Symmetric, bilateral involvement of the wrists and MCP joints",
+          "Marginal erosions with uniform joint space loss, carpal collapse/destruction",
+          "MCP subluxation with ulnar deviation; periarticular osteopenia; no osteophytes"
+        ],
+        "findingsNice": [
+          "Relative sparing of DIP joints",
+          "Check the ulnar styloid and cervical spine (atlantoaxial instability) before anesthesia"
+        ],
+        "differential": [
+          {
+            "dx": "Psoriatic arthritis",
+            "against": "Proximal, symmetric distribution with osteopenia; no DIP-predominant erosions, periostitis or pencil-in-cup"
+          },
+          {
+            "dx": "Erosive osteoarthritis",
+            "against": "Central erosions of DIP/PIP with osteophytes, not carpal and MCP disease"
+          },
+          {
+            "dx": "CPPD arthropathy",
+            "against": "No chondrocalcinosis; CPPD favors radiocarpal and 2nd-3rd MCP with hook osteophytes"
+          },
+          {
+            "dx": "Gout",
+            "against": "No punched-out erosions with overhanging edges or tophi"
+          }
+        ],
+        "nextSteps": [
+          "Rheumatology for disease-modifying therapy",
+          "Cervical spine flexion/extension radiographs for atlantoaxial instability",
+          "Hand surgery referral for functional deformity"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Bilateral PA hand radiographs in a 60-year-old woman with long-standing symmetric hand and wrist pain. The findings are symmetric. The wrists show marked joint space loss with erosions and carpal collapse, and at the MCP joints there are erosions with subluxation and ulnar deviation. There is periarticular osteopenia and no osteophytes. The distribution, carpal and MCP predominant and bilateral with osteopenia, is classic for advanced rheumatoid arthritis. Psoriatic arthritis would favor the DIPs with periostitis, erosive osteoarthritis has central erosions with osteophytes in the interphalangeal joints, and CPPD would show chondrocalcinosis and hook osteophytes. I'd recommend rheumatology management and cervical spine flexion-extension views to check for atlantoaxial instability.",
+        "mainWhere": "both hands and wrists"
+      }
+    },
+    {
+      "id": "p1-pmc13845279",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "MSK-007",
+      "category": "MSK",
+      "subspecialty": "Arthropathy",
+      "topic": "Neuropathic (Charcot) joint",
+      "modality": "Radiograph/MRI",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Neuropathic (Charcot) shoulder from cervical syringomyelia",
+      "clinicalCue": "55-year-old woman with progressive, painless swelling of the right shoulder.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-007/MSK-007-01.jpg"
+      ],
+      "imageNotes": [
+        "AP radiograph of the right shoulder: near-complete resorption of the humeral head and neck and glenoid, with a sharply cut-off humeral shaft, fragmented debris and soft-tissue swelling."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/MSK-007/MSK-007-01.jpg",
+          "role": "presenting",
+          "caption": "AP radiograph of the right shoulder: near-complete resorption of the humeral head and neck and glenoid, with a sharply cut-off humeral shaft, fragmented debris and soft-tissue swelling."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13845279",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13845279/",
+        "attribution": "Lamichhane S et al. Charcot Shoulder Unmasked: Neuropathic Osteolysis Secondary to Chiari I–Associated Syringomyelia. Clinical case reports 2026. PMC13845279. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Near-complete destruction/resorption of the humeral head, neck and glenoid",
+          "Sharp 'surgically amputated' humeral margin with scattered bony debris and soft-tissue swelling",
+          "Neuropathic (Charcot) shoulder; look for a cervical syrinx"
+        ],
+        "findingsNice": [
+          "Painless presentation out of proportion to destruction",
+          "Atrophic pattern (resorption) typical of upper-limb Charcot"
+        ],
+        "differential": [
+          {
+            "dx": "Septic arthritis/osteomyelitis",
+            "against": "Painless, slowly progressive; no fever; debris and sharp resorption rather than ill-defined destruction"
+          },
+          {
+            "dx": "Tumor (e.g., chondrosarcoma, metastasis)",
+            "against": "Joint-centered destruction of both sides with debris rather than a mass arising in one bone"
+          },
+          {
+            "dx": "Rapidly destructive osteoarthritis",
+            "against": "Possible, but painful; the painless course and debris suggest neuropathy"
+          },
+          {
+            "dx": "Milwaukee shoulder",
+            "against": "Older women with large effusions and rotator cuff tear; less osseous resorption"
+          }
+        ],
+        "nextSteps": [
+          "MRI of the cervical spine (syringomyelia, Chiari)",
+          "Joint aspiration/biopsy if infection cannot be excluded clinically",
+          "Neurosurgical evaluation; orthopedic management is difficult"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "AP radiograph of the right shoulder in a woman with progressive, painless shoulder swelling. The humeral head and neck and much of the glenoid have been resorbed, leaving a sharply cut-off humeral shaft, with scattered bony debris and marked soft-tissue swelling. Joint destruction this severe in a painless shoulder is a neuropathic, Charcot joint. In the upper limb that means a cervical syrinx until proven otherwise. Infection is the important differential, so I'd correlate for fever and aspirate if there's any doubt; a tumor would arise from one bone rather than destroy both sides of the joint with debris. I'd recommend MRI of the cervical spine to look for syringomyelia and Chiari malformation, and neurosurgical evaluation.",
+        "mainWhere": "the right shoulder"
+      }
+    },
+    {
+      "id": "p1-pmc12355201",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "MSK-019",
+      "category": "MSK",
+      "subspecialty": "Infection",
+      "topic": "Diabetic foot osteomyelitis",
+      "modality": "MRI/radiograph",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Diabetic foot ulcer with cuboid and fifth metatarsal base osteomyelitis",
+      "clinicalCue": "70-year-old man with poorly controlled type 2 diabetes, neuropathy and a nonhealing plantar foot wound; persistent bacteremia.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-019/MSK-019-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-019/MSK-019-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-019/MSK-019-03.jpg"
+      ],
+      "imageNotes": [
+        "Axial MRI of the left foot: plantar lateral soft-tissue defect (ulcer) containing gas, abutting the cuboid.",
+        "Coronal MRI: ulcer tract reaching bone with abnormal marrow signal of the cuboid and fifth metatarsal base.",
+        "Sagittal MRI: plantar ulcer extending to the cuboid with marrow edema and low T1 signal in the underlying bone."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/MSK-019/MSK-019-01.jpg",
+          "role": "presenting",
+          "caption": "Axial MRI of the left foot: plantar lateral soft-tissue defect (ulcer) containing gas, abutting the cuboid."
+        },
+        {
+          "file": "images/p1/MSK-019/MSK-019-02.jpg",
+          "role": "presenting",
+          "caption": "Coronal MRI: ulcer tract reaching bone with abnormal marrow signal of the cuboid and fifth metatarsal base."
+        },
+        {
+          "file": "images/p1/MSK-019/MSK-019-03.jpg",
+          "role": "presenting",
+          "caption": "Sagittal MRI: plantar ulcer extending to the cuboid with marrow edema and low T1 signal in the underlying bone."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12355201",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12355201/",
+        "attribution": "Baroud S et al. Successful Treatment of Refractory Methicillin-Sensitive Staphylococcus aureus Osteomyelitis With Ceftaroline Fosamil i…. Cureus 2025. PMC12355201. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Plantar lateral midfoot ulcer/sinus tract with gas extending to bone",
+          "Abnormal marrow signal (edema with confluent low T1) in the cuboid and fifth metatarsal base contiguous with the ulcer",
+          "Osteomyelitis"
+        ],
+        "findingsNice": [
+          "Look for abscess and septic arthritis",
+          "Charcot changes may coexist; contiguity with an ulcer favors infection"
+        ],
+        "differential": [
+          {
+            "dx": "Neuropathic (Charcot) arthropathy",
+            "against": "Marrow signal is contiguous with an ulcer and confluent low T1; Charcot favors subchondral, joint-centered edema at the Lisfranc/Chopart joints without an ulcer"
+          },
+          {
+            "dx": "Reactive marrow edema",
+            "against": "Confluent low T1 marrow replacement rather than T2 signal alone"
+          },
+          {
+            "dx": "Cellulitis without osteomyelitis",
+            "against": "Bone marrow involvement adjacent to the ulcer"
+          }
+        ],
+        "nextSteps": [
+          "Bone biopsy/culture (ideally before antibiotics)",
+          "Podiatric/orthopedic surgery for debridement or resection",
+          "Vascular assessment",
+          "Prolonged targeted IV antibiotics; glycemic control"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Axial, coronal and sagittal MRI of the left foot in a diabetic man with a nonhealing plantar wound and persistent bacteremia. There's a plantar lateral soft-tissue defect containing gas, a deep ulcer, extending down to the cuboid. The cuboid and the base of the fifth metatarsal show abnormal marrow signal with confluent low T1, directly contiguous with the ulcer. This is diabetic foot osteomyelitis. The main differential is Charcot arthropathy, but Charcot edema is usually subchondral and joint-centered at the Lisfranc or Chopart joints without an ulcer; contiguity with an ulcer and confluent low T1 favor infection. I'd recommend bone biopsy for culture, surgical debridement, vascular assessment and prolonged targeted antibiotics.",
+        "mainWhere": "the lateral midfoot"
+      }
+    },
+    {
+      "id": "p1-pmc13619408",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "MSK-031",
+      "category": "MSK",
+      "subspecialty": "Neoplasms",
+      "topic": "Giant cell tumor of bone",
+      "modality": "Radiograph/MRI",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Giant cell tumor of the proximal tibia with articular collapse",
+      "clinicalCue": "62-year-old woman with five years of left knee pain and progressive deformity.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-031/MSK-031-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-031/MSK-031-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-031/MSK-031-03.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-031/MSK-031-04.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-031/MSK-031-05.jpg"
+      ],
+      "imageNotes": [
+        "AP radiograph of the left knee (current): expansile lytic lesion of the proximal tibia extending to the subchondral bone with a non-sclerotic margin, cortical thinning/breach and collapse of the tibial plateau.",
+        "Coronal CT: eccentric expansile lytic epiphyseal-metaphyseal lesion reaching the articular surface, with articular collapse.",
+        "Axial CT: expansile lesion with thin, partly deficient cortical shell and no matrix mineralization.",
+        "Coronal MRI: heterogeneous lesion filling the proximal tibial epiphysis and metaphysis to the subchondral bone.",
+        "Coronal MRI (another slice): extent of the lesion and articular involvement."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/MSK-031/MSK-031-01.jpg",
+          "role": "presenting",
+          "caption": "AP radiograph of the left knee (current): expansile lytic lesion of the proximal tibia extending to the subchondral bone with a non-sclerotic margin, cortical thinning/breach and collapse of the tibial plateau."
+        },
+        {
+          "file": "images/p1/MSK-031/MSK-031-02.jpg",
+          "role": "presenting",
+          "caption": "Coronal CT: eccentric expansile lytic epiphyseal-metaphyseal lesion reaching the articular surface, with articular collapse."
+        },
+        {
+          "file": "images/p1/MSK-031/MSK-031-03.jpg",
+          "role": "presenting",
+          "caption": "Axial CT: expansile lesion with thin, partly deficient cortical shell and no matrix mineralization."
+        },
+        {
+          "file": "images/p1/MSK-031/MSK-031-04.jpg",
+          "role": "presenting",
+          "caption": "Coronal MRI: heterogeneous lesion filling the proximal tibial epiphysis and metaphysis to the subchondral bone."
+        },
+        {
+          "file": "images/p1/MSK-031/MSK-031-05.jpg",
+          "role": "presenting",
+          "caption": "Coronal MRI (another slice): extent of the lesion and articular involvement."
+        },
+        {
+          "file": "images/p1/MSK-031/MSK-031-comp-01.jpg",
+          "role": "comparison",
+          "caption": "Prior comparison image (MSK-031-comp-01.jpg)"
+        },
+        {
+          "file": "images/p1/MSK-031/MSK-031-comp-02.jpg",
+          "role": "comparison",
+          "caption": "Prior comparison image (MSK-031-comp-02.jpg)"
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13619408",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13619408/",
+        "attribution": "Olmedo-López M et al. Patient-specific osteoarticular reconstruction of the proximal tibia for giant cell tumor using a 3D-printed trabecular…. Frontiers in medicine 2026. PMC13619408. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Eccentric expansile lytic lesion of the proximal tibial epiphysis/metaphysis extending to the subchondral bone",
+          "Non-sclerotic (narrow but non-sclerotic) margin, cortical thinning/breach, no matrix",
+          "Articular surface collapse; progressive growth on prior radiographs"
+        ],
+        "findingsNice": [
+          "Giant cell tumor typically occurs after physeal closure (usually 20-40; older patient here)",
+          "Fluid levels can suggest secondary aneurysmal bone cyst"
+        ],
+        "differential": [
+          {
+            "dx": "Metastasis or myeloma (age over 50)",
+            "against": "Solitary expansile subchondral lesion growing slowly over years; still requires biopsy at this age"
+          },
+          {
+            "dx": "Chondrosarcoma",
+            "against": "No chondroid ring-and-arc matrix"
+          },
+          {
+            "dx": "Clear cell chondrosarcoma",
+            "against": "Also epiphyseal, but sclerotic margin/matrix often present; biopsy decides"
+          },
+          {
+            "dx": "Intraosseous ganglion/subchondral cyst",
+            "against": "Large expansile lesion with cortical breach and collapse"
+          }
+        ],
+        "nextSteps": [
+          "Image-guided biopsy at an orthopedic oncology center (plan the tract)",
+          "Chest CT (benign pulmonary implants can occur)",
+          "Treatment: curettage with adjuvant or en bloc resection/reconstruction when the joint is destroyed; denosumab in selected cases"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Serial AP radiographs, CT and MRI of the left knee in a 62-year-old woman with years of knee pain. There's an eccentric, expansile lytic lesion of the proximal tibia involving the epiphysis and metaphysis and extending right to the subchondral bone. The margin is well defined but not sclerotic, the cortex is thinned and breached in places, and there's no matrix mineralization. The tibial plateau has collapsed, and the prior radiographs show progressive growth. The appearance is classic for giant cell tumor of bone, though she is older than usual. At her age, metastasis and myeloma must be excluded, and chondrosarcoma would usually show chondroid matrix. I'd recommend biopsy at an orthopedic oncology center and a chest CT. With joint collapse, resection with reconstruction is likely.",
+        "mainWhere": "the proximal tibia"
+      },
+      "comparisonImages": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-031/MSK-031-comp-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-031/MSK-031-comp-02.jpg"
+      ]
+    },
+    {
+      "id": "p1-pmc11102708",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "MSK-054",
+      "category": "MSK",
+      "subspecialty": "Trauma",
+      "topic": "ACL tear",
+      "modality": "MRI",
+      "mustCall": false,
+      "difficulty": 1,
+      "ddxOptional": true,
+      "diagnosis": "Segond fracture with complete ACL tear",
+      "clinicalCue": "29-year-old man with acute right knee pain and swelling after a low-speed motorbike fall.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-054/MSK-054-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/MSK-054/MSK-054-02.jpg"
+      ],
+      "imageNotes": [
+        "AP radiograph of the right knee: small vertically oriented avulsion fragment off the lateral tibial plateau (Segond fracture).",
+        "Sagittal fluid-sensitive MRI: discontinuous, wavy ACL with abnormal high signal and loss of normal fibers (complete tear); joint effusion."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/MSK-054/MSK-054-01.jpg",
+          "role": "presenting",
+          "caption": "AP radiograph of the right knee: small vertically oriented avulsion fragment off the lateral tibial plateau (Segond fracture)."
+        },
+        {
+          "file": "images/p1/MSK-054/MSK-054-02.jpg",
+          "role": "presenting",
+          "caption": "Sagittal fluid-sensitive MRI: discontinuous, wavy ACL with abnormal high signal and loss of normal fibers (complete tear); joint effusion."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC11102708",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11102708/",
+        "attribution": "Gompels BD et al. The Segond Fracture as a Vital Diagnostic Tool for Anterior Cruciate Ligament Injury in Acute Settings: A Case Report. Cureus 2024. PMC11102708. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Small vertical avulsion fragment from the lateral tibial plateau: Segond fracture",
+          "Complete ACL tear on MRI (discontinuous, wavy, high-signal fibers)"
+        ],
+        "findingsNice": [
+          "Joint effusion",
+          "Look for bone bruises (lateral femoral condyle/posterolateral tibia), meniscal tears and MCL injury (MCL torn here)"
+        ],
+        "differential": [
+          {
+            "dx": "Reverse Segond fracture (medial)",
+            "against": "Fragment is lateral; reverse Segond is medial and associated with PCL tear"
+          },
+          {
+            "dx": "Arcuate (fibular head) avulsion",
+            "against": "Fragment arises from the lateral tibial rim, not the fibular head"
+          },
+          {
+            "dx": "Partial ACL tear",
+            "against": "No intact fibers seen; Segond is strongly associated with complete ACL tear"
+          }
+        ],
+        "nextSteps": [
+          "Orthopedic/sports medicine referral",
+          "Assess other ligaments and menisci on MRI",
+          "Reconstruction versus rehabilitation depending on activity and instability"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "AP radiograph and sagittal fluid-sensitive MRI of the right knee in a young man after a motorbike fall. On the radiograph there's a small, vertically oriented avulsion fragment off the lateral tibial plateau, a Segond fracture. The MRI shows the ACL is discontinuous and wavy with abnormal high signal and no intact fibers, a complete ACL tear, with a joint effusion. The Segond fracture is an avulsion of the anterolateral capsule, and it's highly associated with ACL tears, so seeing it on a radiograph should prompt an MRI. A reverse Segond would be medial and go with a PCL tear. I'd also look for bone bruises, meniscal tears and collateral ligament injury; here the MCL was torn too. I'd refer to orthopedics.",
+        "mainWhere": "the right knee"
+      }
+    },
+    {
+      "id": "p1-pmc13552084",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "NEU-010",
+      "category": "Neuro",
+      "subspecialty": "Degenerative",
+      "topic": "Disc extrusion with nerve root compression",
+      "modality": "MRI",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": true,
+      "diagnosis": "L5-S1 disc herniation compressing the descending right S1 nerve root (gas-containing)",
+      "clinicalCue": "62-year-old man with chronic right leg pain in an S1 distribution, sensory loss, a reduced Achilles reflex and calf weakness.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-010/NEU-010-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-010/NEU-010-02.jpg"
+      ],
+      "imageNotes": [
+        "Sagittal T2 MRI of the lumbar spine: severe L5-S1 disc degeneration with a posterior disc herniation.",
+        "Axial T2 MRI at L5-S1: right paracentral/subarticular herniation compressing and displacing the descending right S1 nerve root."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/NEU-010/NEU-010-01.jpg",
+          "role": "presenting",
+          "caption": "Sagittal T2 MRI of the lumbar spine: severe L5-S1 disc degeneration with a posterior disc herniation."
+        },
+        {
+          "file": "images/p1/NEU-010/NEU-010-02.jpg",
+          "role": "presenting",
+          "caption": "Axial T2 MRI at L5-S1: right paracentral/subarticular herniation compressing and displacing the descending right S1 nerve root."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13552084",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552084/",
+        "attribution": "Mendez S et al. Direct Endoscopic Visualization of Gas Release in a Lumbar Disc Herniation: A Case Report. Journal of orthopaedic case reports 2026. PMC13552084. CC0."
+      },
+      "key": {
+        "findingsMust": [
+          "L5-S1 disc herniation, right paracentral/subarticular",
+          "Compression/displacement of the descending right S1 nerve root",
+          "Severe L5-S1 disc degeneration"
+        ],
+        "findingsNice": [
+          "Low-signal component may represent gas (confirmed on CT, gas-containing herniation)",
+          "No high-grade central canal stenosis or cauda equina compression"
+        ],
+        "differential": [
+          {
+            "dx": "Synovial (facet) cyst",
+            "against": "Arises from the disc level contiguous with the disc, not the facet joint"
+          },
+          {
+            "dx": "Epidural abscess",
+            "against": "No fever, enhancement or endplate destruction"
+          },
+          {
+            "dx": "Nerve sheath tumor",
+            "against": "Continuous with the disc rather than centered on the root"
+          }
+        ],
+        "nextSteps": [
+          "Correlate with exam: concordant right S1 radiculopathy",
+          "Conservative therapy or epidural steroid injection first unless motor deficit progresses",
+          "CT if MRI and symptoms don't match (gas-containing herniation)",
+          "Spine surgery referral for persistent deficit (endoscopic decompression here)"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Sagittal and axial T2-weighted MRI of the lumbar spine in a man with right S1 radiculopathy. There's severe degeneration of the L5-S1 disc with a posterior herniation. On the axial image it's right paracentral to subarticular, compressing and displacing the descending right S1 nerve root, which fits his symptoms exactly. There's no high-grade central stenosis or cauda equina compression. The herniation's low signal can represent gas, which CT confirmed here, a gas-containing herniation. A facet synovial cyst would arise from the facet joint, and there's nothing to suggest infection. I'd recommend correlating with the exam and spine referral; with an established motor deficit, surgical decompression is reasonable if conservative treatment fails.",
+        "mainWhere": "the lumbosacral spine"
+      }
+    },
+    {
+      "id": "p1-pmc13354747",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "NEU-015",
+      "category": "Neuro",
+      "subspecialty": "Demyelination",
+      "topic": "Multiple sclerosis",
+      "modality": "MRI",
+      "mustCall": false,
+      "difficulty": 1,
+      "ddxOptional": false,
+      "diagnosis": "Multiple sclerosis (brain and cervical cord demyelinating lesions)",
+      "clinicalCue": "26-year-old man with left facial weakness, episodic headaches and imbalance.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-015/NEU-015-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-015/NEU-015-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-015/NEU-015-03.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-015/NEU-015-04.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-015/NEU-015-05.jpg"
+      ],
+      "imageNotes": [
+        "Sagittal FLAIR: multiple ovoid hyperintense lesions in the periventricular and callosal white matter, oriented perpendicular to the ventricles.",
+        "Sagittal FLAIR (midline): callosal/callososeptal hyperintensities.",
+        "Axial FLAIR: periventricular and deep white matter ovoid lesions.",
+        "Axial FLAIR higher: multiple periventricular and juxtacortical lesions.",
+        "Sagittal FLAIR of the cervical spine: multiple intramedullary cord hyperintensities."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/NEU-015/NEU-015-01.jpg",
+          "role": "presenting",
+          "caption": "Sagittal FLAIR: multiple ovoid hyperintense lesions in the periventricular and callosal white matter, oriented perpendicular to the ventricles."
+        },
+        {
+          "file": "images/p1/NEU-015/NEU-015-02.jpg",
+          "role": "presenting",
+          "caption": "Sagittal FLAIR (midline): callosal/callososeptal hyperintensities."
+        },
+        {
+          "file": "images/p1/NEU-015/NEU-015-03.jpg",
+          "role": "presenting",
+          "caption": "Axial FLAIR: periventricular and deep white matter ovoid lesions."
+        },
+        {
+          "file": "images/p1/NEU-015/NEU-015-04.jpg",
+          "role": "presenting",
+          "caption": "Axial FLAIR higher: multiple periventricular and juxtacortical lesions."
+        },
+        {
+          "file": "images/p1/NEU-015/NEU-015-05.jpg",
+          "role": "presenting",
+          "caption": "Sagittal FLAIR of the cervical spine: multiple intramedullary cord hyperintensities."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13354747",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13354747/",
+        "attribution": "Etemadifar M et al. Multiple Sclerosis in a Person With Hirschprung's Disease: A Case Report. Clinical case reports 2026. PMC13354747. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Multiple ovoid T2/FLAIR white matter lesions in periventricular (including callososeptal, perpendicular 'Dawson finger') and juxtacortical locations",
+          "Intramedullary cervical cord lesions",
+          "Dissemination in space typical of multiple sclerosis"
+        ],
+        "findingsNice": [
+          "Post-contrast enhancement would show dissemination in time",
+          "Infratentorial lesions (facial nerve/brainstem) explain the facial weakness"
+        ],
+        "differential": [
+          {
+            "dx": "Small vessel ischemic disease",
+            "against": "Young patient; callosal, juxtacortical and cord lesions"
+          },
+          {
+            "dx": "Neuromyelitis optica spectrum disorder",
+            "against": "Short-segment cord lesions and typical periventricular ovoid brain lesions; check AQP4"
+          },
+          {
+            "dx": "ADEM",
+            "against": "Monophasic illness with large confluent lesions, usually in children after infection"
+          },
+          {
+            "dx": "Migraine-related white matter hyperintensities",
+            "against": "Migraine spots are small, subcortical and spare the corpus callosum and cord"
+          }
+        ],
+        "nextSteps": [
+          "Contrast-enhanced MRI brain and spine (dissemination in time)",
+          "CSF for oligoclonal bands",
+          "Neurology for disease-modifying therapy",
+          "Serum AQP4/MOG antibodies if atypical"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Sagittal and axial FLAIR MRI of the brain and sagittal FLAIR of the cervical spine in a 26-year-old man with facial weakness and imbalance. There are multiple ovoid hyperintense white matter lesions in periventricular locations, including the callososeptal interface, oriented perpendicular to the ventricles like Dawson fingers. There are also juxtacortical lesions, and multiple intramedullary lesions in the cervical cord. This is dissemination in space in typical locations, consistent with multiple sclerosis. Small vessel disease is unlikely at his age with callosal and cord lesions, and migraine spots spare the corpus callosum and cord. I'd recommend contrast-enhanced imaging to look for dissemination in time, CSF oligoclonal bands, and neurology referral for disease-modifying therapy.",
+        "mainWhere": "the brain and cervical cord"
+      }
+    },
+    {
+      "id": "p1-pmc13561166",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "NEU-024",
+      "category": "Neuro",
+      "subspecialty": "Infection/inflammation",
+      "topic": "Discitis-osteomyelitis",
+      "modality": "MRI",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "L5-S1 spondylodiscitis with prevertebral collection (epidural extension needs axial/post-contrast images)",
+      "clinicalCue": "65-year-old man with acute low back pain, high fever, confusion and persistent Staphylococcus aureus bacteremia. An MRI of the spine a few days earlier was unremarkable.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-024/NEU-024-01.jpg"
+      ],
+      "imageNotes": [
+        "Sagittal fluid-sensitive MRI of the lumbar spine: high signal in the L5-S1 disc and adjacent L5 and S1 endplates/marrow, with prevertebral high-signal soft tissue/fluid anterior to L5-S1. The canal is not well seen on this single parasagittal slice."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/NEU-024/NEU-024-01.jpg",
+          "role": "presenting",
+          "caption": "Sagittal fluid-sensitive MRI of the lumbar spine: high signal in the L5-S1 disc and adjacent L5 and S1 endplates/marrow, with prevertebral high-signal soft tissue/fluid anterior to L5-S1. The canal is not well seen on this single parasagittal slice."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13561166",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13561166/",
+        "attribution": "Zaki M et al. Initial Negative MRI Spine and Persistent Staphylococcus aureus Bacteraemia Lead to Delayed Diagnosis of Lumbar Spondyl…. Cureus 2026. PMC13561166. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "L5-S1 discitis-osteomyelitis (fluid-bright disc with edema of both adjacent endplates/vertebrae)",
+          "Prevertebral collection/inflammation anterior to L5-S1"
+        ],
+        "findingsNice": [
+          "States that the epidural space must be evaluated with axial and post-contrast images (epidural abscess not assessable on this slice)",
+          "Early MRI can be negative; repeat if bacteremia persists",
+          "Check the whole spine for skip lesions"
+        ],
+        "differential": [
+          {
+            "dx": "Degenerative (Modic type 1) endplate change",
+            "against": "Fluid-bright disc with a prevertebral collection in a bacteremic patient"
+          },
+          {
+            "dx": "Tuberculous spondylitis",
+            "against": "Disc involvement early, acute pyogenic presentation with MSSA; TB spares discs and has large paraspinal abscesses with thoracic predilection"
+          },
+          {
+            "dx": "Metastasis",
+            "against": "Disc is involved; tumors usually spare the disc"
+          }
+        ],
+        "nextSteps": [
+          "Complete the MRI with axial and post-contrast images through L5-S1 to look for epidural abscess (in this patient there was an anterior epidural abscess compressing the cauda equina)",
+          "Serial neurological exams; prolonged IV antibiotics; spine surgery input if epidural abscess or deficits",
+          "Echocardiography for endocarditis (persistent bacteremia)",
+          "CT-guided aspiration if cultures negative"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Sagittal fluid-sensitive MRI of the lumbar spine in a febrile, confused man with persistent Staph aureus bacteremia and back pain; an earlier MRI was unremarkable. Now the L5-S1 disc is fluid-bright and both adjacent endplates and vertebral bodies show marrow edema, with prevertebral high signal anterior to L5-S1 in keeping with a prevertebral collection. This is L5-S1 discitis-osteomyelitis. Degenerative Modic change wouldn't give a fluid-bright disc with a prevertebral collection, and metastases usually spare the disc. The canal isn't well seen on this slice, so I'd complete the study with axial and post-contrast images to look for an epidural abscess, and I'd let the team know today. The lesson is that early MRI can be negative, so repeat it if bacteremia persists. He also needs echocardiography and prolonged IV antibiotics.",
+        "mainWhere": "the L5-S1 disc space"
+      }
+    },
+    {
+      "id": "p1-pmc13265616",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "NEU-032",
+      "category": "Neuro",
+      "subspecialty": "Neoplasms",
+      "topic": "Brain metastases",
+      "modality": "MRI",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Solitary left parietal brain metastasis (breast cancer)",
+      "clinicalCue": "50-year-old man with stage IV breast cancer and new focal neurological deficits.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-032/NEU-032-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-032/NEU-032-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-032/NEU-032-03.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-032/NEU-032-04.jpg"
+      ],
+      "imageNotes": [
+        "Axial T1 pre-contrast MRI: subtle left parietal lesion.",
+        "Axial T1 post-contrast: heterogeneously ring-enhancing left parietal mass at the gray-white junction with surrounding low-signal edema.",
+        "Sagittal T1 post-contrast: enhancing parietal mass.",
+        "Coronal T1 post-contrast: enhancing mass with edema and mild mass effect."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/NEU-032/NEU-032-01.jpg",
+          "role": "presenting",
+          "caption": "Axial T1 pre-contrast MRI: subtle left parietal lesion."
+        },
+        {
+          "file": "images/p1/NEU-032/NEU-032-02.jpg",
+          "role": "presenting",
+          "caption": "Axial T1 post-contrast: heterogeneously ring-enhancing left parietal mass at the gray-white junction with surrounding low-signal edema."
+        },
+        {
+          "file": "images/p1/NEU-032/NEU-032-03.jpg",
+          "role": "presenting",
+          "caption": "Sagittal T1 post-contrast: enhancing parietal mass."
+        },
+        {
+          "file": "images/p1/NEU-032/NEU-032-04.jpg",
+          "role": "presenting",
+          "caption": "Coronal T1 post-contrast: enhancing mass with edema and mild mass effect."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13265616",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY-NC 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13265616/",
+        "attribution": "Pio F et al. Surgical Resection of Metastatic Male Breast Cancer to the Brain: An Illustrative Case Report. Clinical case reports 2026. PMC13265616. CC BY-NC 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Heterogeneously/ring-enhancing left parietal mass at the gray-white junction",
+          "Surrounding vasogenic edema with mass effect",
+          "Brain metastasis in a patient with known cancer"
+        ],
+        "findingsNice": [
+          "Search for additional lesions (solitary here)",
+          "Check for midline shift and herniation"
+        ],
+        "differential": [
+          {
+            "dx": "Glioblastoma",
+            "against": "Known metastatic cancer; gray-white junction location; GBM usually infiltrates white matter/corpus callosum"
+          },
+          {
+            "dx": "Abscess",
+            "against": "Check DWI: abscess shows central restricted diffusion and a smooth thin rim"
+          },
+          {
+            "dx": "Lymphoma",
+            "against": "Lymphoma is usually periventricular and homogeneously enhancing with restricted diffusion"
+          }
+        ],
+        "nextSteps": [
+          "Dexamethasone for edema; neurosurgery and radiation oncology",
+          "Resection for a solitary accessible lesion, then stereotactic radiosurgery to the cavity",
+          "Full staging and CNS-penetrant systemic therapy"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Axial pre- and post-contrast T1 MRI with sagittal and coronal post-contrast images in a man with metastatic breast cancer and new focal deficits. There's a heterogeneously, partly ring-enhancing mass in the left parietal lobe at the gray-white junction, with surrounding vasogenic edema and mild mass effect. I don't see other lesions on these images. With known cancer, this is most likely a solitary brain metastasis. The differential includes glioblastoma, which usually infiltrates white matter, and abscess, which I'd exclude with diffusion imaging since an abscess restricts centrally. I'd recommend steroids for the edema and referral to neurosurgery and radiation oncology; a solitary accessible metastasis is usually resected, followed by radiosurgery to the cavity.",
+        "mainWhere": "the left parietal lobe"
+      },
+      "nc": true,
+      "licenseFlag": "NC"
+    },
+    {
+      "id": "p1-pmc13555745",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "NEU-049",
+      "category": "Neuro",
+      "subspecialty": "Toxic/metabolic",
+      "topic": "Posterior reversible encephalopathy syndrome",
+      "modality": "MRI",
+      "mustCall": true,
+      "difficulty": 1,
+      "ddxOptional": false,
+      "diagnosis": "PRES (posterior reversible encephalopathy syndrome) in eclampsia",
+      "clinicalCue": "16-year-old at 35 weeks of pregnancy with severe hypertension and proteinuria; seizure right after an emergency cesarean section.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-049/NEU-049-01.jpg"
+      ],
+      "imageNotes": [
+        "Axial T2-weighted MRI: bilateral, mildly asymmetric cortical and subcortical hyperintensity in the parieto-occipital regions and posterior frontal lobes (vasogenic edema)."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/NEU-049/NEU-049-01.jpg",
+          "role": "presenting",
+          "caption": "Axial T2-weighted MRI: bilateral, mildly asymmetric cortical and subcortical hyperintensity in the parieto-occipital regions and posterior frontal lobes (vasogenic edema)."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13555745",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13555745/",
+        "attribution": "Gómez KA et al. Posterior Reversible Encephalopathy Syndrome (PRES) Associated With Eclampsia in a Pregnant Adolescent: A Case Report. Cureus 2026. PMC13555745. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Bilateral cortical/subcortical T2 hyperintensity (vasogenic edema) in the posterior parieto-occipital regions, also frontal",
+          "PRES in the setting of eclampsia"
+        ],
+        "findingsNice": [
+          "Check DWI (usually no restriction) and for hemorrhage",
+          "Watershed (superior frontal sulcus) and posterior distribution typical"
+        ],
+        "differential": [
+          {
+            "dx": "Bilateral posterior circulation infarcts",
+            "against": "Vasogenic (not cytotoxic) edema in a non-arterial distribution; confirm DWI negative"
+          },
+          {
+            "dx": "Cerebral venous sinus thrombosis",
+            "against": "Check venous sinuses; postpartum risk, but no venous hemorrhage pattern here"
+          },
+          {
+            "dx": "Postictal changes",
+            "against": "Bilateral symmetric subcortical white matter edema rather than cortical/hippocampal swelling"
+          }
+        ],
+        "nextSteps": [
+          "Strict blood pressure control and magnesium sulfate; seizure control",
+          "DWI/SWI and MR venography to exclude infarct, hemorrhage and venous thrombosis",
+          "Repeat MRI to document resolution"
+        ],
+        "critical": {
+          "is": true,
+          "what": "PRES in eclampsia",
+          "call": "Call the obstetric/ICU team now: findings consistent with PRES; urgent blood pressure and seizure control."
+        },
+        "modelAnswer": "Axial T2-weighted MRI of the brain in a 16-year-old with severe preeclampsia who seized after delivery. There's bilateral, mildly asymmetric cortical and subcortical hyperintensity in the parieto-occipital regions and posterior frontal lobes, vasogenic edema. In this clinical setting it's posterior reversible encephalopathy syndrome from eclampsia. The main alternatives are bilateral posterior infarcts, so I'd check diffusion, which should be normal or only mildly abnormal in PRES, and cerebral venous sinus thrombosis, which is a postpartum risk, so I'd look at the sinuses or add an MR venogram. I'd tell the clinical team now; treatment is strict blood pressure control and magnesium, with follow-up MRI to confirm resolution.",
+        "mainWhere": "both parieto-occipital regions"
+      }
+    },
+    {
+      "id": "p1-pmc11828487",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "NEU-072",
+      "category": "Neuro",
+      "subspecialty": "Vascular/hemorrhage",
+      "topic": "Basilar artery occlusion",
+      "modality": "CTA",
+      "mustCall": true,
+      "difficulty": 2,
+      "ddxOptional": true,
+      "diagnosis": "Top-of-basilar artery occlusion (hyperdense basilar artery sign)",
+      "clinicalCue": "37-year-old man with a cardiomyopathy and sudden severe vertigo, imbalance and vomiting.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NEU-072/NEU-072-01.jpg"
+      ],
+      "imageNotes": [
+        "Axial non-contrast head CT at the level of the suprasellar cistern: the basilar artery tip is hyperdense relative to other vessels; no hemorrhage."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/NEU-072/NEU-072-01.jpg",
+          "role": "presenting",
+          "caption": "Axial non-contrast head CT at the level of the suprasellar cistern: the basilar artery tip is hyperdense relative to other vessels; no hemorrhage."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC11828487",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY-NC 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11828487/",
+        "attribution": "Ghapar AAA et al. Top-of-Basilar Artery Occlusion Thromboembolism in Arrhythmogenic Right Ventricular Cardiomyopathy Treated with Intrave…. Cerebrovascular diseases extra 2025. PMC11828487. CC BY-NC 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Hyperdense basilar artery (top of basilar) on non-contrast CT",
+          "Acute basilar artery occlusion until proven otherwise",
+          "No intracranial hemorrhage"
+        ],
+        "findingsNice": [
+          "Early posterior circulation infarct may not be visible yet",
+          "Cardioembolic source (cardiomyopathy)"
+        ],
+        "differential": [
+          {
+            "dx": "High hematocrit or calcified vessel",
+            "against": "Focal hyperdensity of one vessel segment rather than all vessels; not calcification density"
+          },
+          {
+            "dx": "Peripheral vertigo",
+            "against": "Hyperdense basilar sign; posterior circulation stroke can mimic benign vertigo"
+          }
+        ],
+        "nextSteps": [
+          "Activate stroke code: emergent CTA head/neck",
+          "Thrombolysis if eligible and endovascular thrombectomy",
+          "Cardiac workup for embolic source; anticoagulation planning"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Acute basilar artery occlusion",
+          "call": "Call the stroke team now: hyperdense basilar artery concerning for acute basilar occlusion; needs CTA and thrombectomy evaluation."
+        },
+        "modelAnswer": "Axial non-contrast head CT at the level of the suprasellar cistern in a young man with a cardiomyopathy and sudden vertigo, imbalance and vomiting. The tip of the basilar artery is hyperdense compared with the other vessels, the hyperdense basilar artery sign, and there's no hemorrhage. With these symptoms, this is acute top-of-basilar occlusion until proven otherwise, likely embolic from the cardiomyopathy. Early infarcts may not be visible yet. A high hematocrit makes all vessels look dense, not just one segment. Posterior circulation stroke is easily mistaken for peripheral vertigo, so this sign matters. I'd call the stroke team now for an emergent CT angiogram and thrombolysis and thrombectomy evaluation.",
+        "mainWhere": "the basilar artery"
+      },
+      "nc": true,
+      "licenseFlag": "NC"
+    },
+    {
+      "id": "p1-pmc13095143",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "NM-046",
+      "category": "Nuclear",
+      "subspecialty": "Genitourinary",
+      "topic": "Metastatic prostate cancer on PSMA PET",
+      "modality": "PET/CT",
+      "mustCall": false,
+      "difficulty": 1,
+      "ddxOptional": false,
+      "diagnosis": "Widespread PSMA-avid skeletal metastases with prostate bed recurrence",
+      "clinicalCue": "69-year-old man two years after radical prostatectomy with a rising PSA and thoracic and lumbar back pain.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/NM-046/NM-046-01.jpg"
+      ],
+      "imageNotes": [
+        "68Ga-PSMA PET maximum-intensity projection with fused axial and sagittal PET/CT: innumerable intensely avid foci throughout the axial and appendicular skeleton and uptake in the prostate bed; physiologic salivary, renal and bowel activity."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/NM-046/NM-046-01.jpg",
+          "role": "presenting",
+          "caption": "68Ga-PSMA PET maximum-intensity projection with fused axial and sagittal PET/CT: innumerable intensely avid foci throughout the axial and appendicular skeleton and uptake in the prostate bed; physiologic salivary, renal and bowel activity."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13095143",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13095143/",
+        "attribution": "Molina S et al. Impact of Dual-Tracer ⁶⁸Ga-PSMA/¹⁸F-FDG PET/CT on the Characterization of Tumor Heterogeneity and Clinical Decision-Mak…. Cureus 2026. PMC13095143. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Innumerable PSMA-avid skeletal lesions (spine, ribs, pelvis, long bones)",
+          "Prostate bed recurrence",
+          "Widespread osseous metastatic prostate cancer"
+        ],
+        "findingsNice": [
+          "Physiologic uptake: salivary/lacrimal glands, kidneys, bowel, bladder",
+          "Some lesions were PSMA-negative but FDG-avid (tumor heterogeneity)",
+          "Check for cord compression given back pain"
+        ],
+        "differential": [
+          {
+            "dx": "Benign PSMA uptake (fractures, Paget, hemangioma, ganglia)",
+            "against": "Innumerable intense lesions in a patient with rising PSA"
+          },
+          {
+            "dx": "Another malignancy with PSMA expression",
+            "against": "Clinical context of recurrent prostate cancer"
+          }
+        ],
+        "nextSteps": [
+          "Oncology: systemic therapy (ADT and intensification; PSMA radioligand therapy candidate)",
+          "MRI of the spine if any neurological symptoms (cord compression)",
+          "FDG PET when PSMA-negative lesions are suspected"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "PSMA PET maximum-intensity projection with fused axial and sagittal PET/CT in a man with a rising PSA after prostatectomy and back pain. There are innumerable intensely PSMA-avid lesions throughout the axial and appendicular skeleton, in the spine, ribs, pelvis and long bones, plus uptake in the prostate bed. The salivary glands, kidneys and bowel show normal physiologic uptake. This is recurrent prostate cancer with widespread osseous metastases. Benign causes of PSMA uptake, such as fractures or Paget disease, don't explain this many lesions. With back pain and spinal disease, I'd make sure there's no cord compression and get spine MRI if he has any neurological symptoms. I'd recommend oncology referral for systemic therapy; he may be a candidate for PSMA radioligand therapy.",
+        "mainWhere": "the skeleton"
+      }
+    },
+    {
+      "id": "p1-pmc9029348",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "PED-008",
+      "category": "Peds",
+      "subspecialty": "Central nervous system",
+      "topic": "Abusive head trauma",
+      "modality": "CT/MRI",
+      "mustCall": true,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Abusive head trauma: mixed-attenuation right subdural hemorrhage with mass effect out of proportion to its size",
+      "clinicalCue": "3-year-old girl with abrupt change in mental status and bruises in several places; caregivers report a fall.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/PED-008/PED-008-01.jpg"
+      ],
+      "imageNotes": [
+        "Initial axial non-contrast head CT: mixed-attenuation right convexity subdural hemorrhage with mass effect, leftward midline shift, effaced right sulci and temporal horn."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/PED-008/PED-008-01.jpg",
+          "role": "presenting",
+          "caption": "Initial axial non-contrast head CT: mixed-attenuation right convexity subdural hemorrhage with mass effect, leftward midline shift, effaced right sulci and temporal horn."
+        },
+        {
+          "file": "images/p1/PED-008/PED-008-fu-01.jpg",
+          "role": "followUp",
+          "caption": "After decompressive right hemicraniectomy: diffuse abnormal low attenuation of the right cerebral hemisphere, which herniates through the cranial defect (unilateral hemispheric hypoxic-ischemic insult)."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC9029348",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9029348/",
+        "attribution": "Caré MM Parenchymal Insults in Abuse-A Potential Key to Diagnosis. Diagnostics (Basel, Switzerland) 2022. PMC9029348. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Mixed-attenuation right convexity subdural hemorrhage",
+          "Mass effect with leftward midline shift (out of proportion to the size of the subdural)",
+          "Findings out of proportion to the reported fall: concern for abusive head trauma"
+        ],
+        "findingsNice": [
+          "Effaced right temporal horn/sulci",
+          "Mixed attenuation can reflect hyperacute blood or different ages; don't date precisely",
+          "Look for underlying parenchymal injury (often subtle on early CT), skull fractures and bridging vein thrombosis; MRI with DWI"
+        ],
+        "differential": [
+          {
+            "dx": "Accidental trauma from a fall",
+            "against": "Short falls rarely cause a subdural with this much mass effect; multifocal bruising"
+          },
+          {
+            "dx": "Coagulopathy",
+            "against": "Must be excluded with labs, but does not explain the bruising pattern"
+          },
+          {
+            "dx": "Benign enlargement of the subarachnoid spaces with subdural",
+            "against": "Older child; unilateral subdural with mass effect and midline shift"
+          }
+        ],
+        "nextSteps": [
+          "Neurosurgery now (mass effect)",
+          "Child protection team; skeletal survey; ophthalmology exam for retinal hemorrhages",
+          "MRI brain and spine; coagulation studies",
+          "Document findings objectively"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Subdural hemorrhage with mass effect and midline shift; suspected abuse",
+          "call": "Call neurosurgery and the clinical team now: right subdural hemorrhage with mass effect and midline shift, concerning for abusive head trauma; child protection must be involved."
+        },
+        "modelAnswer": "Axial non-contrast head CT in a 3-year-old with an abrupt change in mental status, multiple bruises and a reported fall. There's a mixed-attenuation subdural hemorrhage over the right convexity with mass effect, effaced right sulci and temporal horn, and leftward midline shift. The mass effect is out of proportion to the size of the subdural, which suggests underlying brain swelling. These injuries are out of proportion to a short fall, and together with multifocal bruising they raise strong concern for abusive head trauma. I wouldn't try to date the mixed-density blood precisely. I'd call neurosurgery now for the mass effect and involve the child protection team, with a skeletal survey, ophthalmology exam, MRI of the brain and spine with diffusion, and coagulation studies.",
+        "mainWhere": "the right cerebral hemisphere"
+      },
+      "followUpImages": [
+        {
+          "label": "Next-day CT",
+          "modality": "CT",
+          "images": [
+            "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/PED-008/PED-008-fu-01.jpg"
+          ],
+          "note": "After decompressive right hemicraniectomy: diffuse abnormal low attenuation of the right cerebral hemisphere, which herniates through the cranial defect (unilateral hemispheric hypoxic-ischemic insult)."
+        }
+      ]
+    },
+    {
+      "id": "p1-pmc12357748",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "ABD-019",
+      "category": "Abdominal",
+      "subspecialty": "Female reproductive",
+      "topic": "Ovarian torsion",
+      "modality": "US",
+      "mustCall": true,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Right ovarian torsion (enlarged ovary with absent arterial and venous flow)",
+      "clinicalCue": "35-year-old woman with intermittent severe lower abdominal cramping and vaginal bleeding; negative pregnancy test.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-019/ABD-019-01.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-019/ABD-019-02.jpg",
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/ABD-019/ABD-019-03.jpg"
+      ],
+      "imageNotes": [
+        "Transvaginal ultrasound, sagittal right ovary: enlarged, heterogeneous right ovary.",
+        "Transverse right ovary with color and spectral Doppler: no arterial waveform obtained within the ovary.",
+        "Transverse right ovary with color and spectral Doppler: no venous waveform obtained."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/ABD-019/ABD-019-01.jpg",
+          "role": "presenting",
+          "caption": "Transvaginal ultrasound, sagittal right ovary: enlarged, heterogeneous right ovary."
+        },
+        {
+          "file": "images/p1/ABD-019/ABD-019-02.jpg",
+          "role": "presenting",
+          "caption": "Transverse right ovary with color and spectral Doppler: no arterial waveform obtained within the ovary."
+        },
+        {
+          "file": "images/p1/ABD-019/ABD-019-03.jpg",
+          "role": "presenting",
+          "caption": "Transverse right ovary with color and spectral Doppler: no venous waveform obtained."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC12357748",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357748/",
+        "attribution": "Kavalakatt J et al. See to Believe: The Clinical Gaps in the Utility of Ultrasound Imaging in Screening for Ovarian Torsion. Cureus 2025. PMC12357748. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Enlarged, heterogeneous right ovary",
+          "Absent arterial and venous flow on Doppler",
+          "Right ovarian torsion"
+        ],
+        "findingsNice": [
+          "Look for a lead mass (cyst, teratoma) and the twisted pedicle (whirlpool)",
+          "Peripherally displaced follicles and free fluid support torsion",
+          "Preserved Doppler flow does not exclude torsion"
+        ],
+        "differential": [
+          {
+            "dx": "Hemorrhagic cyst",
+            "against": "Whole ovary enlarged and heterogeneous with absent arterial and venous flow"
+          },
+          {
+            "dx": "Tubo-ovarian abscess",
+            "against": "No fever; no complex multiloculated adnexal collection"
+          },
+          {
+            "dx": "Ectopic pregnancy",
+            "against": "Negative pregnancy test"
+          }
+        ],
+        "nextSteps": [
+          "Emergent gynecologic surgery: detorsion and ovarian preservation when possible",
+          "Do not delay for further imaging"
+        ],
+        "critical": {
+          "is": true,
+          "what": "Ovarian torsion",
+          "call": "Call gynecology now: enlarged right ovary with absent arterial and venous flow, consistent with ovarian torsion."
+        },
+        "modelAnswer": "Transvaginal ultrasound of the right ovary with color and spectral Doppler in a woman with intermittent severe pelvic pain and a negative pregnancy test. The right ovary is enlarged and heterogeneous, and no arterial or venous waveforms can be obtained within it. This is right ovarian torsion. I'd look for a lead mass and the twisted vascular pedicle, the whirlpool sign. A hemorrhagic cyst would be a focal lesion with preserved flow in the surrounding ovary, and the negative pregnancy test excludes ectopic pregnancy. Preserved flow doesn't exclude torsion, but absent flow with an enlarged ovary in this setting is diagnostic. This is a surgical emergency, so I'd call gynecology now for detorsion and ovarian preservation.",
+        "mainWhere": "the right adnexa"
+      }
+    },
+    {
+      "id": "p1-pmc13333181",
+      "v": 1,
+      "status": "approved",
+      "blueprintSlot": "PED-060",
+      "category": "Peds",
+      "subspecialty": "Pulmonary",
+      "topic": "Airway foreign body",
+      "modality": "Radiograph",
+      "mustCall": false,
+      "difficulty": 2,
+      "ddxOptional": false,
+      "diagnosis": "Aspirated foreign body in the left main bronchus with left lung volume loss",
+      "clinicalCue": "7-year-old boy with 15 days of persistent cough after a choking episode while playing.",
+      "images": [
+        "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/images/p1/PED-060/PED-060-01.jpg"
+      ],
+      "imageNotes": [
+        "Frontal chest radiograph: asymmetric lung volumes with left lung volume loss, mediastinal shift toward the left and compensatory hyperinflation of the right lung; no radiopaque foreign body."
+      ],
+      "imageRefs": [
+        {
+          "file": "images/p1/PED-060/PED-060-01.jpg",
+          "role": "presenting",
+          "caption": "Frontal chest radiograph: asymmetric lung volumes with left lung volume loss, mediastinal shift toward the left and compensatory hyperinflation of the right lung; no radiopaque foreign body."
+        }
+      ],
+      "source": {
+        "db": "PMC (via Europe PMC)",
+        "pmcid": "PMC13333181",
+        "title": "",
+        "journal": "",
+        "year": "",
+        "license": "CC BY 4.0",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13333181/",
+        "attribution": "Jacob E et al. Flexible Bronchoscopic Retrieval of an Aspirated Toy Whistle Using a Modified 4 Fr Fogarty Balloon Technique. Cureus 2026. PMC13333181. CC BY 4.0."
+      },
+      "key": {
+        "findingsMust": [
+          "Asymmetric lungs: left volume loss with mediastinal shift to the left",
+          "Compensatory hyperinflation of the right lung",
+          "Aspirated (radiolucent) foreign body obstructing the left main bronchus"
+        ],
+        "findingsNice": [
+          "Air trapping on the obstructed side (expiratory or decubitus views) is the other classic pattern",
+          "No radiopaque foreign body; most aspirated objects are radiolucent"
+        ],
+        "differential": [
+          {
+            "dx": "Pneumonia with atelectasis",
+            "against": "Persistent cough after a choking episode; volume loss without fever pattern"
+          },
+          {
+            "dx": "Mucus plugging (asthma)",
+            "against": "History of choking; persistent unilateral volume loss"
+          },
+          {
+            "dx": "Congenital lobar overinflation / Swyer-James",
+            "against": "Acute onset after choking"
+          }
+        ],
+        "nextSteps": [
+          "Bronchoscopy (rigid or flexible) for retrieval",
+          "CT if the diagnosis is uncertain",
+          "Treat post-obstructive infection"
+        ],
+        "critical": {
+          "is": false,
+          "what": "",
+          "call": ""
+        },
+        "modelAnswer": "Frontal chest radiograph in a 7-year-old with two weeks of cough after choking while playing. The lungs are asymmetric. The left lung is smaller, with the mediastinum shifted to the left, and the right lung is hyperinflated to compensate. I don't see a radiopaque foreign body, but most aspirated objects are radiolucent. With this history, this is an aspirated foreign body obstructing the left main bronchus, causing volume loss and atelectasis. The other classic pattern is a ball-valve effect with air trapping on the obstructed side, best shown on expiratory or decubitus views. Pneumonia or mucus plugging can look similar, but the choking history makes a foreign body the priority. I'd recommend bronchoscopy for retrieval.",
+        "mainWhere": "the left main bronchus"
+      }
     }
   ]
 }
