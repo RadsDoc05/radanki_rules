@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026.12.14-3",
+  "version": "2026.12.16-1",
   "minExtensionVersion": "4.0.0",
   "_about": "RadAnki rules: data only (no code). The built-in copy ships with the extension; a newer copy is read once a day from the radanki_rules GitHub repo. Lists here ADD to the rules built into the code.",
   "features": {
@@ -337,6 +337,7 @@
     "_about": "4.3 preview oral-board card style + 4.5.0 shared pre-vetted CC BY 4.0 case library. Extra critical-finding terms and extra management-question phrases, added to the built-in lists.",
     "criticalExtra": [],
     "managementExtra": [],
+    "liveModel": "gemini-live-1",
     "libraryUrl": "https://raw.githubusercontent.com/RadsDoc05/radanki_rules/main/cases/library.json"
   },
   "cardOptimize": {
@@ -349,5 +350,15 @@
     "aiTimeoutMs": 12000,
     "geminiModel": "gemini-4-hydrogen",
     "geminiThinkingLevel": "low"
+  },
+  "aiCost": {
+    "_note": "Live voice updated for Gemini Live 1 (Dec 16, 2026): $3/M audio in (~$0.005/min), $12/M audio out (~$0.018/min). livePerMin set conservatively to 0.03 pending real billing on longer cases. Scoring/key model stays Gemini 4 Hydrogen.",
+    "model": "gemini-4-hydrogen",
+    "asOf": "Dec 2026",
+    "livePerMin": 0.03,
+    "liveAudioInPerM": 3,
+    "liveAudioOutPerM": 12,
+    "liveAudioInPerMin": 0.005,
+    "liveAudioOutPerMin": 0.018
   }
 }
